@@ -1,1 +1,1 @@
-RocketStore now updates itself: only the program is downloaded, checked and started, no reinstall needed.
+Self-update test: the new package is checked and placed in /data/pkg for the GoldHEN Package Installer.
