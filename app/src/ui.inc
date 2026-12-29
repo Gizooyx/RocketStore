@@ -898,6 +898,23 @@ static void draw_update(void) {
     gfx_text(F_SEMI, 22, "Later", x + w - 56, y + h - 88, rgb(C_DIM), 2, 0);
 }
 
+static void draw_self_saved(void) {
+    gfx_rect(0, 0, SCREEN_W, SCREEN_H, rgba(0x05030F, 190));
+    int w = 1000, h = 470, x = (SCREEN_W - w) / 2, y = (SCREEN_H - h) / 2;
+    gfx_round(x, y, w, h, R(28), rgb(C_SIDE));
+    gfx_round_outline(x, y, w, h, R(28), 2, rgb(C_ACCENT));
+    gfx_text(F_DISPLAY, 38, "Update downloaded", x + 56, y + 48, rgb(C_TEXT), 0, w - 112);
+    gfx_text(F_REG, 22, "Saved and checked:", x + 56, y + 116, rgb(C_DIM), 0, w - 112);
+    gfx_text(F_BOLD, 24, self_saved, x + 56, y + 150, rgb(C_ACCENT), 0, w - 112);
+    gfx_text(F_REG, 22, "To install it, close RocketStore and open:", x + 56, y + 208, rgb(C_DIM), 0, w - 112);
+    gfx_text(F_BOLD, 24, "GoldHEN menu  >  Debug Settings  >  Package Installer", x + 56, y + 242, rgb(C_TEXT), 0, w - 112);
+    gfx_text(F_REG, 22, "Then pick the package above and start RocketStore again.", x + 56, y + 290, rgb(C_DIM), 0, w - 112);
+    int bw = gfx_text_w(F_BOLD, 24, "OK") + 120;
+    gfx_round(x + 56, y + h - 108, bw, 68, R(18), rgb(C_ACCENT));
+    gfx_text(F_BOLD, 24, "OK", x + 56 + bw / 2, y + h - 88, rgb(0x120E33), 1, 0);
+    gfx_button(0, x + 56 + bw + 44, y + h - 74, 20, rgb(C_CARD2));
+}
+
 static void draw_uninstall(void) {
     LibRow* r = &lib[un_ask];
     gfx_rect(0, 0, SCREEN_W, SCREEN_H, rgba(0x05030F, 190));
@@ -981,6 +998,10 @@ static void button(int b) {
             show_toast("Uninstalling …");
             un_ask = -1;
         } else if (b == PAD_CIRCLE) un_ask = -1;
+        return;
+    }
+    if (self_saved[0]) {
+        if (b == PAD_CROSS || b == PAD_CIRCLE) self_saved[0] = 0;
         return;
     }
     if (update_ask) {

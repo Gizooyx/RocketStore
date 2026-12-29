@@ -5,6 +5,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <time.h>
 #include <strings.h>
 #include <sys/stat.h>
 #include <unistd.h>
@@ -174,6 +175,7 @@ static void parse_catalog(char* txt) {
 static bool catalog_offline; /* started from the saved catalog copy */
 static int self_app = -1;      /* RocketStore's own catalog entry, when it is newer than this build */
 static bool update_ask;        /* the update dialog is open */
+static char self_saved[160];   /* the new RocketStore package was saved here: the install steps are shown */
 /* Reads the installed apps again and updates every view. With app >= 0, returns whether that
  * app is listed with its catalog version yet. */
 static bool refresh_installed(int app) {
@@ -193,7 +195,7 @@ static bool refresh_installed(int app) {
 static void* loader(void* arg) {
     (void)arg;
     char url[256];
-    snprintf(url, sizeof url, "%s/catalog.txt", plat_source());
+    snprintf(url, sizeof url, "%s/catalog.txt?t=%u", plat_source(), (unsigned)time(NULL));
     uint8_t* txt;
     size_t len;
     int st = net_get(url, &txt, &len);
@@ -235,7 +237,7 @@ static volatile int cl_state; /* 0 none, 1 loading, 2 ready */
 static void* changelog_run(void* arg) {
     char id[16], url[200];
     snprintf(id, sizeof id, "%s", (const char*)arg);
-    snprintf(url, sizeof url, "%s/changelog/%s.txt", plat_source(), id);
+    snprintf(url, sizeof url, "%s/changelog/%s.txt?t=%u", plat_source(), id, (unsigned)time(NULL));
     uint8_t* txt = NULL; size_t len = 0;
     int st = net_get(url, &txt, &len);
     if (!strcmp(id, cl_id)) {
@@ -280,14 +282,14 @@ static int find_app(const char* id) {
 static bool load_pack(void) {
     char url[256], ver[64] = {0};
     uint8_t* b; size_t n;
-    snprintf(url, sizeof url, "%s/icons.ver", plat_source());
+    snprintf(url, sizeof url, "%s/icons.ver?t=%u", plat_source(), (unsigned)time(NULL));
     if (net_get(url, &b, &n) == 200) { snprintf(ver, sizeof ver, "%.*s", (int)(n < 63 ? n : 63), (char*)b); free(b); }
     uint8_t* have; size_t hn = plat_read_file(OS_DATA_DIR "/icons.ver", &have);
     bool fresh = ver[0] && hn == strlen(ver) && memcmp(have, ver, hn) == 0;
     if (hn) free(have);
     double t0 = plat_now();
     if (!fresh && ver[0]) {
-        snprintf(url, sizeof url, "%s/icons.pack", plat_source());
+        snprintf(url, sizeof url, "%s/icons.pack?t=%u", plat_source(), (unsigned)time(NULL));
         if (net_download(url, OS_DATA_DIR "/icons.pack.part", NULL, NULL) == 200) {
             rename(OS_DATA_DIR "/icons.pack.part", OS_DATA_DIR "/icons.pack");
             FILE* f = fopen(OS_DATA_DIR "/icons.ver", "wb");
@@ -546,9 +548,9 @@ static void job_tick(void) {
         char m[200];
         App* a = &apps[job.app];
         if (!job.error[0] && job.app == self_app) {
-            snprintf(m, sizeof m, "RocketStore %s is in /data/pkg: install it in the GoldHEN menu, Package Installer", a->release);
+            snprintf(self_saved, sizeof self_saved, "/data/pkg/RocketStore-%s.pkg", a->release);
             self_app = -1;
-            show_toast(m);
+            dirty = true;
             return;
         }
         if (job.error[0]) snprintf(m, sizeof m, "%s: %s", a->name, job.error);
@@ -640,6 +642,7 @@ int main(void) {
         if (kb_open) draw_keyboard();
         if (un_ask >= 0) draw_uninstall();
         if (update_ask) draw_update();
+        if (self_saved[0]) draw_self_saved();
         pthread_mutex_unlock(&mu);
         if (cfg.theme == 1) gfx_scanlines();
         gfx_end();

@@ -1,6 +1,6 @@
 # RocketStore for PS4. Build: . ../toolchain/env.sh && make
 TITLE       := RocketStore
-APP_VERSION := 0.7.4
+APP_VERSION := 0.7.5
 # the catalog RocketStore reads: catalog/dist of the GitHub repo
 GITHUB_REPO ?= Gizooyx/RocketStore
 CATALOG_URL := https://raw.githubusercontent.com/$(GITHUB_REPO)/main/catalog/dist
