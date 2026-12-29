@@ -380,8 +380,8 @@
   "text": "NaviFreq v0.7.4 Beta  •  c1bddc13770efa89a513dfb3133fe194827da92cdb4343b1266742087cd250a5  •  Your Music. Your Frequency.  •  NaviFreq returns with background music through Shell Companion, refreshed branding, artwork and queue fixes, and the v0.7.3 Beta improvements.  •  Background music and Quick Menu handoff via the bundled Shell Companion plugin.  •  Now Playing → BGM , the new Home BGM button, or sidebar Exit while playing hands the current queue to the shell player and exits.  •  Music keeps playing on the Home screen, in other apps and in games.  •  Quick Menu Music shows the current NaviFreq queue with cover art and playback controls.  •  Queue sync keeps Quick Menu current when the queue or track changes.  •  Relaunching NaviFreq leaves shell music playing while you browse; starting a track takes playback back and resumes the same track at the shell position.  •  Seamless handoff: NaviFreq stops its own audio before starting the shell player and sends one combined reload/volume/repeat/shuffle/play command.  •  New 2000x2000 NaviFreq artwork for the home-screen icon, in-app logos and startup splashes.  •  Full-bleed widescreen startup splash that fills the frame with the …"
  },
  "RCKT00001": {
-  "release": "v0.7.5",
-  "text": "After downloading an update, a window now shows where the package was saved and how to install it. Catalog changes now show up right away."
+  "release": "v0.7.6",
+  "text": "Installed RocketStore packages are now removed from /data/pkg automatically at start."
  },
  "BBFF12362": {
   "release": "1.00",

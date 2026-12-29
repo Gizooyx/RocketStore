@@ -1,1 +1,1 @@
-After downloading an update, a window now shows where the package was saved and how to install it. Catalog changes now show up right away.
+Installed RocketStore packages are now removed from /data/pkg automatically at start.
