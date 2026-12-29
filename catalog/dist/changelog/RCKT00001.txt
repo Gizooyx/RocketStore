@@ -1,1 +1,1 @@
-Update test: the store installs its own update over the old version and starts again. The update window now shows what is new.
+RocketStore now updates itself: only the program is downloaded, checked and started, no reinstall needed.
