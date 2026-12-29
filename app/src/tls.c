@@ -225,6 +225,7 @@ int https_download(const char* url_in, const char* path, progress_fn cb, void* u
             if (fwrite(buf, 1, (size_t)k, f) != (size_t)k) { st = -4; break; }
             done += (uint64_t)k;
             if (cb) cb(user, done, length);
+            if (job_cancel) { st = OS_CANCELLED; break; }
         }
         fclose(f);
         conn_close(&c);

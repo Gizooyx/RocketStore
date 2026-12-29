@@ -393,6 +393,7 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
                                job_say(SAY_ERR, "installer error 0x%08X", (unsigned)ret); break; }
         if (cb && pr.length) cb(user, pr.transferred, pr.length);
         if (pr.length && pr.transferred >= pr.length) break;
+        if (job_cancel) { plat_log("install: cancelled at %lu of %lu", pr.transferred, pr.length); ret = OS_CANCELLED; break; }
         if (pr.transferred != last_moved) { last_moved = pr.transferred; moved_at = plat_now(); }
         else if (plat_now() - moved_at > 90) {
             plat_log("install: no progress for 90 s at %lu of %lu", pr.transferred, pr.length);
@@ -427,6 +428,7 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
             have = 0;
             if (f) { if (fseeko(f, 0, SEEK_END) == 0) have = (unsigned long)ftello(f); fclose(f); }
             if (have >= pkg_size) break;
+            if (job_cancel) break;
             if (cb && pkg_size) cb(user, have, pkg_size);
             sceKernelUsleep(100000);
         }

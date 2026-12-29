@@ -153,6 +153,7 @@ static int socket_download(const char* url, const char* path, progress_fn cb, vo
         if (fwrite(buf, 1, (size_t)r, f) != (size_t)r) { status = -4; break; }
         done += (uint64_t)r;
         if (cb) cb(user, done, length);
+        if (job_cancel) { status = OS_CANCELLED; break; }
         if (length && done >= length) break;
     }
     fclose(f);
@@ -160,6 +161,8 @@ static int socket_download(const char* url, const char* path, progress_fn cb, vo
     if (status == 200 && length && done != length) status = -5;
     return status;
 }
+
+volatile int job_cancel;
 
 int net_download(const char* url, const char* path, progress_fn cb, void* user) {
     if (strncmp(url, "https://", 8) == 0) return https_download(url, path, cb, user);
@@ -183,6 +186,7 @@ int net_download(const char* url, const char* path, progress_fn cb, void* user) 
         if (fwrite(buf, 1, (size_t)r, f) != (size_t)r) { status = -4; break; }
         done += (uint64_t)r;
         if (cb) cb(user, done, length);
+        if (job_cancel) { status = OS_CANCELLED; break; }
     }
     fclose(f);
     http_close(&h);

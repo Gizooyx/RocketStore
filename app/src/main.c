@@ -432,6 +432,7 @@ static void* job_run(void* arg) {
     char path[160], line[256];
     snprintf(path, sizeof path, OS_TMP_DIR "/%s.pkg", a->id);
     job.step = 0; job.done = 0; job.total = a->size;
+    job_cancel = 0;
     /* 0 connect, 1 download: straight from the GitHub release (HTTPS, redirects followed by libSceHttp) */
     if (strncmp(a->url, "https://github.com/", 19) != 0) { snprintf(job.error, sizeof job.error, "No GitHub package URL"); goto out; }
     double t0 = plat_now();
@@ -442,6 +443,7 @@ static void* job_run(void* arg) {
     double secs = plat_now() - t0;
     plat_log("download %s: status %d (0x%08X), %llu bytes in %.1f s (%.2f MB/s)", a->id, st, (unsigned)st, (unsigned long long)job.done, secs,
              secs > 0 ? job.done / secs / 1e6 : 0);
+    if (st == OS_CANCELLED) { snprintf(job.error, sizeof job.error, "Cancelled"); unlink(path); goto out; }
     if (st != 200) { snprintf(job.error, sizeof job.error, "Download failed (0x%08X)", (unsigned)st); unlink(path); goto out; }
     job_say(SAY_OK, "download complete in %.1f s (%.1f MB/s)", secs, secs > 0 ? job.done / secs / 1e6 : 0);
     job_say(SAY_INFO, "checking package …");
@@ -504,6 +506,7 @@ static void* job_run(void* arg) {
     job.step = 3; job.done = 0; job.total = 0;
     job_say(SAY_INFO, "handing over to the PS4 installer …");
     int ret = plat_install_pkg(path, a->name, job_progress, NULL);
+    if (ret == OS_CANCELLED || job_cancel) { snprintf(job.error, sizeof job.error, "Cancelled"); unlink(path); goto out; }
     if (ret) { snprintf(job.error, sizeof job.error, "Install failed (0x%08X)", (unsigned)ret); goto out; }
     job_say(SAY_OK, "installed %s %s", a->name, a->app_ver[0] ? a->app_ver : a->release);
     job.step = 4;

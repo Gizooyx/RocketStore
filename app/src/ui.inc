@@ -588,6 +588,13 @@ static void draw_detail(void) {
             cy += lh;
         }
         if (job.running && fmodf((float)plat_now(), 1.0f) < 0.5f) gfx_rect(lx + 26, cy + 2, 12, 24, rgb(C_ACCENT));
+        if (job.running) { /* running: Cancel below the log */
+            const char* cl = job_cancel ? "Cancelling …" : "Cancel";
+            int cw = gfx_text_w(F_BOLD, 22, cl) + 80;
+            gfx_round_outline(x + 64, ly + lines_h + 22, cw, 60, R(16), 2, rgb(C_WARN));
+            gfx_text(F_BOLD, 22, cl, x + 64 + cw / 2, ly + lines_h + 39, rgb(C_WARN), 1, 0);
+            if (!job_cancel) gfx_button(2, x + 64 + cw + 40, ly + lines_h + 52, 18, rgb(C_CARD2));
+        }
         if (!job.running) { /* finished: offer the install again below the log */
             const char* lbl = failed ? "Try again" : NULL;
             if (lbl) {
@@ -1018,6 +1025,7 @@ static void button(int b) {
     if (detail >= 0) {
         if (b == PAD_CIRCLE) { detail = -1; confirm_unverified = 0; if (!job.running) say_count = 0; }
         else if (b == PAD_CROSS || b == PAD_TRIANGLE) install_pressed(detail);
+        else if (b == PAD_SQUARE && job.running && job.app == detail) { job_cancel = 1; plat_log("cancel pressed"); }
         else if (b == PAD_SQUARE && apps[detail].state != ST_GET) ask_uninstall(lib_row_of(detail));
         return;
     }

@@ -34,6 +34,8 @@ typedef struct {
 } Installed;
 int  plat_scan_installed(Installed* out, int max);
 typedef void (*progress_fn)(void* user, uint64_t done, uint64_t total);
+extern volatile int job_cancel; /* set by the Cancel button: downloads and installs stop with OS_CANCELLED */
+#define OS_CANCELLED (-99)
 int  plat_install_pkg(const char* path, const char* name, progress_fn cb, void* user);
 void plat_relaunch(void);
 
