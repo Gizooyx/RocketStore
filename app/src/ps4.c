@@ -279,6 +279,29 @@ int plat_scan_installed(Installed* out, int max) {
         n++;
     }
     closedir(d);
+    /* themes: /user/addcont/I0000000x/<content id>/ac.pkg, the title id is part of the content id */
+    DIR* ad = opendir("/user/addcont");
+    while (ad && (e = readdir(ad))) {
+        if (e->d_name[0] != 'I') continue;
+        char p[256];
+        snprintf(p, sizeof p, "/user/addcont/%s", e->d_name);
+        DIR* td = opendir(p);
+        struct dirent* c;
+        while (td && (c = readdir(td)) && n < max) {
+            if (strlen(c->d_name) < 17 || c->d_name[6] != '-' || c->d_name[16] != '_') continue;
+            char id[10];
+            memcpy(id, c->d_name + 7, 9); id[9] = 0;
+            bool dup = false;
+            for (int k = 0; k < n; k++) if (!strcmp(out[k].title_id, id)) dup = true;
+            if (dup) continue;
+            Installed* a = &out[n++];
+            memset(a, 0, sizeof *a);
+            snprintf(a->title_id, sizeof a->title_id, "%s", id);
+            a->addon = true;
+        }
+        if (td) closedir(td);
+    }
+    if (ad) closedir(ad);
     plat_log("installed apps: %d", n);
     return n;
 }
@@ -402,18 +425,6 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
             break;
         }
         sceKernelUsleep(100000);
-    }
-    if (ret == 0 && !is_app) {
-        /* not an app (a theme or other add-on): note where the system put it, for the library */
-        sceKernelUsleep(3000000);
-        const char* roots[] = {"/user/addcont", "/user/themes", "/user/app"};
-        for (int r = 0; r < 3; r++) {
-            DIR* d = opendir(roots[r]);
-            if (!d) continue;
-            struct dirent* e;
-            while ((e = readdir(d))) if (strstr(e->d_name, title_id)) plat_log("install %s: found %s/%s", title_id, roots[r], e->d_name);
-            closedir(d);
-        }
     }
     if (ret == 0 && is_app) {
         /* the installer has taken the package, but the system is still writing the app: removing the package or the

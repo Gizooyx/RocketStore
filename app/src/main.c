@@ -30,7 +30,7 @@ typedef struct {
     int want[2], tried[2];
 } App;
 
-typedef struct { char id[16], title[128], ver[16]; int app; Img* surf; Img* icon; int want, tried; } LibRow;
+typedef struct { char id[16], title[128], ver[16]; int app; Img* surf; Img* icon; int want, tried; bool addon; } LibRow;
 
 static App* apps; static int napps;
 static Installed installed[512]; static int ninst;
@@ -92,13 +92,13 @@ static void compute_states(void) {
         for (int k = 0; k < ninst; k++) {
             if (strcmp(installed[k].title_id, a->id) != 0) continue;
             a->inst = k;
-            int c = ver_cmp(a->app_ver, installed[k].app_ver);
+            int c = installed[k].addon ? 0 : ver_cmp(a->app_ver, installed[k].app_ver); /* themes carry no version */
             a->state = c > 0 ? ST_UPDATE : ST_INSTALLED;
         }
     }
     nlib = 0;
     for (int k = 0; k < ninst && nlib < 512; k++) {
-        if (is_game_id(installed[k].title_id)) continue;
+        if (is_game_id(installed[k].title_id) && !installed[k].addon) continue;
         LibRow* r = &lib[nlib];
         Img* keep_png = NULL; Img* keep_icon = NULL;
         if (strcmp(r->id, installed[k].title_id) == 0) { keep_png = r->surf; keep_icon = r->icon; }
@@ -109,6 +109,12 @@ static void compute_states(void) {
         r->surf = keep_png; r->icon = keep_icon; r->tried = keep_icon != NULL || keep_png != NULL;
         r->app = -1;
         for (int i = 0; i < napps; i++) if (apps[i].inst == k) r->app = i;
+        r->addon = installed[k].addon;
+        if (r->addon && r->app >= 0) { /* a theme has no title of its own here: take the catalog's */
+            snprintf(r->title, sizeof r->title, "%s", apps[r->app].name);
+            snprintf(r->ver, sizeof r->ver, "%s", apps[r->app].app_ver);
+        }
+        if (r->addon && r->app < 0) continue; /* a theme RocketStore does not know */
         nlib++;
     }
     /* updates first, then by name */

@@ -561,14 +561,14 @@ static void draw_detail(void) {
         else snprintf(pl, sizeof pl, "%s %d %%", job.step == 3 ? "Install" : "Download", (int)(p * 100));
         gfx_text(F_REG, 20, pl, x + 64, sy + 114, rgb(failed ? C_UP : C_DIM), 0, 0);
         /* the log */
-        int ly = sy + 158, lh = 34, lx = x + 64, lw = w - 128, lines_h = 7 * lh + 70;
+        int ly = sy + 158, lh = 34, lx = x + 64, lw = w - 128, lines_h = 6 * lh + 70;
         gfx_round(lx, ly, lw, lines_h, R(18), rgb(0x07051A));
         gfx_round_outline(lx, ly, lw, lines_h, R(18), 2, rgb(C_LINE));
         gfx_text(F_SEMI, 16, "INSTALL LOG", lx + 26, ly + 14, rgb(C_MUTED), 0, 0);
         static const uint32_t kc[] = {0xCFC6FF, 0x3CE1A6, 0xFF6B8B, 0xFFCC33};
         pthread_mutex_lock(&say_mu);
         int n = say_count, live = job.running && (job.step == 1 || job.step == 3) && job.total;
-        int first = n + live > 7 ? n + live - 7 : 0, row = 0;
+        int first = n + live > 6 ? n + live - 6 : 0, row = 0;
         for (int i = first; i < n; i++, row++) {
             char tl[16]; snprintf(tl, sizeof tl, "[%s]", say_buf[i].time);
             int tw = gfx_text(F_MONO, 20, tl, lx + 26, ly + 50 + row * lh, rgb(0x6F64B8), 0, 0);
@@ -588,21 +588,11 @@ static void draw_detail(void) {
             cy += lh;
         }
         if (job.running && fmodf((float)plat_now(), 1.0f) < 0.5f) gfx_rect(lx + 26, cy + 2, 12, 24, rgb(C_ACCENT));
-        if (job.running) { /* running: Cancel below the log */
-            const char* cl = job_cancel ? "Cancelling …" : "Cancel";
-            int cw = gfx_text_w(F_BOLD, 22, cl) + 80;
-            gfx_round_outline(x + 64, ly + lines_h + 22, cw, 60, R(16), 2, rgb(C_WARN));
-            gfx_text(F_BOLD, 22, cl, x + 64 + cw / 2, ly + lines_h + 39, rgb(C_WARN), 1, 0);
-            if (!job_cancel) gfx_button(2, x + 64 + cw + 40, ly + lines_h + 52, 18, rgb(C_CARD2));
-        }
-        if (!job.running) { /* finished: offer the install again below the log */
-            const char* lbl = failed ? "Try again" : NULL;
-            if (lbl) {
-                int bw = gfx_text_w(F_BOLD, 22, lbl) + 80;
-                gfx_round(x + 64, ly + lines_h + 22, bw, 60, R(16), rgb(C_ACCENT));
-                gfx_text(F_BOLD, 22, lbl, x + 64 + bw / 2, ly + lines_h + 39, rgb(0x120E33), 1, 0);
-                gfx_button(0, x + 64 + bw + 40, ly + lines_h + 52, 18, rgb(C_CARD2));
-            }
+        /* Cancel while it runs, Try again after a failure: a hint on the bottom line, like Back */
+        const char* hl = job.running ? (job_cancel ? "Cancelling …" : "Cancel") : failed ? "Try again" : NULL;
+        if (hl) {
+            if (!job_cancel) gfx_button(job.running ? 2 : 0, x + 84, y + h - 52, 20, rgb(C_CARD2));
+            gfx_text(F_SEMI, 22, hl, x + 118, y + h - 66, rgb(job.running ? C_WARN : C_DIM), 0, 0);
         }
     } else {
         const char* lbl = a->state == ST_UPDATE ? "Update" : a->state == ST_INSTALLED ? "Reinstall" : "Install";
@@ -610,7 +600,7 @@ static void draw_detail(void) {
         gfx_round(x + 64, by, bw, 72, R(18), rgb(a->state == ST_UPDATE ? C_UP : C_ACCENT));
         gfx_text(F_BOLD, 24, lbl, x + 64 + bw / 2, by + 22, rgb(0x120E33), 1, 0);
         gfx_button(0, x + 64 + bw + 44, by + 36, 20, rgb(C_CARD2));
-        if (a->state != ST_GET && strcmp(a->id, OS_TITLE_ID)) {
+        if (a->state != ST_GET && strcmp(a->id, OS_TITLE_ID) && !(a->inst >= 0 && installed[a->inst].addon)) {
             int ux = x + 64 + bw + 100, uw = gfx_text_w(F_BOLD, 24, "Uninstall") + 96;
             gfx_round_outline(ux, by, uw, 72, R(18), 2, rgb(C_WARN));
             gfx_text(F_BOLD, 24, "Uninstall", ux + uw / 2, by + 22, rgb(C_WARN), 1, 0);
@@ -871,6 +861,7 @@ static int un_ask = -1;
 static void ask_uninstall(int row) {
     if (row < 0 || row >= nlib) return;
     if (!strcmp(lib[row].id, OS_TITLE_ID)) { show_toast("RocketStore cannot uninstall itself"); return; }
+    if (lib[row].addon) { show_toast("Themes are removed in the PS4 settings: Themes"); return; }
     if (un_running || (job.running && job.app == lib[row].app)) { show_toast("Busy, try again in a moment"); return; }
     un_ask = row;
 }

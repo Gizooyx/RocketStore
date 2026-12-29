@@ -31,6 +31,7 @@ typedef struct {
     char title[128];
     char app_ver[16];
     uint64_t pkg_size;                /* size of /user/app/<id>/app.pkg */
+    bool addon;                       /* a theme in /user/addcont, not an app */
 } Installed;
 int  plat_scan_installed(Installed* out, int max);
 typedef void (*progress_fn)(void* user, uint64_t done, uint64_t total);
