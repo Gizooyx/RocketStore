@@ -73,7 +73,7 @@ __asm__(".intel_syntax noprefix\n"
 #define GOLDHEN_SDK_CMD_JAILBREAK 2
 
 /* ---------------------------------------------------------------- BGFT (private API, as in PS4-Store) */
-enum { BGFT_TASK_OPTION_INVISIBLE = 0x2, BGFT_TASK_OPTION_FORCE_UPDATE = 0x8 };
+enum { BGFT_TASK_OPTION_INVISIBLE = 0x2 };
 struct bgft_download_param {
     int user_id;
     int entitlement_type;
@@ -310,11 +310,21 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
     if (strncmp(pkg, "/data/", 6) == 0) snprintf(real, sizeof real, "/user%s", pkg);
     else snprintf(real, sizeof real, "%s", pkg);
     struct stat rs;
+    memset(&rs, 0, sizeof rs);
     plat_log("install: package path for the installer %s (%s)", real, stat(real, &rs) == 0 ? "exists" : "MISSING");
+    char cid[40] = {0};
+    FILE* cf = fopen(pkg, "rb");
+    if (cf) { fseek(cf, 0x40, SEEK_SET); fread(cid, 1, 36, cf); fclose(cf); }
     struct bgft_download_param_ex dp;
     memset(&dp, 0, sizeof dp);
+    /* user, content ID, package type and size let the installer treat a newer version as an update
+     * of the installed app (as OpenWorld and Swoop do) instead of refusing it as installed already */
+    dp.param.user_id = user_id;
     dp.param.entitlement_type = 5;
-    dp.param.id = "";
+    dp.param.id = cid;
+    dp.param.package_type = is_app ? "PS4GD" : "";
+    dp.param.package_sub_type = "";
+    dp.param.package_size = (unsigned long)rs.st_size;
     dp.param.content_url = real;
     dp.param.content_name = name;
     dp.param.icon_path = "/update/fakepic.png";
@@ -323,9 +333,6 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
     ret = sceBgftServiceIntDownloadRegisterTaskByStorageEx(&dp, &task);
     if (ret == (int)0x80990086) {
         /* a task for this package is still in the system's download list (an earlier failed try): remove it */
-        char cid[40] = {0};
-        FILE* f = fopen(pkg, "rb");
-        if (f) { fseek(f, 0x40, SEEK_SET); fread(cid, 1, 36, f); fclose(f); }
         int removed = 0;
         for (int sub = 0; sub < 16; sub++) {
             int old = -1;
@@ -339,49 +346,17 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
         job_say(SAY_WARN, "an old download entry is in the way: removed it, trying again");
         ret = sceBgftServiceIntDownloadRegisterTaskByStorageEx(&dp, &task);
     }
-    if (ret == (int)0x80990088 || ret == (int)0x80990015) {
-        /* the app is installed already: install over it, keeping the app and its data */
-        plat_log("install %s: installed already (0x%08X), installing over it", title_id, (unsigned)ret);
-        job_say(SAY_INFO, "installed already: installing over the current version");
-        dp.param.option = BGFT_TASK_OPTION_INVISIBLE | BGFT_TASK_OPTION_FORCE_UPDATE;
-        ret = sceBgftServiceIntDownloadRegisterTaskByStorageEx(&dp, &task);
-        plat_log("install %s: install over it: 0x%08X", title_id, (unsigned)ret);
-    }
-    if (ret == (int)0x80990088 || ret == (int)0x80990015) {
-        /* second way: the app installer's own overwrite, which keeps the installed app until it is replaced */
-        char cid[40] = {0};
-        FILE* f = fopen(pkg, "rb");
-        if (f) { fseek(f, 0x40, SEEK_SET); fread(cid, 1, 36, f); fclose(f); }
-        int prep = sceAppInstUtilAppPrepareOverwritePkg(real);
-        static uint8_t meta[512];
-        memset(meta, 0, sizeof meta);
-        int inst = sceAppInstUtilAppInstallPkg(real, meta);
-        plat_log("install %s: overwrite prepare 0x%08X, install 0x%08X", title_id, (unsigned)prep, (unsigned)inst);
-        if (inst == 0) {
-            pthread_mutex_unlock(&inst_mu);
-            for (int i = 0; i < 6000; i++) { /* up to 10 minutes */
-                uint32_t progress = 0;
-                int pr = sceAppInstUtilGetInstallProgress(cid, &progress);
-                if (cb) cb(user, progress, 100);
-                if (i > 10 && !sceAppInstUtilAppIsInInstalling(cid)) { plat_log("install %s: overwrite done (%u %%, 0x%08X)", title_id, progress, (unsigned)pr); break; }
-                sceKernelUsleep(100000);
-            }
-            unlink(pkg);
-            return 0;
-        }
-        ret = (int)0x80990088;
-    }
     if ((ret == (int)0x80990088 || ret == (int)0x80990015) && strcmp(title_id, OS_TITLE_ID) == 0) {
         /* never remove RocketStore itself: it could not install the new version afterwards */
-        job_say(SAY_ERR, "the system refused to install over RocketStore: install the package from /data/pkg");
+        plat_log("install %s: this version is installed already (0x%08X)", title_id, (unsigned)ret);
+        job_say(SAY_ERR, "this version of RocketStore is installed already");
         goto fail;
     }
     if (ret == (int)0x80990088 || ret == (int)0x80990015) {
         /* last resort for other apps, as PS4-Store does: remove the app and register again */
         plat_log("install %s: reinstall (0x%08X)", title_id, (unsigned)ret);
-        job_say(SAY_WARN, "could not install over it: removing the old version first");
+        job_say(SAY_WARN, "this version is installed already: reinstalling");
         if ((ret = sceAppInstUtilAppUnInstall(title_id)) != 0) goto fail;
-        dp.param.option = BGFT_TASK_OPTION_INVISIBLE;
         ret = sceBgftServiceIntDownloadRegisterTaskByStorageEx(&dp, &task);
     }
     plat_log("install: task %d (0x%08X), starting", task, (unsigned)ret);
