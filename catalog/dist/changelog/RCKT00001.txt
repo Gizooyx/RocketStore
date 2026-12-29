@@ -1,1 +1,1 @@
-New Cancel button for running downloads and installs. Themes install as add-on content, and a stuck install now stops with a clear message.
+Installed themes now show as installed and appear in the Library. Cancel and Try again sit inside the install window.
