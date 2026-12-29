@@ -1,1 +1,1 @@
-Full Changelog : v0.6.1...v0.6.2
+Update test: the store installs its own update over the old version and starts again. The update window now shows what is new.
