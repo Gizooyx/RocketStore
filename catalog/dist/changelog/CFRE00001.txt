@@ -1,0 +1,1 @@
+Arabic and Brazilian Portuguese for the web interface and PS4 app.  •  Move, resize and hide face buttons individually, or keep them grouped.  •  Reset individual controls in the layout editor.  •  Updated Xbox-button troubleshooting for Chrome and Edge on Windows.

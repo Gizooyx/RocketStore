@@ -1,0 +1,1 @@
+Instalar en una PS4 con GoldHEN: copia el .pkg a un pendrive (exFAT) y abre el Package Installer de GoldHEN.

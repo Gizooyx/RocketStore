@@ -1,0 +1,52 @@
+name: Catalog
+
+# Refreshes the store catalog every day: new projects and releases from GitHub, icons, firmware
+# and languages, SHA-256 digests, release notes and categories. Commits catalog/ when it changed.
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ImageMagick
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick
+
+      - name: Refresh catalog
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ROCKETSTORE_DELAY: "0.5"
+        run: |
+          python3 -I tools/discover.py
+          python3 -I tools/icons.py
+          python3 -I tools/pkgmeta.py
+          python3 -I tools/digests.py
+          python3 -I tools/describe.py
+          python3 -I tools/changelog.py
+          python3 -I tools/categorize.py
+          python3 -I tools/dist.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog
+          if git diff --cached --quiet; then echo "catalog unchanged"; exit 0; fi
+          git commit -m "Catalog update $(date -u +%Y-%m-%d)"
+          git push

@@ -1,0 +1,1 @@
+Moonlight PS4 1.1.0  •  Bump de versión de la app y del empaquetado a 1.1.0 .  •  Notas  •  APPVER / VERSION del .pkg → 1.1.0  •  Artefacto esperado: Moonlight-1.1.0.pkg  •  Compila con scripts/buildpkg.sh para generar el paquete instalable.

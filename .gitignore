@@ -1,0 +1,18 @@
+# local toolchain and build output
+toolchain/
+app/build/
+app/eboot.bin
+app/pkg.gp4
+app/sce_sys/param.sfo
+app/*.pkg
+
+# laptop-only working files
+downloads/
+preview/
+design/
+__pycache__/
+*.part
+
+# review lists and store comparisons stay local
+catalog/review*
+catalog/pkgzone-missing.json

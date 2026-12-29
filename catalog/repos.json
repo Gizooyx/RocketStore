@@ -1,0 +1,4219 @@
+{
+"phantomptr/ps5upload": {
+"repo": "phantomptr/ps5upload",
+"stars": 2019,
+"description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"backup",
+"docker",
+"file-manager",
+"file-transfer",
+"game-library",
+"homebrew",
+"mcp",
+"pkg-installer",
+"playstation",
+"playstation-5",
+"ps5",
+"ps5-homebrew",
+"ps5-jailbreak",
+"ps5upload",
+"react",
+"remote-play",
+"rust",
+"save-manager",
+"self-hosted",
+"tauri"
+]
+},
+"bucanero/apollo-ps4": {
+"repo": "bucanero/apollo-ps4",
+"stars": 756,
+"description": "Apollo Save Tool (PS4)",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": [
+"ps4",
+"save-editor",
+"save-manager",
+"savegame",
+"savegame-editor"
+]
+},
+"xXxTheDarkprogramerxXx/PS4_Tools": {
+"repo": "xXxTheDarkprogramerxXx/PS4_Tools",
+"stars": 381,
+"description": "Collection Of Open Source PS4 Tools all in one Library All Written in C#",
+"license": "LGPL-3.0",
+"fork": false,
+"pushed": "2022-12-08",
+"topics": [
+"csharp",
+"neighborhood",
+"pkg",
+"playstation",
+"ps1",
+"ps4",
+"ps4-pkg",
+"rco",
+"rcos",
+"unity"
+]
+},
+"ItsJokerZz/FPKGi": {
+"repo": "ItsJokerZz/FPKGi",
+"stars": 370,
+"description": "FPKGi is an open-source clone of the PKGi homebrew by Bucanero for PSP, Vita, and PS3. It retains the beloved functionality, UI, background image, and music while bringing the experience back to the latest console generations. It supports custom fake package (FPKG) content via .json files & more! It's ideal for game preservation and personal use.",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-01-28",
+"topics": [
+"fpkg",
+"homebrew",
+"pkgi",
+"ps4",
+"ps5"
+]
+},
+"bucanero/PS4CheatsManager": {
+"repo": "bucanero/PS4CheatsManager",
+"stars": 370,
+"description": "PS4 Cheats Manager",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2025-12-17",
+"topics": [
+"cheats",
+"ps4"
+]
+},
+"iHaiDeeZ/DolphinPS4": {
+"repo": "iHaiDeeZ/DolphinPS4",
+"stars": 323,
+"description": "Dolphin (GameCube/Wii emulator) for jailbroken PS4: Vulkan on the PS4 GPU, PSP-style XMB menu, per-game settings",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-11-27",
+"topics": []
+},
+"iHaiDeeZ/WinePS4": {
+"repo": "iHaiDeeZ/WinePS4",
+"stars": 280,
+"description": "Wine 11 on the PS4: Windows programs and games on a jailbroken PS4, as a native app",
+"license": "LGPL-2.1",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"RafaelNGP/psbox-cloud-gaming": {
+"repo": "RafaelNGP/psbox-cloud-gaming",
+"stars": 275,
+"description": "Xbox Cloud Gaming app for PS5 Homebrew",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": []
+},
+"vcfg-labs/vcfg": {
+"repo": "vcfg-labs/vcfg",
+"stars": 254,
+"description": "VCFG: optical-flow frame generation plugin for GoldHEN homebrew",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"ChiricoG/OneFamily": {
+"repo": "ChiricoG/OneFamily",
+"stars": 252,
+"description": "OneFamily is a high-performance background daemon for jailbroken PlayStation 4 consoles running GoldHEN that allows unsupported USB controller compatibility,",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": []
+},
+"JVK3R/JobeesLair-PS4": {
+"repo": "JVK3R/JobeesLair-PS4",
+"stars": 249,
+"description": "Jobee'sLair for PS4: a store app for jailbroken PS4 consoles (GoldHEN). Releases only.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"iHaiDeeZ/Crema": {
+"repo": "iHaiDeeZ/Crema",
+"stars": 249,
+"description": "Crema: Wii U emulator for PS4 (jailbroken, homebrew), based on Cemu",
+"license": "MPL-2.0",
+"fork": false,
+"pushed": "2026-10-20",
+"topics": []
+},
+"cy33hc/ps4-ezremote-client": {
+"repo": "cy33hc/ps4-ezremote-client",
+"stars": 201,
+"description": "",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"Xyhlo/SSPI": {
+"repo": "Xyhlo/SSPI",
+"stars": 196,
+"description": "Super Simple Package Installer: PS4 homebrew for package search, resumable downloads, archive extraction and installation, with Real-Debrid and TorBox support. Beta source release.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-10-23",
+"topics": [
+"goldhen",
+"homebrew",
+"package-manager",
+"ps4"
+]
+},
+"arturofuentes1988/EmuSuNi": {
+"repo": "arturofuentes1988/EmuSuNi",
+"stars": 169,
+"description": "Twenty classic consoles and arcade boards in one launcher for jailbroken PS4 (GoldHEN): HD, cheats, RetroAchievements",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-16",
+"topics": [
+"dreamcast",
+"emulator",
+"game-boy",
+"game-boy-advance",
+"goldhen",
+"homebrew",
+"libretro",
+"nes",
+"nintendo-64",
+"nintendo-ds",
+"playstation",
+"ps4",
+"ps4-homebrew",
+"psp",
+"retro-gaming",
+"snes",
+"snes9x",
+"super-nintendo",
+"vulkan"
+]
+},
+"lastrowcritic/null-store-ps4": {
+"repo": "lastrowcritic/null-store-ps4",
+"stars": 165,
+"description": "PS4 homebrew game catalogue and BitTorrent download manager for HEN-enabled consoles, with optional background downloads and in-app PKG installation.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-25",
+"topics": [
+"background-downloads",
+"bittorrent",
+"download-manager",
+"game-catalog",
+"goldhen",
+"pkg-installer",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"ps4-torrent",
+"torrent-client"
+]
+},
+"s0liton/RommPS": {
+"repo": "s0liton/RommPS",
+"stars": 157,
+"description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": [
+"game-library",
+"playstation",
+"playstation-5",
+"playstation5",
+"prospero-managed",
+"ps4",
+"ps4-homebrew",
+"ps4-jailbreak",
+"ps5",
+"ps5-homebrew",
+"ps5-jailbreak",
+"ps5-tools",
+"recompstore",
+"retro-gaming",
+"retroarch",
+"retrogaming",
+"romm",
+"rommapp",
+"save-sync"
+]
+},
+"NarYuki/PS4-EDK2": {
+"repo": "NarYuki/PS4-EDK2",
+"stars": 140,
+"description": "UEFI (EDK II) firmware for the PS4, with 42EDK II - the on-console manager app",
+"license": null,
+"fork": false,
+"pushed": "2026-12-24",
+"topics": []
+},
+"e1z0/PS4-Games-Installer": {
+"repo": "e1z0/PS4-Games-Installer",
+"stars": 137,
+"description": "A game library manager for jailbroken PS4 consoles. Browse remote catalogs, install packages, launch games, and organize your collection.",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-11-15",
+"topics": []
+},
+"0x199/ps4-ipi": {
+"repo": "0x199/ps4-ipi",
+"stars": 125,
+"description": "PS4 Internal PKG Installer",
+"license": null,
+"fork": false,
+"pushed": "2023-01-27",
+"topics": []
+},
+"Al-Azif/ps4-payload-guest": {
+"repo": "Al-Azif/ps4-payload-guest",
+"stars": 124,
+"description": "Bin Loader PKG for the PlayStation 4",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-03-28",
+"topics": []
+},
+"nueex/ps-mtp-explorer": {
+"repo": "nueex/ps-mtp-explorer",
+"stars": 119,
+"description": "High-speed USB MTP file manager supporting direct PKG installation for jailbroken PS4 consoles by nueex.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-21",
+"topics": [
+"file-manager",
+"goldhen",
+"mtp",
+"phone-to-ps4",
+"pkg-installation",
+"pkg-installer",
+"ps4",
+"ps4-homebrew",
+"ps4-tools",
+"usb-transfer"
+]
+},
+"iHaiDeeZ/OrbisWeb": {
+"repo": "iHaiDeeZ/OrbisWeb",
+"stars": 119,
+"description": "A WebKit browser for jailbroken PS4 consoles: WPE WebKit 2.54.2 with JIT, WebAssembly, WebGL, WebGPU, tabs, downloads and extensions",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-07",
+"topics": [
+"browser",
+"goldhen",
+"ps4",
+"ps4-homebrew",
+"webkit",
+"wpe"
+]
+},
+"iHaiDeeZ/Resonance": {
+"repo": "iHaiDeeZ/Resonance",
+"stars": 103,
+"description": "Resonance: a Dreamcast emulator for jailbroken PS4, based on Flycast",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-10-20",
+"topics": []
+},
+"iHaiDeeZ/M33": {
+"repo": "iHaiDeeZ/M33",
+"stars": 96,
+"description": "M33 (March33): PPSSPP PSP emulator for jailbroken PS4 homebrew, by ShiroKlein",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-11-06",
+"topics": []
+},
+"asp11edgr/XCloud4": {
+"repo": "asp11edgr/XCloud4",
+"stars": 90,
+"description": "Unofficial native Xbox Cloud Gaming client for PS4 (GoldHEN). Free software, GPL-3.0.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-09",
+"topics": [
+"goldhen",
+"homebrew",
+"openorbis",
+"ps4",
+"xbox-cloud-gaming"
+]
+},
+"MoHadiShibli/Control4Free": {
+"repo": "MoHadiShibli/Control4Free",
+"stars": 88,
+"description": "Use your phone or PC as a PS4 Virtual DualShock everywhere: The menus, and in every game. A GoldHEN payload with up to four virtual DualShock 4 controllers.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-23",
+"topics": [
+"controller",
+"dualsense",
+"dualshock4",
+"gamepad",
+"goldhen",
+"homebrew",
+"jailbreak",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"ps4-payload",
+"virtual-controller",
+"websocket",
+"xbox-controller"
+]
+},
+"iHaiDeeZ/HENkaku-PS4": {
+"repo": "iHaiDeeZ/HENkaku-PS4",
+"stars": 83,
+"description": "HENkaku: PS Vita games on the PS4 (Vita3K port for jailbroken PS4)",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-10-31",
+"topics": []
+},
+"JaimeJimenezG/Moonlight-ps4": {
+"repo": "JaimeJimenezG/Moonlight-ps4",
+"stars": 73,
+"description": "A moonlight Client for PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-02",
+"topics": []
+},
+"alexutzusoft/btaudio4": {
+"repo": "alexutzusoft/btaudio4",
+"stars": 71,
+"description": "PS4 Bluetooth Audio (any firmware)",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"bluetooth",
+"entry4",
+"goldhen",
+"homebrew",
+"payload",
+"ps4"
+]
+},
+"01cedric/WoWPS": {
+"repo": "01cedric/WoWPS",
+"stars": 70,
+"description": "A World of Warcraft Client for PS4",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless": {
+"repo": "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
+"stars": 65,
+"description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"battle-network",
+"emulation",
+"game-boy-advance",
+"gba",
+"handheld",
+"mega-man-battle-network",
+"megaman",
+"mgba",
+"portmaster",
+"procedural-generation",
+"recompa",
+"retro-gaming",
+"rockman",
+"rockman-exe",
+"rocknix",
+"roguelike",
+"sdl2"
+]
+},
+"alechurri/nx-on-orbis": {
+"repo": "alechurri/nx-on-orbis",
+"stars": 60,
+"description": "Experimental port of the Eden Switch emulator to a jailbroken PS4 Pro (closed experiment, open for anyone to continue). Not affiliated with Eden; built with AI. No keys, firmware or games.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-07",
+"topics": []
+},
+"victorrjimenezz/PS4-4PT": {
+"repo": "victorrjimenezz/PS4-4PT",
+"stars": 59,
+"description": "PS4 Advanced Packaging Tool",
+"license": null,
+"fork": false,
+"pushed": "2022-03-23",
+"topics": [
+"advanced",
+"advanced-packaging-tool",
+"apt",
+"homebrew",
+"open-orbis",
+"orbis",
+"package",
+"package-management",
+"package-manager",
+"packaging",
+"ps4",
+"ps4-jailbreak",
+"tool"
+]
+},
+"OlusenBg/Omni-Station": {
+"repo": "OlusenBg/Omni-Station",
+"stars": 57,
+"description": "Omni-Station is a .pkg app on jailbroken Playstation to emulate switch games. This repo does not promote piracy.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": [
+"eden",
+"eden-emulator",
+"eden-switch",
+"eden-switch-emulator",
+"gaming",
+"goldhen",
+"goldhen-ps4",
+"homebrew",
+"nintendo",
+"ps4",
+"ps4-emulator",
+"ps4-homebrew",
+"ps4-jailbreak",
+"ps4jailbreak",
+"switch",
+"switch-emulation"
+]
+},
+"iHaiDeeZ/rcps3": {
+"repo": "iHaiDeeZ/rcps3",
+"stars": 53,
+"description": "RPCS3 (PS3 emulator) for jailbroken PS4 (GoldHEN): LLVM PPU/SPU recompilers and Vulkan on RADV/GNM",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-01",
+"topics": []
+},
+"iHaiDeeZ/xemu-ps4": {
+"repo": "iHaiDeeZ/xemu-ps4",
+"stars": 51,
+"description": "xemu (original Xbox emulator) ported to jailbroken PS4: Vulkan on RADV/GNM, PS4 frontend. Paused: boots Halo 2 to its title screen at ~1 fps.",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-11-26",
+"topics": []
+},
+"NeomaMonroy/DuckStation-PS4": {
+"repo": "NeomaMonroy/DuckStation-PS4",
+"stars": 50,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-21",
+"topics": []
+},
+"Navinas3460/Stremio-PS4": {
+"repo": "Navinas3460/Stremio-PS4",
+"stars": 47,
+"description": "Stremio for the PS4",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-24",
+"topics": []
+},
+"kelvinries/PS4-Download-Manager": {
+"repo": "kelvinries/PS4-Download-Manager",
+"stars": 46,
+"description": "Gerenciador de downloads para PS4 com GoldHEN: baixa, extrai e instala PKGs pelo celular ou PC | PS4 download manager for GoldHEN",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": [
+"download-manager",
+"goldhen",
+"homebrew",
+"jailbreak",
+"openorbis",
+"pkg-installer",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"ps4-jailbreak"
+]
+},
+"TheDa3/The-Screen-Mirroring": {
+"repo": "TheDa3/The-Screen-Mirroring",
+"stars": 46,
+"description": "PS4 Screen Mirroring",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-08",
+"topics": []
+},
+"saawant12/orbit-store-ps4": {
+"repo": "saawant12/orbit-store-ps4",
+"stars": 42,
+"description": "A modern PS4 download manager with a native TV app, phone controls and Orbit Zero for Mac, Windows and Linux.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-01",
+"topics": [
+"download-manager",
+"homebrew",
+"payload",
+"playstation4",
+"ps4"
+]
+},
+"plastikman/orbis-win": {
+"repo": "plastikman/orbis-win",
+"stars": 41,
+"description": "Bringing RADV (and eventually a Windows runtime) up on a PS4 Pro under Orbis OS \u2014 no Linux, no dual boot",
+"license": "LGPL-2.1",
+"fork": false,
+"pushed": "2026-12-02",
+"topics": []
+},
+"phantomptr/ps4upload": {
+"repo": "phantomptr/ps4upload",
+"stars": 39,
+"description": "Send games, apps and homebrew to a jailbroken PS4, and manage the console from your computer, phone or browser.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"android",
+"docker",
+"file-transfer",
+"goldhen",
+"homebrew",
+"ios",
+"mcp",
+"pkg-installer",
+"playstation4",
+"ps4",
+"ps4-homebrew",
+"ps4-jailbreak",
+"ps4upload",
+"remote-play",
+"rust",
+"save-manager",
+"self-hosted",
+"tauri"
+]
+},
+"Salru13/JkFlow": {
+"repo": "Salru13/JkFlow",
+"stars": 39,
+"description": "Run your own PC copy of Blur on a PS4.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-17",
+"topics": []
+},
+"aidam1980/ps4-plugins-manager": {
+"repo": "aidam1980/ps4-plugins-manager",
+"stars": 38,
+"description": "A homebrew application for PlayStation 4 that lets you manage game plugins, assign plugins to multiple games, configure default plugins, and edit or back up \"plugins.ini\" directly from your console.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-13",
+"topics": [
+"ps4",
+"ps4-homebrew"
+]
+},
+"iHaiDeeZ/KBM-PS4": {
+"repo": "iHaiDeeZ/KBM-PS4",
+"stars": 36,
+"description": "A USB keyboard and mouse as a DualShock 4 on a jailbroken PS4: a GoldHEN payload and a homebrew app",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-02",
+"topics": []
+},
+"Vld439/PS4Mount-PS4": {
+"repo": "Vld439/PS4Mount-PS4",
+"stars": 35,
+"description": "PS4 fake PKGs played straight from an exFAT USB drive on a jailbroken PS4, without installing them. PS4 port of PS4Mount by gasb07.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": []
+},
+"realityofai32-stack/PS4-IPTV-STREMIO": {
+"repo": "realityofai32-stack/PS4-IPTV-STREMIO",
+"stars": 34,
+"description": "Stremio and IPTV player for jailbroken PS4: Stremio add-ons, Xtream Codes, M3U, Stalker, live TV with guide, torrents, Jellyfin / Emby, 4K, HDR and Dolby / DTS. Free and open source.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"4k",
+"hdr",
+"homebrew",
+"iptv",
+"iptv-client",
+"live-tv",
+"m3u",
+"m3u8",
+"media-player",
+"mpv",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"stremio",
+"stremio-addon",
+"stremio-addons",
+"torrent",
+"v7-iptv",
+"v7-player",
+"xtream-codes"
+]
+},
+"iHaiDeeZ/OpenNOW-PS4": {
+"repo": "iHaiDeeZ/OpenNOW-PS4",
+"stars": 34,
+"description": "GeForce NOW cloud gaming for jailbroken PS4 (GoldHEN): the PS4 port of OpenNOW PS5",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-01",
+"topics": []
+},
+"SirHumza/orbisRPC": {
+"repo": "SirHumza/orbisRPC",
+"stars": 30,
+"description": "Discord Rich Presence for jailbroken PS4 (GoldHEN): show your game, cover art and play timer. Runs on-console with no PC at runtime.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-23",
+"topics": [
+"console-gaming",
+"discord",
+"discord-rich-presence",
+"discord-rpc",
+"discord-status",
+"goldhen",
+"goldhen-payload",
+"homebrew",
+"jailbreak",
+"orbisrpc",
+"payload",
+"playstation-4",
+"presence",
+"ps4",
+"ps4-discord",
+"ps4-discord-rich-presence",
+"ps4-gaming",
+"ps4-homebrew",
+"ps4-jailbreak",
+"rich-presence"
+]
+},
+"X-F1REBALL-X/HearBridge-PS4": {
+"repo": "X-F1REBALL-X/HearBridge-PS4",
+"stars": 29,
+"description": "Bluetooth audio for PlayStation 4 via a USB dongle and GoldHEN",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-17",
+"topics": [
+"a2dp",
+"bluetooth",
+"goldhen",
+"homebrew",
+"jailbreak",
+"ps4"
+]
+},
+"felipebasurto/caliza": {
+"repo": "felipebasurto/caliza",
+"stars": 28,
+"description": "Native PlayStation 2 emulator for PS4, ported from PCSX2.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-18",
+"topics": [
+"emulator",
+"homebrew",
+"openorbis",
+"pcsx2",
+"ps2",
+"ps4",
+"ps4-homebrew",
+"vulkan"
+]
+},
+"sausage88/OrangeBox-PS4": {
+"repo": "sausage88/OrangeBox-PS4",
+"stars": 27,
+"description": "Native port HL2 on PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-11",
+"topics": []
+},
+"felipebasurto/Lodestar-PS4": {
+"repo": "felipebasurto/Lodestar-PS4",
+"stars": 26,
+"description": "PS4 homebrew utility for managing and mounting local packages from USB or console storage.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": [
+"c",
+"homebrew",
+"payload",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"usb-storage"
+]
+},
+"CyreneLauncher/CyreneLauncher": {
+"repo": "CyreneLauncher/CyreneLauncher",
+"stars": 26,
+"description": "Slopified Minecraft Java edition launcher for Orbis, PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-10-10",
+"topics": [
+"homebrew",
+"ps4",
+"ps4-jailbreak"
+]
+},
+"josephguerra562-ux/forja-sx2": {
+"repo": "josephguerra562-ux/forja-sx2",
+"stars": 26,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": []
+},
+"LowganDev/PlaytubePS4": {
+"repo": "LowganDev/PlaytubePS4",
+"stars": 25,
+"description": "YouTube client for PS4 (GoldHEN homebrew) with SponsorBlock",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": [
+"adblock",
+"cpp",
+"ffmpeg",
+"goldhen",
+"homebrew",
+"jailbreak",
+"libmpv",
+"media-player",
+"openorbis",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"ps4-jailbreak",
+"return-youtube-dislike",
+"sponsorblock",
+"tv-app",
+"youtube",
+"youtube-client",
+"youtube-player",
+"youtube-shorts"
+]
+},
+"WetOttersPocket/NovaCore": {
+"repo": "WetOttersPocket/NovaCore",
+"stars": 23,
+"description": "Free NovaCore PS4 dashboard previews, release notes and community issue reporting",
+"license": null,
+"fork": false,
+"pushed": "2026-12-09",
+"topics": []
+},
+"SajjadRahim/OLL": {
+"repo": "SajjadRahim/OLL",
+"stars": 23,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"washaka81/KODI-for-PS4": {
+"repo": "washaka81/KODI-for-PS4",
+"stars": 22,
+"description": "Run KODI on the PS4 XMB, I love homebrew!",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-22",
+"topics": [
+"kodi",
+"ps4",
+"ps4-homebrew"
+]
+},
+"cy33hc/ps4-smb-client": {
+"repo": "cy33hc/ps4-smb-client",
+"stars": 22,
+"description": "",
+"license": "LGPL-2.1",
+"fork": false,
+"pushed": "2023-02-09",
+"topics": []
+},
+"Al-Azif/ps4-skeleton": {
+"repo": "Al-Azif/ps4-skeleton",
+"stars": 22,
+"description": "Spooky, scary skeleton!",
+"license": "0BSD",
+"fork": false,
+"pushed": "2021-12-23",
+"topics": []
+},
+"VityaSchel/ps4-app-merge-pkgs": {
+"repo": "VityaSchel/ps4-app-merge-pkgs",
+"stars": 22,
+"description": "Read-only mirror of https://git.hloth.dev/hloth/ps4-app-merge-pkgs",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2025-09-18",
+"topics": [
+"playstation-4",
+"playstation-homebrew",
+"ps4"
+]
+},
+"neiove/Sonic-Unleashed-Recompiled-Ps4": {
+"repo": "neiove/Sonic-Unleashed-Recompiled-Ps4",
+"stars": 21,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-23",
+"topics": []
+},
+"mitchshimy/PS4-Ambilight": {
+"repo": "mitchshimy/PS4-Ambilight",
+"stars": 20,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"jw-notes/FPKGiPLUS-PS4": {
+"repo": "jw-notes/FPKGiPLUS-PS4",
+"stars": 19,
+"description": "A package browser, downloader and installer for the PS4: your content lists, with covers, details and a download queue.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-21",
+"topics": [
+"ps4",
+"ps4-homebrew"
+]
+},
+"JVK3R/JoPlay": {
+"repo": "JVK3R/JoPlay",
+"stars": 19,
+"description": "A fast, modern player for jailbroken PS4s that works with Stremio add-ons.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-22",
+"topics": [
+"goldhen",
+"media-player",
+"ps4",
+"ps4-homebrew"
+]
+},
+"OnlyMoisties/XeMoFX": {
+"repo": "OnlyMoisties/XeMoFX",
+"stars": 19,
+"description": "",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-10-27",
+"topics": []
+},
+"ps5xploit/PS5-data-extractor-pkg": {
+"repo": "ps5xploit/PS5-data-extractor-pkg",
+"stars": 19,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-05-01",
+"topics": []
+},
+"alechurri/shipofharkinian-ps4": {
+"repo": "alechurri/shipofharkinian-ps4",
+"stars": 19,
+"description": "Experimental native PS4 port of Ship of Harkinian (Ocarina of Time PC port). No ROM or Sony binaries included.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-10-07",
+"topics": []
+},
+"Salru13/Jk4Speed": {
+"repo": "Salru13/Jk4Speed",
+"stars": 16,
+"description": "Play your own PC copy of Need for Speed: Most Wanted (2005) on a PS4. Two games in one launcher: the Black Edition with the Xbox 360 look - set your own look with 23 VISUALS sliders - and the original PC look in widescreen and 1080p.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-11-28",
+"topics": []
+},
+"marcussacana/PS4-OpenOrbis-Mono": {
+"repo": "marcussacana/PS4-OpenOrbis-Mono",
+"stars": 15,
+"description": "A Sample Mono Entrypoint for PS4 homebrews",
+"license": "Unlicense",
+"fork": false,
+"pushed": "2023-12-26",
+"topics": [
+"csharp",
+"homebrew",
+"mono",
+"playstation",
+"playstation-4",
+"sdk-example",
+"sdl2",
+"video-game"
+]
+},
+"AJfiles/AJ-GeforceNow-PS4": {
+"repo": "AJfiles/AJ-GeforceNow-PS4",
+"stars": 15,
+"description": "Cliente GeForce NOW nativo para PlayStation 4 (homebrew, firmware 9.00+, GoldHEN). No es un navegador ni un envoltorio web: implementa el protocolo completo del servicio.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-10-07",
+"topics": []
+},
+"kernel64/Harissa64-PS4": {
+"repo": "kernel64/Harissa64-PS4",
+"stars": 15,
+"description": "A Nintendo 64 emulator for jailbroken PS4 consoles (GoldHEN), the PS4 version of Harissa64",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-12",
+"topics": []
+},
+"FourZeroCode/PS4-YT-AdBlock-SponsorBlock-Installer": {
+"repo": "FourZeroCode/PS4-YT-AdBlock-SponsorBlock-Installer",
+"stars": 14,
+"description": "YouTube AdBlock + SponsorBlock for PlayStation 4 - AdlessTube",
+"license": null,
+"fork": false,
+"pushed": "2026-12-25",
+"topics": [
+"ad-block",
+"ad-blocker",
+"ad-blocking",
+"adblock",
+"cusa01015",
+"goldhen",
+"homebrew",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"sponsorblock",
+"youtube",
+"youtube-adblock",
+"youtube-adblocker"
+]
+},
+"ps4-homebrew-dev/ppsspp": {
+"repo": "ps4-homebrew-dev/ppsspp",
+"stars": 14,
+"description": "A port of PPSSPP to the PS4",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-07",
+"topics": []
+},
+"AldySan/ps4_remote_pkg_installer_nextgen": {
+"repo": "AldySan/ps4_remote_pkg_installer_nextgen",
+"stars": 13,
+"description": "PS4 homebrew that installs PKGs from any device on your network \u2014 legacy-compatible HTTP API + v2 REST API, live transfer dashboard with pause/resume/stop, crash-free offline mode, and parallel segmented downloads. Modern rewrite of flatz's Remote Package Installer.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-19",
+"topics": [
+"bgft",
+"c",
+"homebrew",
+"http-server",
+"openorbis",
+"pkg-installer",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"remote-install",
+"rest-api",
+"sdl2"
+]
+},
+"C2V4ZA/ORBIT": {
+"repo": "C2V4ZA/ORBIT",
+"stars": 13,
+"description": "ORBIT \u2014 Modern text & voice communication for PlayStation 3 and PlayStation 4, with PS3 \u2194 PS4 crossplay. Friends, messaging and communities. No PSN account required. AI-assisted development.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-04",
+"topics": [
+"cfw",
+"community",
+"crossplay",
+"goldhen",
+"homebrew",
+"messaging",
+"orbit",
+"playstation3",
+"playstation4",
+"ps3",
+"ps3hen",
+"ps4",
+"text-chat",
+"voice-chat"
+]
+},
+"PratikHackTR/PS4-PHStore": {
+"repo": "PratikHackTR/PS4-PHStore",
+"stars": 13,
+"description": "Playstation 4 Homebrew appstore",
+"license": null,
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"joojofc13-wq/ProCon": {
+"repo": "joojofc13-wq/ProCon",
+"stars": 13,
+"description": "PS4 homebrew plugin for using Keyboard & Mouse (for games that dont support KBM), Pro controller, DualSense, Xbox and generic USB controllers on modded PS4.",
+"license": null,
+"fork": false,
+"pushed": "2026-10-27",
+"topics": []
+},
+"laroping/ps4hub": {
+"repo": "laroping/ps4hub",
+"stars": 12,
+"description": "PS4 control panel homebrew with NTFS explorer/installer (PS4Hub) and Rust/Tauri 2 desktop PKG installer (PS4 Package Sender)",
+"license": null,
+"fork": false,
+"pushed": "2026-11-25",
+"topics": []
+},
+"noan511ee-dot/PBOX-PS4": {
+"repo": "noan511ee-dot/PBOX-PS4",
+"stars": 12,
+"description": "PBOX is an independent cloud-gaming homebrew project: PBOX provides an Xbox Cloud Gaming client for PS4 and PS5, while PBOX-NOW is a community-made PS4 client for NVIDIA GeForce NOW. Unofficial and not affiliated with these services.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"Andrewst22/xash3d-ps4-port": {
+"repo": "Andrewst22/xash3d-ps4-port",
+"stars": 12,
+"description": "Native Xash3D engine port for PS4 homebrew project.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-18",
+"topics": []
+},
+"spikespiegel1998/BetterWifi": {
+"repo": "spikespiegel1998/BetterWifi",
+"stars": 12,
+"description": "Save and switch between multiple Wi-Fi networks on a PS4 running GoldHEN",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-20",
+"topics": []
+},
+"sausage88/CSS-PS4": {
+"repo": "sausage88/CSS-PS4",
+"stars": 11,
+"description": "Native port CSS on PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-11",
+"topics": []
+},
+"worldchane/snesui": {
+"repo": "worldchane/snesui",
+"stars": 11,
+"description": "ALLESIU: emulador de consolas cl\u00e1sicas y arcade para PS4 con GoldHEN (SNES, NES, GB, GBA, Mega Drive, Neo Geo, CPS y m\u00e1s)",
+"license": null,
+"fork": false,
+"pushed": "2026-10-22",
+"topics": []
+},
+"JJXB/Jill-EX": {
+"repo": "JJXB/Jill-EX",
+"stars": 11,
+"description": "Jill of the Jungle \"Jill-EX\" Engine.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"Salru13/JkPro": {
+"repo": "Salru13/JkPro",
+"stars": 10,
+"description": "JkPro: PS4 homebrew launcher for your own PES 2013 PC copy: native 1080p High 60, and online play on ThirteenServer (online needs patch 1.04 + Data Pack 6, imported via DATA PACKS)",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-11-28",
+"topics": [
+"homebrew",
+"online",
+"pes2013",
+"ps4",
+"wine"
+]
+},
+"hzhreal/SaveMaestro": {
+"repo": "hzhreal/SaveMaestro",
+"stars": 10,
+"description": "Application to resign, decrypt and re-region PS4 saves.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2023-11-09",
+"topics": []
+},
+"ehpit/ehpit-Projeto-1": {
+"repo": "ehpit/ehpit-Projeto-1",
+"stars": 10,
+"description": "Um gerenciador de downloads de homebrew PS4. Vers\u00e3o 1.0.0 \u00b7 Criado por EHPIT. UM ENTUSIASTA DA TECNOLOGIA",
+"license": null,
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"jw-notes/Librarian": {
+"repo": "jw-notes/Librarian",
+"stars": 9,
+"description": "A homebrew application reader for the PlayStation 4: Wikipedia and Kiwix collections, ebooks, comics, Documents and audiobooks.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-19",
+"topics": [
+"ps4",
+"ps4-homebrew"
+]
+},
+"ps4-homebrew-dev/flycast": {
+"repo": "ps4-homebrew-dev/flycast",
+"stars": 9,
+"description": "A port of flycast to the PS4",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-07",
+"topics": []
+},
+"iHaiDeeZ/SRB2-PS4": {
+"repo": "iHaiDeeZ/SRB2-PS4",
+"stars": 9,
+"description": "Sonic Robo Blast 2 for jailbroken PS4 (GoldHEN homebrew): software renderer on VideoOut, DualShock 4, SDL2 audio",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-22",
+"topics": []
+},
+"Ayoub-BLM/PS4_Plugins_Manager": {
+"repo": "Ayoub-BLM/PS4_Plugins_Manager",
+"stars": 9,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-15",
+"topics": []
+},
+"thedavidweng/orbiscast": {
+"repo": "thedavidweng/orbiscast",
+"stars": 8,
+"description": "Stream from a jailbroken PS4 or PS5 straight to Twitch, YouTube, Bilibili or any RTMP server.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": [
+"bilibili",
+"c11",
+"goldhen",
+"h264",
+"live-streaming",
+"orbis",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"ps5",
+"rtmp",
+"streaming",
+"twitch",
+"youtube"
+]
+},
+"LowganDev/PlayfinPS4": {
+"repo": "LowganDev/PlayfinPS4",
+"stars": 8,
+"description": "Playfin: Jellyfin client for PS4 PlayStation 4.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-16",
+"topics": [
+"goldhen",
+"homebrew",
+"jellyfin",
+"jellyfin-client",
+"live-tv",
+"media-player",
+"playstation-4",
+"ps4",
+"ps4-homebrew"
+]
+},
+"joaopradott-spec/TPSLauncher": {
+"repo": "joaopradott-spec/TPSLauncher",
+"stars": 8,
+"description": "Port do TLauncher (Minecraft Java Launcher) para PS4 desbloqueado (Homebrew PKG / Orbis).",
+"license": null,
+"fork": false,
+"pushed": "2026-12-09",
+"topics": [
+"goldhen",
+"goldhen-payload",
+"goldhen-plugin",
+"goldhen-ps4",
+"minecraft",
+"orbis",
+"pkg",
+"port",
+"portable",
+"ps4",
+"ps4-homebrew",
+"ps4-jailbreak",
+"recomp",
+"recompilation",
+"tlauncher",
+"tlauncher-alternative"
+]
+},
+"Salru13/JKIV": {
+"repo": "Salru13/JKIV",
+"stars": 8,
+"description": "GTA IV and Vice City Nextgen on PS4: launcher, Wine runtime, native DXVK. Up to 60 FPS. Bring your own game.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": [
+"gtaiv",
+"homebrew",
+"ps4",
+"vice-city",
+"wine"
+]
+},
+"Pauloxzak/atlas-trophy-tool": {
+"repo": "Pauloxzak/atlas-trophy-tool",
+"stars": 8,
+"description": "On-console PS4 homebrew trophy tool for firmware 14.00 and GoldHEN",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-17",
+"topics": []
+},
+"gatnooro/Ship-of-harkinian-Vulkan-ps4": {
+"repo": "gatnooro/Ship-of-harkinian-Vulkan-ps4",
+"stars": 8,
+"description": "A experimental ship of harkinian port for ps4 using vulkan (supports mods and hight quality textures)",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-11-16",
+"topics": []
+},
+"iHaiDeeZ/Conker-PS4": {
+"repo": "iHaiDeeZ/Conker-PS4",
+"stars": 8,
+"description": "Conker's Bad Fur Day: Recompiled (N64Recomp + RT64) on jailbroken PS4 (GoldHEN): native static recomp, RT64 on Vulkan through RADV, L3+R3 quick menu, save states. Bring your own ROM.",
+"license": null,
+"fork": false,
+"pushed": "2026-10-25",
+"topics": []
+},
+"jw-notes/JellyFin-PS4": {
+"repo": "jw-notes/JellyFin-PS4",
+"stars": 7,
+"description": "A native Jellyfin client for PS4 consoles, built with the OpenOrbis toolchain.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-01",
+"topics": [
+"homebrew",
+"jellyfin-client",
+"ps4",
+"ps4-homebrew",
+"ps4homebrew"
+]
+},
+"PortIS4/PortIS-Store": {
+"repo": "PortIS4/PortIS-Store",
+"stars": 7,
+"description": "A homebrew store featuring game ports, emulators, apps, and other stores; it is currently under development, so don't expect too much.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-06",
+"topics": [
+"goldhen",
+"goldhen-ps4",
+"ps4",
+"ps4-homebrew",
+"ps4-jailbreak",
+"ps4jailbreak"
+]
+},
+"demagoc3-cpu/playstation_installer": {
+"repo": "demagoc3-cpu/playstation_installer",
+"stars": 7,
+"description": "Installer and downloader PKG for Playstation 4 (Payload protocol)",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-10-29",
+"topics": []
+},
+"NichlasEk/pornhub-ps4": {
+"repo": "NichlasEk/pornhub-ps4",
+"stars": 7,
+"description": "Native C++17 Pornhub homebrew client for PlayStation 4 (6-core Jaguar pipeline, Piglet OpenGL ES 2.0, HLS MPEG-TS & fMP4)",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-21",
+"topics": []
+},
+"kizeo404/Alice-ps4-launcher": {
+"repo": "kizeo404/Alice-ps4-launcher",
+"stars": 7,
+"description": "Play your own PC copy of Alice: Madness Returns on a PS4 with GoldHEN",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-20",
+"topics": []
+},
+"Fraudware/VITA4": {
+"repo": "Fraudware/VITA4",
+"stars": 7,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-25",
+"topics": []
+},
+"Fraudware/PShare-PS4": {
+"repo": "Fraudware/PShare-PS4",
+"stars": 7,
+"description": "PShare for jailbroken PS4 (GoldHEN): send screenshots and clips to Discord, Telegram, Catbox, Litterbox, HTTP or USB. Port of PShare 1.0 for PS5 by StonedModder.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-17",
+"topics": []
+},
+"birth1mark/picoplay-ps4": {
+"repo": "birth1mark/picoplay-ps4",
+"stars": 6,
+"description": "PicoPlay - Native 8-Bit Fantasy Console Player & Arcade for PlayStation 4 (OpenOrbis)",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-11-29",
+"topics": [
+"celeste",
+"emulator",
+"fake-08",
+"fantasy-console",
+"goldhen",
+"homebrew",
+"indie-games",
+"openorbis",
+"pico-8",
+"pico8",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"retrogaming",
+"sdl2"
+]
+},
+"i-snake-z/PS4-120Hz-Unlock": {
+"repo": "i-snake-z/PS4-120Hz-Unlock",
+"stars": 6,
+"description": "Per-game 1920x1080 @ 120 Hz output + rock-steady 40 fps cap for PS4 (GoldHEN plugin + settings app)",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"120hz",
+"goldhen",
+"goldhen-plugin",
+"goldhen-ps4",
+"homebrew",
+"ps4",
+"ps4-homebrew",
+"ps4-jailbreak"
+]
+},
+"EmiiBytee/np2kai-ps4": {
+"repo": "EmiiBytee/np2kai-ps4",
+"stars": 6,
+"description": "Native NP2kai port for PlayStation 4 with a custom frontend, game library, full controller remapping, save states, USB keyboard support and diagnostics.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-11-07",
+"topics": [
+"emulation",
+"emulator",
+"goldhen",
+"homebrew",
+"np2kai",
+"openorbis",
+"pc-98",
+"pc98",
+"playstation4",
+"ps4",
+"ps4-homebrew",
+"retrocomputing",
+"sdl2"
+]
+},
+"DJTOMATO/GarlicDiffusion": {
+"repo": "DJTOMATO/GarlicDiffusion",
+"stars": 6,
+"description": "Stable Diffusion 1.5, SDXL, and 1080p AI upscaling running on a PS4 GPU. Offline.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-27",
+"topics": [
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"sdxl",
+"stable-diffusion"
+]
+},
+"giruai/nexo-x4": {
+"repo": "giruai/nexo-x4",
+"stars": 6,
+"description": "Nexo X4 \u2014 native Xbox Cloud Gaming client for PS4 homebrew, built with OpenOrbis.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-31",
+"topics": [
+"homebrew",
+"openorbis",
+"ps4",
+"xbox-cloud-gaming"
+]
+},
+"ducky-ux1/PStream": {
+"repo": "ducky-ux1/PStream",
+"stars": 6,
+"description": "Standalone 10-foot media streaming application for jailbroken PlayStation 5 & PlayStation 4 consoles.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-11-07",
+"topics": [
+"hls",
+"homebrew",
+"openorbis",
+"playstation-4",
+"playstation-5",
+"ps4",
+"ps5",
+"streaming"
+]
+},
+"marconeivajp/hyperneivaps4": {
+"repo": "marconeivajp/hyperneivaps4",
+"stars": 6,
+"description": "homebrew os4",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-01",
+"topics": []
+},
+"ps4-homebrew-dev/tvhp": {
+"repo": "ps4-homebrew-dev/tvhp",
+"stars": 6,
+"description": "A tvheadend client for the PS4 and PS5",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-06",
+"topics": []
+},
+"iHaiDeeZ/G-Diffuser-PS4": {
+"repo": "iHaiDeeZ/G-Diffuser-PS4",
+"stars": 6,
+"description": "G-Diffuser (F-Zero X + 64DD Expansion Kit source port) for jailbroken PS4: Vulkan on RADV/GNM, quick menu, FSR 1, DualShock 4. Bring your own game data.",
+"license": null,
+"fork": false,
+"pushed": "2026-10-19",
+"topics": []
+},
+"ReiKatari/STORM_PS4_PKG_INSTALLER": {
+"repo": "ReiKatari/STORM_PS4_PKG_INSTALLER",
+"stars": 6,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"pandaprojectapp/panda-ps4-hub": {
+"repo": "pandaprojectapp/panda-ps4-hub",
+"stars": 5,
+"description": "\ud83d\udc3c \u041a\u0430\u0442\u0430\u043b\u043e\u0433, \u0437\u0430\u0433\u0440\u0443\u0437\u043a\u0430 \u0438 \u0443\u0441\u0442\u0430\u043d\u043e\u0432\u043a\u0430 \u0438\u0433\u0440 \u0434\u043b\u044f PS4 \u0441 GoldHEN \u2014 homebrew-\u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435. Game catalog, torrent downloader & auto-installer for jailbroken PS4. Made with AI.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-17",
+"topics": [
+"ai-assisted",
+"bittorrent",
+"goldhen",
+"homebrew",
+"openorbis",
+"ps4",
+"sdl2"
+]
+},
+"EmiiBytee/Touhou-PS4": {
+"repo": "EmiiBytee/Touhou-PS4",
+"stars": 5,
+"description": "Touhou PS4 Collection \u2014 native PlayStation 4 ports of Touhou Project games (TH06, TH07, TH08) using OpenGNM and OpenOrbis",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-09-23",
+"topics": [
+"homebrew",
+"opengnm",
+"openorbis",
+"ps4",
+"touhou"
+]
+},
+"TechFreq/NaviFreq": {
+"repo": "TechFreq/NaviFreq",
+"stars": 5,
+"description": "NaviFreq \u2014 Your music. Your frequency. A native PS4 homebrew music player for Navidrome, featuring controller-friendly navigation, library browsing, music streaming, playback controls, audio visualization and live connection monitoring. Developed by TechFreq.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"iHaiDeeZ/mari0-ps4": {
+"repo": "iHaiDeeZ/mari0-ps4",
+"stars": 5,
+"description": "Mari0 (Mario + Portal) for PS4 homebrew, with DualShock 4 controls and 4-player local multiplayer. Port by ShiroKlein.",
+"license": null,
+"fork": false,
+"pushed": "2026-09-29",
+"topics": []
+},
+"AliHashemYT/AliLauncher": {
+"repo": "AliHashemYT/AliLauncher",
+"stars": 5,
+"description": "Native Minecraft Java launcher for jailbroken base PS4, firmware 11.00",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-19",
+"topics": []
+},
+"shitastical/supertuxkart-ps4": {
+"repo": "shitastical/supertuxkart-ps4",
+"stars": 5,
+"description": "A port of SuperTuxKart for PS4 made using ps4-kit by IHaiDeez.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-12",
+"topics": []
+},
+"iHaiDeeZ/Vigilante-8-Arcade-PS4": {
+"repo": "iHaiDeeZ/Vigilante-8-Arcade-PS4",
+"stars": 5,
+"description": "Vigilante 8 Arcade (Xbox 360 XBLA) recompiled to run natively on jailbroken PS4 (GoldHEN): ReXGlue + the Xenos GPU on Vulkan through Mesa RADV, the High Octane Pack, achievements, L3+R3 quick menu. Bring your own game.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-25",
+"topics": []
+},
+"vypr/ps4-web-audio": {
+"repo": "vypr/ps4-web-audio",
+"stars": 5,
+"description": "Stream PS4 game audio to PCs, phones, and tablets over your local network using a web browser.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-11-08",
+"topics": []
+},
+"natkokrasevac/moonlight-mp-ps4": {
+"repo": "natkokrasevac/moonlight-mp-ps4",
+"stars": 5,
+"description": "Moonlight port for PS4 with multiple controller support",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-22",
+"topics": []
+},
+"m7ldev/Game_Java_PS4": {
+"repo": "m7ldev/Game_Java_PS4",
+"stars": 5,
+"description": "Game Java (M7L JAVA) \u2014 a Java ME (J2ME/MIDP) game player written from scratch in C for PlayStation 2/3/4. Runs .jar/.jad games with sharp integer zoom, multiple aspect ratios, image filters, save states, remappable controls, and an Arabic/English UI. By Mishal Al-Wahaibi \u2014 M7L team.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-02",
+"topics": []
+},
+"NichlasEk/RobduxPs4": {
+"repo": "NichlasEk/RobduxPs4",
+"stars": 5,
+"description": "Native open-source PS4 port of Cordial (Roblox Android x86-64 runtime + /proc/self/maps ABI bridge, zero proprietary files)",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"iHaiDeeZ/HappyWheels-PS4": {
+"repo": "iHaiDeeZ/HappyWheels-PS4",
+"stars": 4,
+"description": "Happy Wheels on PS4: the website's HTML5 game on a small runtime of its own, with a controller",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-11-27",
+"topics": [
+"goldhen",
+"happy-wheels",
+"javascriptcore",
+"ps4",
+"ps4-homebrew"
+]
+},
+"fatzyk/nfsu2ps4": {
+"repo": "fatzyk/nfsu2ps4",
+"stars": 4,
+"description": "an unofficial native PS4 homebrew port of Need For Speed Underground 2 for the original Xbox",
+"license": null,
+"fork": false,
+"pushed": "2026-11-27",
+"topics": []
+},
+"rieuxmin/Clone-Hero-PS4": {
+"repo": "rieuxmin/Clone-Hero-PS4",
+"stars": 4,
+"description": "Clone Hero C++ port for JB PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-11-04",
+"topics": []
+},
+"reintse/sleepless": {
+"repo": "reintse/sleepless",
+"stars": 4,
+"description": "A native playtime tracker, trophy browser, and game library for jailbroken PS4 consoles",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-10",
+"topics": []
+},
+"jaca772/fallout2-ce-ps4": {
+"repo": "jaca772/fallout2-ce-ps4",
+"stars": 4,
+"description": "PS4 port of Fallout 2 CE with gamepad support",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-11-12",
+"topics": []
+},
+"MehdiMM/ntfs-reader-for-ps4": {
+"repo": "MehdiMM/ntfs-reader-for-ps4",
+"stars": 4,
+"description": "NTFS Reader for PS4 lets you browse USB and internal storage and install PKGs with GoldHEN.",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-18",
+"topics": []
+},
+"Trollfachender777/CTR-RyuNET-PS4": {
+"repo": "Trollfachender777/CTR-RyuNET-PS4",
+"stars": 4,
+"description": "Unofficial RyuNET adaptation for CTR Nitro-Fueled on PS4. English and Spanish builders, setup instructions, graphics settings, and credits.",
+"license": null,
+"fork": false,
+"pushed": "2026-11-27",
+"topics": []
+},
+"sedsujim/PSCordia": {
+"repo": "sedsujim/PSCordia",
+"stars": 3,
+"description": "Native C/C++17 Discord client for jailbroken PS4 (GoldHEN) \u2014 Background DAVE E2EE Voice while gaming, 720p30 Watch Stream, 1080p Voice Stage Grid & Universal Game Rich Presence",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": [
+"cpp17",
+"dave-e2ee",
+"discord",
+"discord-client",
+"goldhen",
+"jailbreak",
+"openorbis",
+"pacbrew",
+"pkg",
+"ps4",
+"ps4-homebrew",
+"ps4-pkg",
+"rich-presence"
+]
+},
+"iHaiDeeZ/Skylanders-PS4": {
+"repo": "iHaiDeeZ/Skylanders-PS4",
+"stars": 3,
+"description": "Skylanders: Spyro's Adventure (Wii) statically recompiled to run natively on jailbroken PS4 (GoldHEN): GX on Vulkan/RADV, DSP audio, emulated Wii Remote, Nunchuk and Portal of Power",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-11-20",
+"topics": [
+"goldhen",
+"ps4",
+"ps4-homebrew",
+"skylanders",
+"static-recompilation",
+"wii"
+]
+},
+"Jorditomasg/ps4-game-language": {
+"repo": "Jorditomasg/ps4-game-language",
+"stars": 3,
+"description": "Choose the language of each PS4 game by region (GoldHEN plugin + app)",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-13",
+"topics": [
+"goldhen",
+"goldhen-plugin",
+"homebrew",
+"ps4",
+"ps4-homebrew"
+]
+},
+"MatheoV9/OpenMW-port-PS4": {
+"repo": "MatheoV9/OpenMW-port-PS4",
+"stars": 3,
+"description": "OpenMW 0.51 for PS4 (GoldHEN): play Morrowind natively with your own copy, with mods and a launcher. | OpenMW 0.51 para PS4 (GoldHEN): jug\u00e1 a Morrowind de forma nativa con tu propia copia, con mods y lanzador.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": [
+"goldhen",
+"goldhen-ps4",
+"morrowind",
+"openmw",
+"port",
+"ps4",
+"ps4-homebrew"
+]
+},
+"KSOFCCS/FunkinNative": {
+"repo": "KSOFCCS/FunkinNative",
+"stars": 3,
+"description": "Native PS4 port of Friday Night Funkin' 0.8.7 with a new Orbis backend for Lime. Game assets not included.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-19",
+"topics": [
+"fnf",
+"friday-night-funkin",
+"haxe",
+"haxeflixel",
+"homebrew",
+"lime",
+"openfl",
+"openorbis",
+"playstation-4",
+"ps4"
+]
+},
+"iHaiDeeZ/love-ps4": {
+"repo": "iHaiDeeZ/love-ps4",
+"stars": 3,
+"description": "L\u00d6VE 11.4 ported to PS4 homebrew (OpenOrbis toolchain)",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-09-29",
+"topics": []
+},
+"CarlosTuga/TugaGram": {
+"repo": "CarlosTuga/TugaGram",
+"stars": 3,
+"description": "Telegram para PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-12",
+"topics": []
+},
+"exploitizm/GoldenNote": {
+"repo": "exploitizm/GoldenNote",
+"stars": 3,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": []
+},
+"angeloINTJ/ps4-torrent": {
+"repo": "angeloINTJ/ps4-torrent",
+"stars": 3,
+"description": "Cliente BitTorrent nativo para PS4 jailbroken \u2014 C++17 + OpenOrbis SDK",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-16",
+"topics": []
+},
+"Bib5/dcord-ps4": {
+"repo": "Bib5/dcord-ps4",
+"stars": 3,
+"description": "Unofficial PS4 port of dcord, the Discord client for the PS5 by abhi245y. Chat, voice and voice in games. Vibecoded.",
+"license": "AGPL-3.0",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"YingFengTingYu/FlipsideReloaded": {
+"repo": "YingFengTingYu/FlipsideReloaded",
+"stars": 3,
+"description": "\u501f\u52a9C#\u91cd\u65b0\u5b9e\u73b0\u53cc\u4eba\u65cb\u8f6c\u8d5b\u8f66Flipside",
+"license": null,
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"axelei/fjones": {
+"repo": "axelei/fjones",
+"stars": 3,
+"description": "Frankie Jones 3D",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"blue0x1/claude-for-ps4": {
+"repo": "blue0x1/claude-for-ps4",
+"stars": 3,
+"description": "Unofficial Claude AI app for jailbroken PS4 (GoldHEN). Chat with Claude on your TV, manage files, install games from your PC, back up saves, control the fan and more.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-11-14",
+"topics": []
+},
+"NichlasEk/SC_2_PS4": {
+"repo": "NichlasEk/SC_2_PS4",
+"stars": 3,
+"description": "StarCraft Rekompilation to PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-02",
+"topics": []
+},
+"MaCHeaMaRoBi/tessel": {
+"repo": "MaCHeaMaRoBi/tessel",
+"stars": 2,
+"description": "Tessel - native PS4 launcher and runtime stack for Minecraft: Java Edition",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": [
+"goldhen",
+"java",
+"jvm",
+"launcher",
+"minecraft",
+"minecraft-java-edition",
+"minecraft-launcher",
+"openorbis",
+"orbis",
+"ps4",
+"ps4-homebrew",
+"radv",
+"vulkan"
+]
+},
+"ayka-667/SysDVRClient-PS4": {
+"repo": "ayka-667/SysDVRClient-PS4",
+"stars": 2,
+"description": "Stream your Nintendo Switch to your TV through a jailbroken PS4 - no dock needed. SysDVR client port for PS4 (OpenOrbis homebrew .pkg).",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-10-29",
+"topics": [
+"atmosphere",
+"ffmpeg",
+"goldhen",
+"h264",
+"jailbreak",
+"nintendo-switch",
+"openorbis",
+"ps4",
+"ps4-homebrew",
+"remote-play",
+"screen-mirroring",
+"streaming",
+"switch",
+"sysdvr",
+"video-streaming"
+]
+},
+"hiya1985/OrbisKit": {
+"repo": "hiya1985/OrbisKit",
+"stars": 2,
+"description": "All-in-one homebrew utility for jailbroken PS4 (GoldHEN): file manager, web file manager, apps, payloads, system info and tools.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-11-19",
+"topics": [
+"file-manager",
+"goldhen",
+"jailbreak",
+"openorbis",
+"ps4",
+"ps4-homebrew"
+]
+},
+"PortIS4/Orange-Roulette-Port-PS4": {
+"repo": "PortIS4/Orange-Roulette-Port-PS4",
+"stars": 2,
+"description": "Orange Roulette Port PS4, made by PortIS",
+"license": null,
+"fork": false,
+"pushed": "2026-12-10",
+"topics": [
+"game",
+"goldhen",
+"goldhen-ps4",
+"port",
+"ps4",
+"ps4-homebrew",
+"ps4-jailbreak",
+"ps4jailbreak"
+]
+},
+"indrasundanese/PS4-Plugins-Manager": {
+"repo": "indrasundanese/PS4-Plugins-Manager",
+"stars": 2,
+"description": "PS4 HEN homebrew to manage GoldHEN plugins per game: enable/disable, install, fix permission, uninstall \u2014 Bahasa Indonesia & English.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-11-22",
+"topics": [
+"goldhen",
+"homebrew",
+"pkg",
+"plugins",
+"ps4",
+"ps4-homebrew"
+]
+},
+"OnyxSoul-1/pkg-splitter": {
+"repo": "OnyxSoul-1/pkg-splitter",
+"stars": 2,
+"description": "pkg-splitter for jailbreak ps4 for now",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-07",
+"topics": [
+"hack",
+"jailbreak",
+"pkg",
+"ps4",
+"ps4-homebrew",
+"ps4-jailbreak",
+"splitter",
+"tool"
+]
+},
+"iHaiDeeZ/SpaceCadetPinball-PS4": {
+"repo": "iHaiDeeZ/SpaceCadetPinball-PS4",
+"stars": 2,
+"description": "Space Cadet Pinball (3D Pinball for Windows) native port for jailbroken PS4: DualShock 4 controls, console pause menu, 1080p/720p, MIDI music",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-09",
+"topics": [
+"goldhen",
+"homebrew",
+"pinball",
+"ps4"
+]
+},
+"RuxaXa/ps4-dropbear-ssh": {
+"repo": "RuxaXa/ps4-dropbear-ssh",
+"stars": 2,
+"description": "Reboot-tested experimental Dropbear SSH port for PlayStation 4",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-09-10",
+"topics": [
+"dropbear",
+"homebrew",
+"openorbis",
+"ps4",
+"ssh"
+]
+},
+"dartheniak/jaja-video-player": {
+"repo": "dartheniak/jaja-video-player",
+"stars": 2,
+"description": "",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-11-02",
+"topics": []
+},
+"ps4-homebrew-dev/gl-triangle": {
+"repo": "ps4-homebrew-dev/gl-triangle",
+"stars": 2,
+"description": "An OpenGL example for the PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-11-14",
+"topics": []
+},
+"bubbleyt702/7z-PS4": {
+"repo": "bubbleyt702/7z-PS4",
+"stars": 2,
+"description": "Native PlayStation 4 archive utility built with OpenOrbis and SDL2. Browse and extract ZIP archives directly on your PS4.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-16",
+"topics": []
+},
+"bielstar123-source/stremio-ps4-nativo": {
+"repo": "bielstar123-source/stremio-ps4-nativo",
+"stars": 2,
+"description": "Cliente Stremio nativo e n\u00e3o oficial para PS4 desbloqueado (.pkg, OpenOrbis). Baseado no port do PS5.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-29",
+"topics": []
+},
+"reemporat/ps4-hebrew": {
+"repo": "reemporat/ps4-hebrew",
+"stars": 2,
+"description": "Hebrew for PS4 - adds Hebrew to the PS4 system menus (GoldHEN homebrew installer)",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-09-24",
+"topics": []
+},
+"neiove/Sm64coopdx-ps4": {
+"repo": "neiove/Sm64coopdx-ps4",
+"stars": 2,
+"description": "Unofficial PS4 homebrew port of sm64coopdx, built with OpenOrbis. Play Super Mario 64 online co-op natively on a jailbroken PS4, with Lua mods and DynOS packs. No ROM included.",
+"license": null,
+"fork": false,
+"pushed": "2026-11-16",
+"topics": []
+},
+"sausage88/PORTAL2-PS4": {
+"repo": "sausage88/PORTAL2-PS4",
+"stars": 2,
+"description": "Native port Portal2 on PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"indrasundanese/crispy-rotary": {
+"repo": "indrasundanese/crispy-rotary",
+"stars": 2,
+"description": "Indra Sundanese Patch PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-11-22",
+"topics": []
+},
+"Hackerdito/PSP4": {
+"repo": "Hackerdito/PSP4",
+"stars": 2,
+"description": "Firmware: cualquier PS4 con GoldHEN, de 5.05 hasta 13.x.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-24",
+"topics": []
+},
+"sunnier111/Angry-Birds-Epic-PS4-PORT": {
+"repo": "sunnier111/Angry-Birds-Epic-PS4-PORT",
+"stars": 2,
+"description": "Experimental Angry Birds Epic port for PS4 homebrew (GoldHEN): WindowsLab Unity 2021.3.6f1 player packed as a single PKG and started through the orbis-win runtime. Full port source, overlay, tools and releases.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-15",
+"topics": []
+},
+"GeorgeAndreouGA/goldhen-garage": {
+"repo": "GeorgeAndreouGA/goldhen-garage",
+"stars": 2,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-20",
+"topics": []
+},
+"iHaiDeeZ/RB2-PS4": {
+"repo": "iHaiDeeZ/RB2-PS4",
+"stars": 2,
+"description": "Dragon Ball Raging Blast 2 PS4 port source and build scripts",
+"license": "BSD-3-Clause",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"dustinbeckford/itemzflow-ps5-folder-fix": {
+"repo": "dustinbeckford/itemzflow-ps5-folder-fix",
+"stars": 2,
+"description": "Run Itemzflow 1.14 as an unpacked folder app on PS5 14.23",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": []
+},
+"J04N-57/Play_4_Now": {
+"repo": "J04N-57/Play_4_Now",
+"stars": 2,
+"description": "Native homebrew GeForce NOW client for PlayStation 4 (OpenOrbis). Features WebRTC streaming, hardware H.264 decoding (libSceVideodec2), direct 1080p60 output (libSceVideoOut), native Opus audio, low-latency DualShock 4 input, and a modern modular UI (GPL-3.0).",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-21",
+"topics": []
+},
+"boysplaydraw/crownsoid": {
+"repo": "boysplaydraw/crownsoid",
+"stars": 2,
+"description": "Open-source multi-platform native Boosteroid cloud gaming client (Windows, Android/TV, Linux, PS4)",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"android",
+"boosteroid",
+"cloud-gaming",
+"linux",
+"open-source",
+"ps4",
+"rust",
+"windows"
+]
+},
+"Gouster4/ps4-linux-pkg": {
+"repo": "Gouster4/ps4-linux-pkg",
+"stars": 2,
+"description": "Playstation4 Linux Payload on homescreen as .pkg",
+"license": null,
+"fork": false,
+"pushed": "2026-12-13",
+"topics": []
+},
+"sergiopoverony/ps4torrent": {
+"repo": "sergiopoverony/ps4torrent",
+"stars": 2,
+"description": "Torren client for PS4 under (jalibrake)",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-16",
+"topics": []
+},
+"ESRAVEN3/probador-de-control": {
+"repo": "ESRAVEN3/probador-de-control",
+"stars": 1,
+"description": "Homebrew para PS4 (GoldHEN): revisa, calibra y configura tu control. Revisi\u00f3n guiada, calibraci\u00f3n de drift, perfiles por juego y prueba de conexi\u00f3n.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-10",
+"topics": [
+"controller-tester",
+"dualshock4",
+"goldhen",
+"openorbis",
+"ps4",
+"ps4-homebrew"
+]
+},
+"hmz4z/orbit-plus": {
+"repo": "hmz4z/orbit-plus",
+"stars": 1,
+"description": "Native PS4 homebrew package, download, and bring-your-own-source manager with resumable direct-stream installs (GPL-3.0 fork of Orbit Store).",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"download-manager",
+"goldhen",
+"homebrew",
+"openorbis",
+"orbit-plus",
+"pkg-installer",
+"ps4",
+"ps4-homebrew"
+]
+},
+"kraaitje22/KraaiRecon": {
+"repo": "kraaitje22/KraaiRecon",
+"stars": 1,
+"description": "KraaiRecon is a Homebrew app made for jailbroken Ps4`s(14.02(Only Tested firmware, others could work)(using GoldHen)). Use it to check out websites, Domains, Ips(Ipv4), DNS, etc.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-18",
+"topics": [
+"homebrew",
+"playstation",
+"ps4-homebrew",
+"ps4-jailbreak",
+"ps4-tools"
+]
+},
+"PapaGeekLab/Fliperama": {
+"repo": "PapaGeekLab/Fliperama",
+"stars": 1,
+"description": "Interface r\u00e9tro-gaming tout-en-un pour PS4 en homebrew : profils, jaquettes, mode enfant. NES, Game Boy et Game Boy Color int\u00e9gr\u00e9s. Aucun jeu fourni.",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-21",
+"topics": [
+"emulator",
+"gambatte",
+"game-boy",
+"game-boy-color",
+"goldhen",
+"libretro",
+"nes",
+"openorbis",
+"ps4-homebrew",
+"retro-gaming"
+]
+},
+"hmz4z/ps4-playtime-guard": {
+"repo": "hmz4z/ps4-playtime-guard",
+"stars": 1,
+"description": "Playtime Guard for PS4: native TV app and background playtime limiter daemon for GoldHEN",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"c",
+"cpp",
+"goldhen",
+"homebrew",
+"opengles",
+"openorbis",
+"parental-controls",
+"playstation4",
+"playtime",
+"ps4",
+"ps4-homebrew",
+"ps4-payload",
+"ps4-pkg",
+"screen-time",
+"timer"
+]
+},
+"kazunull/JuiceBox": {
+"repo": "kazunull/JuiceBox",
+"stars": 1,
+"description": "PS4 homebrew music player with RAM-Credential-Patch (OpenOrbis, C) with background playback \u2014 music keeps playing in the home menu and in-game. Juice WRLD fan project, FW 14.02, GoldHEN.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": [
+"audio-player",
+"background-audio",
+"background-music",
+"bgm",
+"fan-project",
+"goldhen",
+"homebrew",
+"jailbreak",
+"juice-wrld",
+"music-player",
+"openorbis",
+"opensource",
+"orbis",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"ps4-payload"
+]
+},
+"albertolicea00/DS4Health": {
+"repo": "albertolicea00/DS4Health",
+"stars": 1,
+"description": "DualShock 4 health check for PS4 homebrew: stick drift, buttons, touchpad, motion, lightbar and rumble.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-14",
+"topics": [
+"controller",
+"controller-tester",
+"cpp",
+"cpp17",
+"ds4",
+"dualshock",
+"gamepad",
+"homebrew",
+"openorbis",
+"playstation",
+"ps4",
+"ps4-homebrew",
+"sdl2",
+"stick-drift"
+]
+},
+"TheGoatRickyGoFast/Il-Bunker-PS4": {
+"repo": "TheGoatRickyGoFast/Il-Bunker-PS4",
+"stars": 1,
+"description": "Il Bunker \u00e8 un videogioco per PS4 progettato completamente con claude, consiste nel scappare da un luogo chiuso, un bunker appunto. La grafica \u00e8 in stile retr\u00f2 per\u00f2 \u00e8 molto carino! Scaricalo e giocaci per supportarmi!",
+"license": null,
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"claude",
+"escape-room",
+"first-person",
+"homebrew",
+"horror",
+"indie-game",
+"italian",
+"pixel-art",
+"pkg",
+"ps4",
+"ps4-homebrew"
+]
+},
+"Ninedark9/PS4PackageLink": {
+"repo": "Ninedark9/PS4PackageLink",
+"stars": 1,
+"description": "PS4 homebrew app and Windows companion for managing and installing authorized PKG files over a local network.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-24",
+"topics": [
+"homebrew",
+"openorbis",
+"package-manager",
+"pkg",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"ps4-jailbreak",
+"remote-installer",
+"windows"
+]
+},
+"NanineRL/Ondes-PS4": {
+"repo": "NanineRL/Ondes-PS4",
+"stars": 1,
+"description": "Twitch for PS4 with GoldHEN. Ondes is an independent PlayStation 4 homebrew app for watching live streams, browsing followed channels and switching quality up to 1080p.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-21",
+"topics": [
+"goldhen",
+"live-streaming",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"twitch",
+"twitch-client",
+"twitch-for-ps4"
+]
+},
+"NoaCLB/go-ps4": {
+"repo": "NoaCLB/go-ps4",
+"stars": 1,
+"description": "Port of the Go 1.27 runtime to the PlayStation 4 (FreeBSD 9), with kernel compatibility patches, Orbis linking and a reproducible .pkg build.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": [
+"c-archive",
+"freebsd",
+"go",
+"golang",
+"goldhen",
+"homebrew",
+"jailbreak",
+"openorbis",
+"playstation-4",
+"ps4"
+]
+},
+"giruai/mundocraft-ps4": {
+"repo": "giruai/mundocraft-ps4",
+"stars": 1,
+"description": "MundoCraft: experimental unofficial Luanti client for PS4. Source, build instructions, credits and PKG.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-10-24",
+"topics": [
+"homebrew",
+"luanti",
+"openorbis",
+"ps4",
+"voxel"
+]
+},
+"ps4-homebrew-dev/supertux": {
+"repo": "ps4-homebrew-dev/supertux",
+"stars": 1,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-07",
+"topics": []
+},
+"bubbleyt702/PS4-Calculator": {
+"repo": "bubbleyt702/PS4-Calculator",
+"stars": 1,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-06",
+"topics": []
+},
+"kalaposfos13/ps4-homebrew-base": {
+"repo": "kalaposfos13/ps4-homebrew-base",
+"stars": 1,
+"description": "My custom starting repo for writing PS4 homebrew.",
+"license": null,
+"fork": false,
+"pushed": "2026-09-10",
+"topics": []
+},
+"ps4-homebrew-dev/vk-triangle": {
+"repo": "ps4-homebrew-dev/vk-triangle",
+"stars": 1,
+"description": "A vulkan example for the PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-11-14",
+"topics": []
+},
+"toniigibertt/AnyController-PS4": {
+"repo": "toniigibertt/AnyController-PS4",
+"stars": 1,
+"description": "Controller Control Center PS4 (Title ID: TONI88888) & ANYCONTROLLER Daemon - Soporte DualSense PS5 Multi-Jugador BT/USB, DualShock 4 y HID en PS4 GoldHEN",
+"license": null,
+"fork": false,
+"pushed": "2026-11-18",
+"topics": []
+},
+"OnlyMoisties/3D-Pinball-Space-Cadet": {
+"repo": "OnlyMoisties/3D-Pinball-Space-Cadet",
+"stars": 1,
+"description": "",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-07-13",
+"topics": []
+},
+"imayushsaini/bs4ps": {
+"repo": "imayushsaini/bs4ps",
+"stars": 1,
+"description": "BombSquad for PlayStation",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-11-28",
+"topics": []
+},
+"carcaschoi/ps4-psn-enabler": {
+"repo": "carcaschoi/ps4-psn-enabler",
+"stars": 1,
+"description": "I dump it from homebrew app store with easy pkg extractor",
+"license": null,
+"fork": false,
+"pushed": "2021-03-23",
+"topics": []
+},
+"Buckets41111/PS4-pkg-merger": {
+"repo": "Buckets41111/PS4-pkg-merger",
+"stars": 1,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-07",
+"topics": []
+},
+"sausage88/chiaki-PS4": {
+"repo": "sausage88/chiaki-PS4",
+"stars": 1,
+"description": "Play a PS5 from a PS4 with Remote Play",
+"license": "AGPL-3.0",
+"fork": false,
+"pushed": "2026-12-22",
+"topics": []
+},
+"DeadShiftDev/afterglow-ps4": {
+"repo": "DeadShiftDev/afterglow-ps4",
+"stars": 1,
+"description": "Afterglow for PS4 \u2014 free personal media player for your own sources (homebrew, GoldHEN)",
+"license": null,
+"fork": false,
+"pushed": "2026-12-17",
+"topics": []
+},
+"regalstreak/turbodl": {
+"repo": "regalstreak/turbodl",
+"stars": 1,
+"description": "Multi-connection background download manager for PS4 (GoldHEN): 32 connections, resume, auto-install, web panel",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-10-14",
+"topics": []
+},
+"skidgfx/PS4-2048": {
+"repo": "skidgfx/PS4-2048",
+"stars": 1,
+"description": "A simple 2048 game made for the PS4",
+"license": "MIT",
+"fork": false,
+"pushed": "2025-11-29",
+"topics": []
+},
+"raulllima/steam-remote-ps4-jailbreak": {
+"repo": "raulllima/steam-remote-ps4-jailbreak",
+"stars": 1,
+"description": "",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-10-16",
+"topics": []
+},
+"mk990/PS4RPI": {
+"repo": "mk990/PS4RPI",
+"stars": 1,
+"description": "Remote pkg installer for PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-01",
+"topics": []
+},
+"Mur3ed/McMods-Ps4": {
+"repo": "Mur3ed/McMods-Ps4",
+"stars": 1,
+"description": "PS4 homebrew app for browsing, downloading, and installing 4,300+ Minecraft Bedrock add-ons, textures, and mods.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"sharingankid/ps4-stresstest": {
+"repo": "sharingankid/ps4-stresstest",
+"stars": 1,
+"description": "PS4 stress test homebrew for fat, Slim and Pro: loads the CPU, GPU and RAM, watches the temperature and gives a verdict, to check a console after a repair (GoldHEN).",
+"license": null,
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"sausage88/CSGO-PS4": {
+"repo": "sausage88/CSGO-PS4",
+"stars": 1,
+"description": "Native port CS:GO on PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"hamzaaichaoui8/gch": {
+"repo": "hamzaaichaoui8/gch",
+"stars": 1,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-18",
+"topics": []
+},
+"g0ump45/OpenTS-PS4": {
+"repo": "g0ump45/OpenTS-PS4",
+"stars": 1,
+"description": "PS4 port of OpenTS-A for Tiberian Sun and Firestorm, maintained by GEARS0FUMP45.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"iHaiDeeZ/shattered-pixel-dungeon-ps4": {
+"repo": "iHaiDeeZ/shattered-pixel-dungeon-ps4",
+"stars": 1,
+"description": "Shattered Pixel Dungeon 4.0.1 for PS4 homebrew: the real game compiled to run natively, DualShock 4, 1080p 60 FPS.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-05",
+"topics": []
+},
+"20091211mn/ps4-github": {
+"repo": "20091211mn/ps4-github",
+"stars": 1,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-19",
+"topics": []
+},
+"tty-man/fpkg-installer": {
+"repo": "tty-man/fpkg-installer",
+"stars": 1,
+"description": "A PlayStation 4 homebrew application to download remote fake pkgs and show covers with wikipedia portal video games descriptions,  written in C and compiled with the open-source OpenOrbis-PS4-Toolchain, installable via HEN/GoldHEN.",
+"license": null,
+"fork": false,
+"pushed": "2026-11-30",
+"topics": []
+},
+"hamburger101/PS4Search": {
+"repo": "hamburger101/PS4Search",
+"stars": 1,
+"description": "Gecko-based web browser PKG for jailbroken PS4 (20 tabs, HLS/DASH, ClearKey EME, signed auto-update)",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-11",
+"topics": []
+},
+"xMajor-Ghostx/lakka-ps4": {
+"repo": "xMajor-Ghostx/lakka-ps4",
+"stars": 1,
+"description": "Lakka 6.1 (RetroArch) on a jailbroken PS4: PS4 app, initramfs, Mesa with PS4 GPU support",
+"license": null,
+"fork": false,
+"pushed": "2026-11-13",
+"topics": []
+},
+"kauanbraga125-sketch/TrophyUnlocker1352": {
+"repo": "kauanbraga125-sketch/TrophyUnlocker1352",
+"stars": 1,
+"description": "pkg ps4",
+"license": null,
+"fork": false,
+"pushed": "2026-10-04",
+"topics": []
+},
+"Sleryfink/ps4-capture-gallery-web": {
+"repo": "Sleryfink/ps4-capture-gallery-web",
+"stars": 1,
+"description": "Self-hosted web gallery for PS4 screenshots and video clips, served directly from the console.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"9ssault/ps4linuxfpkg": {
+"repo": "9ssault/ps4linuxfpkg",
+"stars": 1,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-18",
+"topics": []
+},
+"NichlasEk/PS2_2_PS4": {
+"repo": "NichlasEk/PS2_2_PS4",
+"stars": 1,
+"description": "Exploring PlayStation 2 static recompilation for PS4 with OpenOrbis",
+"license": null,
+"fork": false,
+"pushed": "2026-12-12",
+"topics": []
+},
+"cnsllg/litch": {
+"repo": "cnsllg/litch",
+"stars": 1,
+"description": "Litch is a PS4 PKG downloader via Telegram, with aria2 and auto-install",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": [
+"downloader",
+"jailbreak",
+"ps4"
+]
+},
+"NichlasEk/Submarine_Titans_PS4": {
+"repo": "NichlasEk/Submarine_Titans_PS4",
+"stars": 1,
+"description": "Submarine_Titans_PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-06",
+"topics": []
+},
+"karmons/gt-sport-online-lan": {
+"repo": "karmons/gt-sport-online-lan",
+"stars": 1,
+"description": "Online multiplayer for Gran Turismo Sport 1.68 on jailbroken PS4 (GoldHEN plugin)",
+"license": null,
+"fork": false,
+"pushed": "2026-12-16",
+"topics": []
+},
+"MrWallio/Core-PS4": {
+"repo": "MrWallio/Core-PS4",
+"stars": 1,
+"description": "The Official PS4 Port of Core! https://github.com/PongooDev/CoreV2",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"LotuaStation/interactStyle-PS4": {
+"repo": "LotuaStation/interactStyle-PS4",
+"stars": 1,
+"description": "A port of DV-i\u2019s interactStyle theme set for the PlayStation 4 console.",
+"license": null,
+"fork": false,
+"pushed": "2026-03-01",
+"topics": [
+"ps4",
+"ps4-theme",
+"theme"
+]
+},
+"Neyvoris/steam-remote-play-ps4": {
+"repo": "Neyvoris/steam-remote-play-ps4",
+"stars": 1,
+"description": "Unofficial Steam Remote Play client project for PlayStation 4",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": []
+},
+"sergiopoverony/ps4hddtools": {
+"repo": "sergiopoverony/ps4hddtools",
+"stars": 1,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-03",
+"topics": []
+},
+"JoKeR-707/ps4guard": {
+"repo": "JoKeR-707/ps4guard",
+"stars": 0,
+"description": "Self-hosted parental control daemon, mobile PWA dashboard, and zero-PC GoldHEN companion installer for jailbroken PS4 consoles.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-05",
+"topics": [
+"cpp",
+"goldhen",
+"openorbis",
+"parental-control",
+"ps4",
+"ps4-homebrew",
+"pwa",
+"systems-programming"
+]
+},
+"Hobbergib/avatar-studio": {
+"repo": "Hobbergib/avatar-studio",
+"stars": 0,
+"description": "PS4 homebrew app that changes your profile picture right on the console. Use your own pictures or search Wallhaven, remove backgrounds, draw and add stickers. Built on firmware 14.02 with GoldHEN.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-23",
+"topics": [
+"ps4",
+"ps4-homebrew"
+]
+},
+"PapaGeekLab/TestGPU-Orbis": {
+"repo": "PapaGeekLab/TestGPU-Orbis",
+"stars": 0,
+"description": "Banc d'essai Vulkan (Mesa RADV) pour homebrews sur PS4 jailbreak\u00e9e (GoldHEN) : v\u00e9rifie la puce graphique et mesure chaque image. Aucun logiciel Sony fourni.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": [
+"goldhen",
+"gpu-benchmark",
+"mesa",
+"openorbis",
+"ps4-homebrew",
+"vulkan"
+]
+},
+"KhageshVaidya/lichess-ps4": {
+"repo": "KhageshVaidya/lichess-ps4",
+"stars": 0,
+"description": "Play Lichess on a jailbroken PS4: puzzles, Puzzle Run, online games, the computer and all variants. Unofficial.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": [
+"chess",
+"goldhen",
+"lichess",
+"openorbis",
+"ps4",
+"ps4-homebrew"
+]
+},
+"PapaGeekLab/Orbe": {
+"repo": "PapaGeekLab/Orbe",
+"stars": 0,
+"description": "Th\u00e8me statique pour PS4 en homebrew : fond bleu nuit, orbe lumineux, ic\u00f4nes sobres. CC BY-NC-SA 4.0.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-13",
+"topics": [
+"goldhen",
+"liborbispkg",
+"ps4-homebrew",
+"ps4-theme",
+"theme"
+]
+},
+"Outbreak2012/Ao-Oni-ps4-port": {
+"repo": "Outbreak2012/Ao-Oni-ps4-port",
+"stars": 0,
+"description": "Port nativo 1:1 de Ao Oni para PS4 / PS4 Pro (GoldHEN) en C++17 a 60 FPS y hasta 4K, con motor RGSS1 propio, latido h\u00e1ptico DualShock 4 y QoL.",
+"license": null,
+"fork": false,
+"pushed": "2026-11-14",
+"topics": [
+"ao-oni",
+"cpp17",
+"goldhen",
+"openorbis",
+"ps4",
+"ps4-homebrew",
+"rpg-maker-xp",
+"sdl2"
+]
+},
+"PapaGeekLab/GPUScreen-Orbis": {
+"repo": "PapaGeekLab/GPUScreen-Orbis",
+"stars": 0,
+"description": "\u00c9mulateur Super Nintendo (Snes9x) pour homebrew PS4 : l'image est agrandie et filtr\u00e9e par la puce graphique (Vulkan, Mesa RADV), 4 filtres dont CRT. Gratuit, non commercial, aucun jeu fourni.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"crt-shader",
+"emulator",
+"mesa",
+"ps4-homebrew",
+"snes",
+"snes9x",
+"vulkan"
+]
+},
+"PapaGeekLab/Disc2Play-Orbis": {
+"repo": "PapaGeekLab/Disc2Play-Orbis",
+"stars": 0,
+"description": "Joue tes disques PS1 originaux avec un lecteur CD USB, pour PS4 en homebrew (GoldHEN). \u00c9mulateur PCSX ReARMed. Aucun jeu ni BIOS fourni.",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": [
+"emulator",
+"goldhen",
+"openorbis",
+"pcsx-rearmed",
+"ps1",
+"ps4-homebrew"
+]
+},
+"PapaGeekLab/TestCD-USB": {
+"repo": "PapaGeekLab/TestCD-USB",
+"stars": 0,
+"description": "Petit outil homebrew pour PS4 : v\u00e9rifie si la console lit un lecteur CD/DVD externe en USB (lecture seule). Aucun jeu ni BIOS fourni.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-22",
+"topics": [
+"cd-dvd",
+"goldhen",
+"openorbis",
+"ps4-homebrew",
+"usb"
+]
+},
+"davidglz659/PSXPloits-Store-PS4": {
+"repo": "davidglz659/PSXPloits-Store-PS4",
+"stars": 0,
+"description": "Native Homebrew Store for PS4",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"cpp",
+"fpkg",
+"goldhen",
+"goldhen-ps4",
+"homebrew",
+"homebrew-store",
+"openorbis",
+"pkg",
+"ps4",
+"ps4-homebrew",
+"sdl2"
+]
+},
+"PapaGeekLab/Comando-Orbis": {
+"repo": "PapaGeekLab/Comando-Orbis",
+"stars": 0,
+"description": "T\u00e9l\u00e9commande r\u00e9seau pour homebrews sur PS4 (GoldHEN) : installer et lancer ses propres paquets depuis le PC. R\u00e9seau de la maison seulement.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"goldhen",
+"openorbis",
+"powershell",
+"ps4-homebrew",
+"remote-control"
+]
+},
+"PapaGeekLab/OpenBOR-Orbis": {
+"repo": "PapaGeekLab/OpenBOR-Orbis",
+"stars": 0,
+"description": "Portage d'OpenBOR (moteur libre de beat'em up) pour PS4 en homebrew. \u00c0 notre connaissance le premier. Aucun jeu fourni.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-22",
+"topics": [
+"beat-em-up",
+"game-engine-port",
+"openbor",
+"openorbis",
+"ps4-homebrew"
+]
+},
+"polygonstew/moonlight-shelf": {
+"repo": "polygonstew/moonlight-shelf",
+"stars": 0,
+"description": "Moonlight game streaming for jailbroken PS4, with a box-art library menu",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-17",
+"topics": [
+"apollo",
+"game-streaming",
+"gamestream",
+"goldhen",
+"moonlight",
+"ps4",
+"ps4-homebrew",
+"sunshine"
+]
+},
+"angelizado/A-s-Store": {
+"repo": "angelizado/A-s-Store",
+"stars": 0,
+"description": "PS4 homebrew app to install games via different sources",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": [
+"homebrew",
+"ps4",
+"ps4-homebrew"
+]
+},
+"Senceract/Torbinal": {
+"repo": "Senceract/Torbinal",
+"stars": 0,
+"description": "A real terminal for your jailbroken PS4. Free.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-17",
+"topics": [
+"black-ops-3",
+"goldhen",
+"homebrew",
+"jailbreak",
+"modding",
+"playstation-4",
+"ps4",
+"terminal"
+]
+},
+"jonatan-dev-br/js-launcher": {
+"repo": "jonatan-dev-br/js-launcher",
+"stars": 0,
+"description": "Launcher homebrew para PS4 (GoldHEN) em C: 4 interfaces, fundos animados, biblioteca de apps e configura\u00e7\u00f5es.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-14",
+"topics": [
+"goldhen",
+"homebrew",
+"launcher",
+"ps4",
+"sdl2"
+]
+},
+"fate6/ChupathingyCE-PS4": {
+"repo": "fate6/ChupathingyCE-PS4",
+"stars": 0,
+"description": "Halo: Combat Evolved (ChupathingyCE) rebuilt for the PS4: x32 guest on a PS4 host, RADV Vulkan",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": [
+"chupathingyce",
+"halo",
+"homebrew",
+"ps4",
+"vulkan"
+]
+},
+"HyperNfs/godot-pck-loader": {
+"repo": "HyperNfs/godot-pck-loader",
+"stars": 0,
+"description": "Godot 4.3 on PS4: Orbis platform layer, PSVR + PS Move driver, and a loader that runs your own Godot 4.0-4.3 PCK from /data/godot-games",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-09",
+"topics": [
+"godot",
+"homebrew",
+"orbis",
+"ps4",
+"psvr",
+"vulkan"
+]
+},
+"h1pNoise/h1pNoise-ps4": {
+"repo": "h1pNoise/h1pNoise-ps4",
+"stars": 0,
+"description": "h1pNoise PS4 homebrew transfer manager with signed updates",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-10",
+"topics": []
+},
+"ps4-homebrew-dev/yquake2": {
+"repo": "ps4-homebrew-dev/yquake2",
+"stars": 0,
+"description": "",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-07",
+"topics": []
+},
+"jaymaking765/LunaPulse-PS4": {
+"repo": "jaymaking765/LunaPulse-PS4",
+"stars": 0,
+"description": "\u2022 Netflix-style dark-mode anime streaming homebrew app (.pkg) for jailbroken PS4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"Maker-boop/SmartTubePS4": {
+"repo": "Maker-boop/SmartTubePS4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-19",
+"topics": []
+},
+"BertNK/SimpleFTP-PS4": {
+"repo": "BertNK/SimpleFTP-PS4",
+"stars": 0,
+"description": "Simple FTP Application for jailbroken PS4's using GoldHEN",
+"license": null,
+"fork": false,
+"pushed": "2026-10-03",
+"topics": []
+},
+"bit2bytecle/ps4-account-activator": {
+"repo": "bit2bytecle/ps4-account-activator",
+"stars": 0,
+"description": "PS4 Account Activator homebrew app - converted fork of sleirsgoevy/ps4-web-activator",
+"license": null,
+"fork": false,
+"pushed": "2026-12-17",
+"topics": []
+},
+"murilopereirame/p2ps": {
+"repo": "murilopereirame/p2ps",
+"stars": 0,
+"description": "Homebrew app to download files using the P2F protocol directly from the PS4",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"Gab8bit/nextbot-ps4": {
+"repo": "Gab8bit/nextbot-ps4",
+"stars": 0,
+"description": "Nextbot: gioco horror homebrew in prima persona per PS4 (OpenOrbis), stile Backrooms",
+"license": null,
+"fork": false,
+"pushed": "2026-11-20",
+"topics": []
+},
+"bitplugg/rawui": {
+"repo": "bitplugg/rawui",
+"stars": 0,
+"description": "",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-10-21",
+"topics": []
+},
+"notoriousnick04/swoop": {
+"repo": "notoriousnick04/swoop",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-15",
+"topics": []
+},
+"maroomaroo284-beep/decomphub-ps4": {
+"repo": "maroomaroo284-beep/decomphub-ps4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-06",
+"topics": []
+},
+"vex0r11/PS4-Clip-to-Phone": {
+"repo": "vex0r11/PS4-Clip-to-Phone",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"notoriousnick04/pacman": {
+"repo": "notoriousnick04/pacman",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-18",
+"topics": []
+},
+"haider1544/ps4-usb-net": {
+"repo": "haider1544/ps4-usb-net",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-24",
+"topics": []
+},
+"BreckzTv/BreckzFile": {
+"repo": "BreckzTv/BreckzFile",
+"stars": 0,
+"description": "BreckzTv File Manager",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": []
+},
+"tec-ali/ps-share": {
+"repo": "tec-ali/ps-share",
+"stars": 0,
+"description": "",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-11",
+"topics": []
+},
+"kakojtocel862-sketch/PsPs-Media-Player-for-PS4-": {
+"repo": "kakojtocel862-sketch/PsPs-Media-Player-for-PS4-",
+"stars": 0,
+"description": "",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-02",
+"topics": []
+},
+"contatorockscoffee-arch/lume-games": {
+"repo": "contatorockscoffee-arch/lume-games",
+"stars": 0,
+"description": "Lume Games \u2014 cat\u00e1logo retr\u00f4, downloads autorizados, FTP para PS4 e atualiza\u00e7\u00f5es online.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-23",
+"topics": []
+},
+"puberty-ux/ps4": {
+"repo": "puberty-ux/ps4",
+"stars": 0,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-04",
+"topics": []
+},
+"joaopradott-spec/Ruina-Store-Catalog": {
+"repo": "joaopradott-spec/Ruina-Store-Catalog",
+"stars": 0,
+"description": "Catalogo JSON para homebrew, ports e conteudo com distribuicao autorizada no Ruina Store.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-18",
+"topics": []
+},
+"joseluiscarvajalbermudez86p-blip/BRIDGE-PS4": {
+"repo": "joseluiscarvajalbermudez86p-blip/BRIDGE-PS4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-24",
+"topics": []
+},
+"NichlasEk/Jazz_Jackrabbit_PS4": {
+"repo": "NichlasEk/Jazz_Jackrabbit_PS4",
+"stars": 0,
+"description": "Jazz_Jackrabbit_PS4",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-02",
+"topics": []
+},
+"joseluiscarvajalbermudez86p-blip/doctor-mandops": {
+"repo": "joseluiscarvajalbermudez86p-blip/doctor-mandops",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-21",
+"topics": []
+},
+"aztecyt2022/R3D-K1T": {
+"repo": "aztecyt2022/R3D-K1T",
+"stars": 0,
+"description": "R3D K1T \u2014 PS4 mod loader",
+"license": null,
+"fork": false,
+"pushed": "2026-12-18",
+"topics": []
+},
+"Abodysoma2021/VoyaPS4": {
+"repo": "Abodysoma2021/VoyaPS4",
+"stars": 0,
+"description": "Native PS4 homebrew downloader with persistent queues, safe HTTP resume, integrity checks, and release updates",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-04",
+"topics": []
+},
+"luylourenco2004-ops/ps4-cheat-manager": {
+"repo": "luylourenco2004-ops/ps4-cheat-manager",
+"stars": 0,
+"description": "Use cheats para red dead redemption",
+"license": null,
+"fork": false,
+"pushed": "2026-12-22",
+"topics": []
+},
+"neiove/Sonic-4-Recompiled-ps4": {
+"repo": "neiove/Sonic-4-Recompiled-ps4",
+"stars": 0,
+"description": "A custom built recompilation of sonic 4 using xenonreconp",
+"license": null,
+"fork": false,
+"pushed": "2026-11-25",
+"topics": []
+},
+"cristalix1212-dot/ps4-playtime": {
+"repo": "cristalix1212-dot/ps4-playtime",
+"stars": 0,
+"description": "Experimental OrbisPlaytime 0.5 \u2014 GoldHEN playtime tracker (not recommended yet)",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-11-29",
+"topics": []
+},
+"leo-recchiette/PS4-Save-Signer": {
+"repo": "leo-recchiette/PS4-Save-Signer",
+"stars": 0,
+"description": "Originally forked from https://github.com/bucanero/apollo-ps4",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-24",
+"topics": []
+},
+"NichlasEk/OpenTyrian_PS4": {
+"repo": "NichlasEk/OpenTyrian_PS4",
+"stars": 0,
+"description": "Native OpenOrbis PS4 port of the vertical shooter OpenTyrian",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-02",
+"topics": []
+},
+"fors603/PS4_Ai_Chatbot": {
+"repo": "fors603/PS4_Ai_Chatbot",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-10-02",
+"topics": []
+},
+"z330/ZPKG": {
+"repo": "z330/ZPKG",
+"stars": 0,
+"description": "Fast PS4 package browser and installer, with a PC server for your own packages. Built by ZeeO.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"Miller1313/caos-corporativo-ps4": {
+"repo": "Miller1313/caos-corporativo-ps4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"moatazabdelrhafor-etu-coder/btaudio4": {
+"repo": "moatazabdelrhafor-etu-coder/btaudio4",
+"stars": 0,
+"description": "",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-20",
+"topics": []
+},
+"Neyvoris/Ps4-WebApp": {
+"repo": "Neyvoris/Ps4-WebApp",
+"stars": 0,
+"description": "This is un app for using websites",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": []
+},
+"tec-ali/PS-OPENworld": {
+"repo": "tec-ali/PS-OPENworld",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-13",
+"topics": []
+},
+"bigbigrat18/eaglercraft-ps4": {
+"repo": "bigbigrat18/eaglercraft-ps4",
+"stars": 0,
+"description": "Vibecoded port of eaglercraft.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-19",
+"topics": []
+},
+"Pepe424/bulanci-ps4": {
+"repo": "Pepe424/bulanci-ps4",
+"stars": 0,
+"description": "Native PS4 port of Bul\u00e1nci (2001) by static recompilation",
+"license": null,
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"Mikadolebg/Quran-ps4": {
+"repo": "Mikadolebg/Quran-ps4",
+"stars": 0,
+"description": "A PS4 homebrew to listen to the Quran: streaming, downloads, favourites and a remote control page",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"NichlasEk/AlephOne_PS4": {
+"repo": "NichlasEk/AlephOne_PS4",
+"stars": 0,
+"description": "Native OpenOrbis PlayStation 4 port of Aleph One 1.12b1 (Marathon trilogy engine), Piglet-free sceVideoOut + OpenAL Soft 1.23.1",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-19",
+"topics": []
+},
+"maroomaroo284-beep/xiso-ps4": {
+"repo": "maroomaroo284-beep/xiso-ps4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-04",
+"topics": []
+},
+"uomar8/pcmanfm-ps4": {
+"repo": "uomar8/pcmanfm-ps4",
+"stars": 0,
+"description": "Native PlayStation 4 (Orbis OS) port of PCManFM file manager using OpenOrbis, SDL2, and Dear ImGui",
+"license": null,
+"fork": false,
+"pushed": "2026-11-16",
+"topics": []
+},
+"LuisAngelNV/PS4-Turbo-Drop": {
+"repo": "LuisAngelNV/PS4-Turbo-Drop",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-15",
+"topics": []
+},
+"Y4ll/-ps4-kbm-pad": {
+"repo": "Y4ll/-ps4-kbm-pad",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-15",
+"topics": []
+},
+"Moryle/MRL-Pads": {
+"repo": "Moryle/MRL-Pads",
+"stars": 0,
+"description": "Use PS5, Xbox, Switch, PC and Buzz! controllers on a jailbroken PS4 (GoldHEN). Daemon + companion app. Built on OneFamily.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-16",
+"topics": []
+},
+"agoy507/Launcher_HMBTN_Penyu_PS4": {
+"repo": "agoy507/Launcher_HMBTN_Penyu_PS4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-14",
+"topics": []
+},
+"0gjfc/vanta-xbox-ports": {
+"repo": "0gjfc/vanta-xbox-ports",
+"stars": 0,
+"description": "Downloads, bug reports and info for Vanta's unofficial Xbox Dev Mode ports",
+"license": null,
+"fork": false,
+"pushed": "2026-11-15",
+"topics": []
+},
+"kurtroop-gif/ps4-cloud-companion": {
+"repo": "kurtroop-gif/ps4-cloud-companion",
+"stars": 0,
+"description": "GoldHEN Cloud Companion Suite (Open Core)",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-06",
+"topics": []
+},
+"Nienkie/ModBeats": {
+"repo": "Nienkie/ModBeats",
+"stars": 0,
+"description": "Custom songs for Beat Saber on PS4",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-20",
+"topics": []
+},
+"NichlasEk/Messiah-PS4": {
+"repo": "NichlasEk/Messiah-PS4",
+"stars": 0,
+"description": "Research toward a native PS4 port of Shiny Messiah (2000); asset inventory and technical investigation, not playable yet.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-01",
+"topics": []
+},
+"agoy507/HMBTN_OTA_HD_Server": {
+"repo": "agoy507/HMBTN_OTA_HD_Server",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"markabrazuk336-maker/PodexDOOM": {
+"repo": "markabrazuk336-maker/PodexDOOM",
+"stars": 0,
+"description": "\u0414\u0432\u0438\u0436\u043e\u043a DOOM \u0434\u043b\u044f \u0432\u0437\u043b\u043e\u043c\u0430\u043d\u043d\u043e\u0439 PS4, \u043d\u0430\u043f\u0438\u0441\u0430\u043d\u043d\u044b\u0439 \u0441 \u043d\u0443\u043b\u044f. \u041d\u0435 \u043f\u043e\u0440\u0442: \u0441\u0432\u043e\u0438 \u0440\u0435\u043d\u0434\u0435\u0440, \u0444\u0438\u0437\u0438\u043a\u0430, \u0418\u0418, \u0437\u0432\u0443\u043a \u0438 \u043c\u0443\u0437\u044b\u043a\u0430. \u0421\u043e\u0431\u0438\u0440\u0430\u0435\u0442\u0441\u044f \u0432 .pkg.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-09-03",
+"topics": []
+},
+"20091211mn/ps4-github-": {
+"repo": "20091211mn/ps4-github-",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-15",
+"topics": []
+},
+"pekishev/PS4-Logitech-Wheel": {
+"repo": "pekishev/PS4-Logitech-Wheel",
+"stars": 0,
+"description": "Logitech Driving Force GT support and offline plugin installer for PS4 with GoldHEN.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": []
+},
+"NichlasEk/OrbisRecompProvisioner": {
+"repo": "NichlasEk/OrbisRecompProvisioner",
+"stars": 0,
+"description": "Reusable Orbis OS (PS4, OpenOrbis/GoldHEN) first-run game data provisioner with LAN HTTP UI, 60 FPS cracktro UI + QR code, ProTracker .mod audio, XISO/ZIP extraction, and minimal fPKG + GoldHEN RPI support",
+"license": null,
+"fork": false,
+"pushed": "2026-12-03",
+"topics": []
+},
+"uomar8/ps4-gb-jit": {
+"repo": "uomar8/ps4-gb-jit",
+"stars": 0,
+"description": "Game Boy (DMG-01) Dynamic Recompiler (x86_64 JIT) + HLE Emulator for PlayStation 4 (Orbis OS)",
+"license": null,
+"fork": false,
+"pushed": "2026-11-19",
+"topics": []
+},
+"FranciscoCV2707/snoot-game-ps4": {
+"repo": "FranciscoCV2707/snoot-game-ps4",
+"stars": 0,
+"description": "Port no oficial en espa\u00f1ol de Snoot Game para PlayStation 4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-06",
+"topics": []
+},
+"metisnc/GHClassic-PS4": {
+"repo": "metisnc/GHClassic-PS4",
+"stars": 0,
+"description": "GH Classic (Guitar Hero II recompil\u00e9) sur PS4 jailbreak\u00e9e : 60 fps, guitare Guitar Hero PS3 / GH Classic on jailbroken PS4: 60 fps, GH PS3 guitar",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-29",
+"topics": []
+},
+"thedm2010/ADM-File-Manager": {
+"repo": "thedm2010/ADM-File-Manager",
+"stars": 0,
+"description": "ADM File Manager :It is the program through which you can browse all the files on your device. And always remember: Play has no Limits",
+"license": null,
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"cajaritohh/cajarito": {
+"repo": "cajaritohh/cajarito",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-10-17",
+"topics": []
+},
+"goph-R/OrbisMozi": {
+"repo": "goph-R/OrbisMozi",
+"stars": 0,
+"description": "PS4 video player for local files and network shares (SMB)",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": []
+},
+"Anon4844/Minecraft-Java-PS4": {
+"repo": "Anon4844/Minecraft-Java-PS4",
+"stars": 0,
+"description": "Minecraft Java Edition running entirely on PS4: launcher, mod loaders, Modrinth, split screen and controller",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"onyekakaizer/OribusDM": {
+"repo": "onyekakaizer/OribusDM",
+"stars": 0,
+"description": "Native multi-threaded HTTP/HTTPS download manager with web UI for FreeBSD / OpenOrbis",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-13",
+"topics": []
+},
+"mobjakdebug/stationai": {
+"repo": "mobjakdebug/stationai",
+"stars": 0,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": []
+},
+"thaunknownartist/ps5-1300-holy-grail": {
+"repo": "thaunknownartist/ps5-1300-holy-grail",
+"stars": 54,
+"description": "Just a simple guide to help make life easier",
+"license": null,
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"XB-01/ps4-bt-audio": {
+"repo": "XB-01/ps4-bt-audio",
+"stars": 30,
+"description": "",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-10-23",
+"topics": []
+},
+"MounsTheDev/4XCLOUD": {
+"repo": "MounsTheDev/4XCLOUD",
+"stars": 4,
+"description": "Native Xbox Cloud Gaming (xCloud) client for jailbroken PS4. Features full WebRTC (ICE/SCTP/DTLS) support, hardware-accelerated H.264 decoding, 1080p video output, and a modern launcher UI. Built from scratch for Orbis.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-20",
+"topics": []
+},
+"xWTGames/Stremio-PS4": {
+"repo": "xWTGames/Stremio-PS4",
+"stars": 3,
+"description": "Stremio client for PS4 (homebrew)",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-12",
+"topics": []
+},
+"Neyvoris/XCloud5": {
+"repo": "Neyvoris/XCloud5",
+"stars": 3,
+"description": "Unofficial native Xbox Cloud Gaming client for PS4 (GoldHEN). Free software, GPL-3.0.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-15",
+"topics": []
+},
+"Lucky73747/PSBOX-PS4": {
+"repo": "Lucky73747/PSBOX-PS4",
+"stars": 2,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-19",
+"topics": []
+},
+"CatalystMonish/ps4-pad-tester": {
+"repo": "CatalystMonish/ps4-pad-tester",
+"stars": 1,
+"description": "PS4 controller tester homebrew: check DualShock 4 stick drift, dead zones, circularity, L2/R2 triggers, buttons, touchpad, motion, rumble and light bar on a GoldHEN PS4. Built with OpenOrbis.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-02",
+"topics": [
+"controller-tester",
+"ds4",
+"dualshock4",
+"fpkg",
+"gamepad-tester",
+"goldhen",
+"homebrew",
+"joystick-test",
+"openorbis",
+"playstation-4",
+"ps4",
+"ps4-homebrew",
+"stick-drift"
+]
+},
+"akakakjajakaksk/ps4-store": {
+"repo": "akakakjajakaksk/ps4-store",
+"stars": 1,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-10-08",
+"topics": []
+},
+"ezecernadas/goldhen-plugin-manager": {
+"repo": "ezecernadas/goldhen-plugin-manager",
+"stars": 1,
+"description": "PS4 homebrew (GoldHEN) to choose which plugins load globally and per game, without editing plugins.ini by hand",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-09-13",
+"topics": []
+},
+"sunian19/moonlight-ps4": {
+"repo": "sunian19/moonlight-ps4",
+"stars": 1,
+"description": "ps4\u9002\u914d\u56db\u4e2a\u624b\u67c4",
+"license": null,
+"fork": false,
+"pushed": "2026-10-28",
+"topics": []
+},
+"kazunull/ps4-juice-wrld-theme-by-kazu": {
+"repo": "kazunull/ps4-juice-wrld-theme-by-kazu",
+"stars": 1,
+"description": "Animated PS4 dynamic theme in Juice WRLD / space style with custom icons and sounds (FW 14.02, GoldHEN)",
+"license": null,
+"fork": false,
+"pushed": "2026-12-12",
+"topics": []
+},
+"TheMZ001/PS4_File_Manager": {
+"repo": "TheMZ001/PS4_File_Manager",
+"stars": 1,
+"description": "PS4 File Manager: browse, copy, move, edit, and extract files on your console, plus GoldHEN cheat, patch, and plugin updates from one menu. Supports ZIP and 7z.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-07",
+"topics": []
+},
+"StandVideo/Spotify-All-Version-PS4-PS5": {
+"repo": "StandVideo/Spotify-All-Version-PS4-PS5",
+"stars": 1,
+"description": "Spotify PS4 5.05 - 12.52 / PS5 4.03 - 10.01",
+"license": null,
+"fork": false,
+"pushed": "2026-08-17",
+"topics": []
+},
+"Bloby22/4HENrs": {
+"repo": "Bloby22/4HENrs",
+"stars": 0,
+"description": "A Rust toolkit for PS4 homebrew development and console management.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-18",
+"topics": [
+"cli",
+"homebrew",
+"ps4",
+"ps4-homebrew",
+"rust"
+]
+},
+"esga1124-sudo/Saeko-PS4-Port": {
+"repo": "esga1124-sudo/Saeko-PS4-Port",
+"stars": 0,
+"description": "Native PlayStation 4 homebrew port of SAEKO: Giantess Dating Sim reconstructed in C++17 using OpenOrbis PS4 Toolchain and SDL2.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-22",
+"topics": [
+"cpp17",
+"game-port",
+"game-porting",
+"openorbis",
+"ps4",
+"ps4-homebrew",
+"sdl2"
+]
+},
+"aether-reactor/ps4-pkg-sender": {
+"repo": "aether-reactor/ps4-pkg-sender",
+"stars": 0,
+"description": "Windows app that sends .pkg files to a jailbroken PS4 over your local network, with a progress queue and split-game support.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-02",
+"topics": [
+"file-transfer",
+"goldhen",
+"homebrew",
+"pkg",
+"pkg-installer",
+"playstation-4",
+"ps4",
+"python",
+"tkinter",
+"windows"
+]
+},
+"xsensenmannx/PlayTogether": {
+"repo": "xsensenmannx/PlayTogether",
+"stars": 0,
+"description": "Play Together for PS4, PS4 Pro, PC and phone: join a round as a guest, stream Remote Play, and start or close games on a LAN PS5.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"goldhen",
+"homebrew",
+"openorbis",
+"play-together",
+"ps4",
+"ps4-pro",
+"remote-play"
+]
+},
+"xsensenmannx/PS4Upload.pkg": {
+"repo": "xsensenmannx/PS4Upload.pkg",
+"stars": 0,
+"description": "PS4Upload.pkg",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-25",
+"topics": []
+},
+"SoundlessEcho/PS4-STORE": {
+"repo": "SoundlessEcho/PS4-STORE",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-10-19",
+"topics": []
+},
+"PCValley/PCValley-theme-PS4": {
+"repo": "PCValley/PCValley-theme-PS4",
+"stars": 0,
+"description": "PCValley-themed PS4 themes (Day and Night) for consoles with homebrew enabled",
+"license": "LGPL-3.0",
+"fork": false,
+"pushed": "2026-12-18",
+"topics": []
+},
+"kako6452-alt/raoufi-ps4-homebrew": {
+"repo": "kako6452-alt/raoufi-ps4-homebrew",
+"stars": 0,
+"description": "RAOUFI PS4 Homebrew Dashboard",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"sultanxan222222-sudo/GameCube": {
+"repo": "sultanxan222222-sudo/GameCube",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-01",
+"topics": []
+},
+"zinou01/DIS-HEN": {
+"repo": "zinou01/DIS-HEN",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-25",
+"topics": []
+},
+"melimes1234-ops/BTAudio-9fr": {
+"repo": "melimes1234-ops/BTAudio-9fr",
+"stars": 0,
+"description": "",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-11-17",
+"topics": []
+},
+"LJ-ctrl-gif/GTA-VI-PATCH-DOWNLOADED": {
+"repo": "LJ-ctrl-gif/GTA-VI-PATCH-DOWNLOADED",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-27",
+"topics": []
+},
+"DontCryAndPlay/FPKGi-V2": {
+"repo": "DontCryAndPlay/FPKGi-V2",
+"stars": 0,
+"description": "Native PS4 homebrew package manager (FPKGi V2): fast parallel downloads, BGFT install, GPU UI.",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-20",
+"topics": []
+},
+"metisnc/Clone-Hero-PS4-GHPS3": {
+"repo": "metisnc/Clone-Hero-PS4-GHPS3",
+"stars": 0,
+"description": "Fork de Clone Hero PS4 : guitare Guitar Hero PS3 (dongle USB) + interface en fran\u00e7ais",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-11-29",
+"topics": []
+},
+"Gar113/GoldHEN_Plugins-kbm": {
+"repo": "Gar113/GoldHEN_Plugins-kbm",
+"stars": 0,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-21",
+"topics": []
+},
+"rieuxmin/PS4-Airplay": {
+"repo": "rieuxmin/PS4-Airplay",
+"stars": 0,
+"description": "Airplay music from iphone to ps4",
+"license": null,
+"fork": false,
+"pushed": "2026-10-22",
+"topics": []
+},
+"aswew2432/ps4_jellyfin": {
+"repo": "aswew2432/ps4_jellyfin",
+"stars": 0,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-21",
+"topics": []
+},
+"hackkboi2020/PS4_HappyWheels": {
+"repo": "hackkboi2020/PS4_HappyWheels",
+"stars": 0,
+"description": "",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": []
+},
+"Y4ll/-ps4-theme-maker": {
+"repo": "Y4ll/-ps4-theme-maker",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"nm8m/OrpisRpc-13.04-for-ps4": {
+"repo": "nm8m/OrpisRpc-13.04-for-ps4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-08",
+"topics": []
+},
+"RetroGamer74/Kill-em-all-PS4": {
+"repo": "RetroGamer74/Kill-em-all-PS4",
+"stars": 2,
+"description": "Kill'em All PS4 Version",
+"license": null,
+"fork": false,
+"pushed": "2019-04-29",
+"topics": []
+},
+"sleirsgoevy/ps4-hamachi": {
+"repo": "sleirsgoevy/ps4-hamachi",
+"stars": 75,
+"description": "UNOFFICIAL LogMeIn Hamachi for PS4",
+"license": null,
+"fork": false,
+"pushed": "2023-05-29",
+"topics": []
+},
+"xXxTheDarkprogramerxXx/PS4-PluginX": {
+"repo": "xXxTheDarkprogramerxXx/PS4-PluginX",
+"stars": 6,
+"description": "PluginX for PS4",
+"license": "MIT",
+"fork": false,
+"pushed": "2021-12-17",
+"topics": []
+},
+"MDashK/sonic-1-sms-remake-ps4": {
+"repo": "MDashK/sonic-1-sms-remake-ps4",
+"stars": 1,
+"description": "A port of the fangame Sonic SMS Remake for the PS4.",
+"license": null,
+"fork": false,
+"pushed": "2022-12-01",
+"topics": []
+},
+"MDashK/Sonic-2-SMS-Remake-PS4": {
+"repo": "MDashK/Sonic-2-SMS-Remake-PS4",
+"stars": 1,
+"description": "A port of the fangame Sonic SMS Remake 2 for the PS4.",
+"license": null,
+"fork": false,
+"pushed": "2022-12-01",
+"topics": []
+},
+"VitaHEX-Games/Consolepedia-3D": {
+"repo": "VitaHEX-Games/Consolepedia-3D",
+"stars": 19,
+"description": "Consolepedia 3D is a virtual encyclopedia of game systems developed in Unity.",
+"license": "MIT",
+"fork": false,
+"pushed": "2021-12-15",
+"topics": []
+},
+"MDashK/Sonic-Time-Twisted-PS4": {
+"repo": "MDashK/Sonic-Time-Twisted-PS4",
+"stars": 2,
+"description": "A port of Sonic Time Twisted for the PS4",
+"license": null,
+"fork": false,
+"pushed": "2022-07-14",
+"topics": []
+},
+"MDashK/Relic-Hunters-Zero-PS4": {
+"repo": "MDashK/Relic-Hunters-Zero-PS4",
+"stars": 6,
+"description": "Relic-Hunters-Zero-PS4",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2022-07-30",
+"topics": []
+},
+"cy33hc/ps4-ftp-client": {
+"repo": "cy33hc/ps4-ftp-client",
+"stars": 17,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2023-02-09",
+"topics": []
+},
+"cy33hc/ps4-webdav-client": {
+"repo": "cy33hc/ps4-webdav-client",
+"stars": 5,
+"description": "",
+"license": "LGPL-2.1",
+"fork": false,
+"pushed": "2023-02-09",
+"topics": []
+},
+"xfangfang/wiliwili": {
+"repo": "xfangfang/wiliwili",
+"stars": 5897,
+"description": "\u7b2c\u4e09\u65b9B\u7ad9\u5ba2\u6237\u7aef\uff0c\u76ee\u524d\u53ef\u4ee5\u8fd0\u884c\u5728PC\u5168\u5e73\u53f0\u3001PSVita\u3001PS4 \u3001Xbox \u548c Nintendo Switch\u4e0a",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-31",
+"topics": [
+"bilibili",
+"mpv",
+"nanovg",
+"nintendo-switch",
+"nintendo-switch-homebrew",
+"opencc",
+"opengl",
+"ps4",
+"psv",
+"xbox"
+]
+},
+"dragonflylee/switchfin": {
+"repo": "dragonflylee/switchfin",
+"stars": 929,
+"description": "Third-party native Jellyfin client for PC/PS4/PSVita/Nintendo Switch",
+"license": "Apache-2.0",
+"fork": false,
+"pushed": "2026-12-25",
+"topics": [
+"jellyfin",
+"jellyfin-client",
+"mpv",
+"nintendo-switch",
+"nintendo-switch-homebrew"
+]
+},
+"earthonion/Sponsorblock-PS4-Installer": {
+"repo": "earthonion/Sponsorblock-PS4-Installer",
+"stars": 9,
+"description": "FPKG to install the sponsorblock plugin for goldhen",
+"license": null,
+"fork": false,
+"pushed": "2026-10-30",
+"topics": []
+},
+"ScratchEverywhere/ScratchEverywhere": {
+"repo": "ScratchEverywhere/ScratchEverywhere",
+"stars": 551,
+"description": "Custom Scratch Runtime made in C++!",
+"license": "LGPL-3.0",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": []
+},
+"smolkrieger/hamer-ps4": {
+"repo": "smolkrieger/hamer-ps4",
+"stars": 0,
+"description": "Source code to my PS4 port of \"HAMER!!\"",
+"license": null,
+"fork": false,
+"pushed": "2025-11-26",
+"topics": []
+},
+"zozouamine/media-center-ps4": {
+"repo": "zozouamine/media-center-ps4",
+"stars": 1,
+"description": "**Media Center** is a homebrew media application for the **PlayStation 4**. It allows users to browse files on a USB drive, play videos and music, and view images, all through a lightweight, user-friendly graphical interface controlled via the console's controller.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-11-23",
+"topics": []
+},
+"Nazky/PS4_GBEmu_FileManager_Unjail": {
+"repo": "Nazky/PS4_GBEmu_FileManager_Unjail",
+"stars": 1,
+"description": "PS4 GBEmu with File Manager Support and Running Unjailed",
+"license": null,
+"fork": false,
+"pushed": "2021-03-16",
+"topics": []
+},
+"Backporter/ps4_remote_pkg_installer-OOSDK": {
+"repo": "Backporter/ps4_remote_pkg_installer-OOSDK",
+"stars": 49,
+"description": "This is a OOSDK port of flat's ps4_remote_pkg_installer, all credit goes to them and their amazing work!",
+"license": null,
+"fork": false,
+"pushed": "2022-07-04",
+"topics": []
+}
+}

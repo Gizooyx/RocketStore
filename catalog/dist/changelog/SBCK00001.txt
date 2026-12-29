@@ -1,0 +1,1 @@
+What's New  •  Added nexHEN support.  •  Updated bundled prx to v2.1.1  •  Minor bug fixes.

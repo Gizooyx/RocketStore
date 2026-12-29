@@ -1,0 +1,1 @@
+Added several features and improvements  •  Fixed an issue with sceAudioOutOpen  •  Added the ability to adjust volume using the trackpad  •  Added the ability to scrub through the video progress bar using the trackpad  •  Added the ability to hide the video progress bar using the trackpad  •  Added a feature to delete videos via Options -> Delete

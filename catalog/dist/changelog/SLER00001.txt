@@ -1,0 +1,1 @@
+PS4 Capture Gallery Web Installer (SLER00001) — final release of the installer app.  •  This is the only PKG release: the installer is finished and will not be updated further. Install it, open it, press Install — it downloads the payload from the newest elf-v release on its own. The payload (ELF) is published separately under elf-v tags and may still be updated.

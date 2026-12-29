@@ -1,0 +1,1 @@
+Storage manager, save backups, install .pkg files from PC with progress, GoldHEN plugin and cheat manager, health and fan profiles, permission modes (full/trusted/read-only/kid), memory, update check, new gamepad icon.

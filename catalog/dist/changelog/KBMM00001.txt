@@ -1,0 +1,1 @@
+App para PS4: descarga el plugin kbmpad y lo activa/desactiva. Version 1.17 (usa kbmmanagerv1.17.pkg: el nombre cambia con cada version para no confundir descargas viejas). Commit: c3cbe62

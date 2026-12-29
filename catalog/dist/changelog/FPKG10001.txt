@@ -1,0 +1,1 @@
+Automatic build of the FPKG Installer.  •  version: 26.11.30.1323  •  commit: cb1137627714927c40b3da940659518ad392a378  •  toolchain: openorbisofficial/toolchain:latest (Docker)  •  Fake pkg, not signed by Sony: install with HEN/GoldHEN active.

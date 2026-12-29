@@ -1,0 +1,1 @@
+Added  •  Disable and re-enable cheat files  •  Disabled files won't be loaded by GoldHEN  •  Option to change the default URLs for cheats, patches, plugins ( Settings )  •  Changed  •  Download Patches from  •  Misc  •  Includes latest official cheat+patch pack (2024-06-14)

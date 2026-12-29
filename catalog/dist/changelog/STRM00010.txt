@@ -1,0 +1,1 @@
+Here's what we've added  •  Subtitles are organised in language tabs now, switched with L1 / R1.  •  The UI scale can be changed from 80% to 130% in Settings now, and it applies instantly.  •  The chosen aspect ratio is remembered for the next video.  •  A Discover tab lets you browse any add-on catalogue as a poster grid now, loading more titles as you scroll.

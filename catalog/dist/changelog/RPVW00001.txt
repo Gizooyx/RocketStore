@@ -1,0 +1,1 @@
+Startup toast with build number (test build for self-update)  •  Co-Authored-By: Claude Sonnet 5.5 noreply@anthropic.com  •  Claude-Session

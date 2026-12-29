@@ -1,0 +1,1 @@
+First public build of PS4 Account Activator (homebrew PKG for GoldHEN). Converted fork of sleirsgoevy/ps4-web-activator. Built with AI help (Buffy / Freebuff).

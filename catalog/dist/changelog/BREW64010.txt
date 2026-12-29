@@ -1,0 +1,1 @@
+GoldHEN PRX and USB installer. The plugin supports automatic updates over verified HTTPS.

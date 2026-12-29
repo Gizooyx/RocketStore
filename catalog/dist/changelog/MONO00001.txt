@@ -1,0 +1,1 @@
+Some classes to help use the SDL2 in C#  •  Support for non-tga files by converting textures on the fly  •  Implemented Basic Text Drawing  •  Basic controller support implemented  •  OSM-Made Notify Implemented  •  Better Hooking when Possible  •  Windows Build Script

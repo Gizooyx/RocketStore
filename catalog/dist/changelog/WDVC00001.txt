@@ -1,0 +1,1 @@
+Fix install of Patch packages via remote package installation  •  Add Arabic language support

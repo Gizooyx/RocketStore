@@ -1,0 +1,1 @@
+Added Per Pixel transparent sorting (Video Settings → Transparent Sorting): Flycast's most accurate renderer for see-through effects, at a higher GPU cost  •  Install: Resonance-v01.41.pkg with GoldHEN's Package Installer, or update in the app from Settings → About → Check for Updates.

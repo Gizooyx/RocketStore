@@ -1,0 +1,1 @@
+Play a PS5 from a PS4 with Remote Play.  •  LAN and internet (PSN holepunch)  •  Link from the phone with the QR code on the TV  •  720p / 1080p, 30 / 60 fps (default 1080p60)  •  DualShock 4: sticks, touchpad, gyro, vibration  •  Install ChiakiPS4.pkg with GoldHEN Package Installer. See the README for linking and controls.  •  Early release. Not endorsed by Sony. AGPL-3.0.

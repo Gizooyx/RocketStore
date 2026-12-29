@@ -1,0 +1,1 @@
+Fixed: Playfin could close at start with the error CE-34878-0. The PS4's C library gave all of Playfin's  •  threads the same number, so two of them starting together looked like an endless loop.

@@ -1,0 +1,1 @@
+Changes  •  Reuse the Atlas Vita icon for the PS4 app.  •  Add Japanese glyph fallback using the bundled Noto Sans CJK Japanese font for game and trophy names.  •  Keep the full game and trophy pagination improvements from 1.0.3.  •  The Windows package build succeeded. Runtime behavior has not yet been validated on a PS4.

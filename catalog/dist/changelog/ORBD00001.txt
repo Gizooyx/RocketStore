@@ -1,0 +1,1 @@
+Standalone PS4 high-speed download manager (:8080) with peak multi-stream download speeds, automatic pause/resume across restarts, proactive 'Fresh link will boost speed' throttling/expiry detection, and instant in-browser .log file viewing.

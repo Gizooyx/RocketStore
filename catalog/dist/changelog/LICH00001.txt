@@ -1,0 +1,1 @@
+First public version.  •  Install Lichess-01.10.pkg with GoldHEN's Package Installer. Puzzles and Puzzle Run need no login. To play games, follow Log in to play games .  •  Run on one PS4 so far, on firmware 11.00. Unofficial: not made by or connected to Lichess or Sony.  •  SHA-256: 1d614606659e6f5f84f22346bece6cb1b45ce8a48fa2e3eac02fe39c3404b22e

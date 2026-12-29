@@ -1,0 +1,454 @@
+{
+ "AMIN00048": {
+  "repo": "zozouamine/media-center-ps4",
+  "name": "Media Center"
+ },
+ "APOL00004": {
+  "repo": "bucanero/apollo-ps4",
+  "name": "Apollo Save Tool"
+ },
+ "AZIF00000": {
+  "repo": "Al-Azif/ps4-skeleton",
+  "name": "Skeleton"
+ },
+ "AZIF00003": {
+  "repo": "Al-Azif/ps4-payload-guest",
+  "name": "Payload Guest"
+ },
+ "BBFF12362": {
+  "repo": "RetroGamer74/Kill-em-all-PS4",
+  "name": "Kill'em All"
+ },
+ "BLUR00001": {
+  "repo": "Salru13/JkFlow",
+  "name": "JkFlow"
+ },
+ "BREW00050": {
+  "repo": "0x199/ps4-ipi",
+  "name": "★Internal PKG Installer"
+ },
+ "BREW00082": {
+  "repo": "ehpit/ehpit-Projeto-1",
+  "name": "EHPIT Store"
+ },
+ "BREW00084": {
+  "repo": "kelvinries/PS4-Download-Manager",
+  "name": "PS4 Download Manager"
+ },
+ "BREW00090": {
+  "repo": "TheDa3/The-Screen-Mirroring",
+  "name": "The Screen Mirroring"
+ },
+ "BREW00179": {
+  "repo": "sleirsgoevy/ps4-hamachi",
+  "name": "LogMeIn Hamachi (UNOFFICIAL)"
+ },
+ "BREW00199": {
+  "repo": "JJXB/Jill-EX",
+  "name": "Jill-EX"
+ },
+ "BTAD00001": {
+  "repo": "alexutzusoft/btaudio4",
+  "name": "BTAudio4"
+ },
+ "CFRE00001": {
+  "repo": "MoHadiShibli/Control4Free",
+  "name": "Control4Free"
+ },
+ "CHTM00777": {
+  "repo": "bucanero/PS4CheatsManager",
+  "name": "PS4 Cheats Manager"
+ },
+ "CPAN00001": {
+  "repo": "laroping/ps4hub",
+  "name": "PS4Hub"
+ },
+ "CREM00001": {
+  "repo": "iHaiDeeZ/Crema",
+  "name": "Crema"
+ },
+ "CWEN00001": {
+  "repo": "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
+  "name": "Cyberworld Endless"
+ },
+ "DCST00001": {
+  "repo": "iHaiDeeZ/Resonance",
+  "name": "Resonance"
+ },
+ "DEVP00001": {
+  "repo": "hzhreal/SaveMaestro",
+  "name": "My Cecie"
+ },
+ "DLPH00010": {
+  "repo": "iHaiDeeZ/DolphinPS4",
+  "name": "Dolphin"
+ },
+ "DUCK00001": {
+  "repo": "NeomaMonroy/DuckStation-PS4",
+  "name": "DuckStation"
+ },
+ "EDPS00001": {
+  "repo": "alechurri/nx-on-orbis",
+  "name": "NX on Orbis"
+ },
+ "EMSN00001": {
+  "repo": "arturofuentes1988/EmuSuNi",
+  "name": "EmuSuNi"
+ },
+ "FAKE99262": {
+  "repo": "phantomptr/ps5upload",
+  "name": "PS5Upload Play PS4"
+ },
+ "FAKE99264": {
+  "repo": "phantomptr/ps4upload",
+  "name": "PS4Upload Play"
+ },
+ "FAKE99266": {
+  "repo": "phantomptr/ps4upload",
+  "name": "PS4Upload Minion"
+ },
+ "FGNM00012": {
+  "repo": "washaka81/KODI-for-PS4",
+  "name": "KODI"
+ },
+ "FPKP00001": {
+  "repo": "jw-notes/FPKGiPLUS-PS4",
+  "name": "FPKGi+"
+ },
+ "FRJA00002": {
+  "repo": "josephguerra562-ux/forja-sx2",
+  "name": "Forja SX2"
+ },
+ "FTPC00001": {
+  "repo": "cy33hc/ps4-ftp-client",
+  "name": "PS4 FTP Client"
+ },
+ "GFNP00001": {
+  "repo": "AJfiles/AJ-GeforceNow-PS4",
+  "name": "AJ - GeForce NOW PS4"
+ },
+ "GLDS10043": {
+  "repo": "plastikman/orbis-win",
+  "name": "Orbis-Win 0.0.8 Candidate 02.98"
+ },
+ "HRBG40001": {
+  "repo": "X-F1REBALL-X/HearBridge-PS4",
+  "name": "HearBridge 14.xx"
+ },
+ "HRSA00064": {
+  "repo": "kernel64/Harissa64-PS4",
+  "name": "Harissa64"
+ },
+ "IPTV00002": {
+  "repo": "realityofai32-stack/PS4-IPTV-STREMIO",
+  "name": "V7 Player Lite"
+ },
+ "ITEM00001": {
+  "repo": "LightningMods/Itemzflow",
+  "name": "Itemzflow"
+ },
+ "JKPR00001": {
+  "repo": "Salru13/JkPro",
+  "name": "JKPro"
+ },
+ "JKSP00001": {
+  "repo": "Salru13/Jk4Speed",
+  "name": "JK4SPEED"
+ },
+ "JOBE00001": {
+  "repo": "JVK3R/JobeesLair-PS4",
+  "name": "Jobee'sLair"
+ },
+ "JOST00001": {
+  "repo": "JVK3R/JoPlay",
+  "name": "JoPlay"
+ },
+ "KBMP00001": {
+  "repo": "iHaiDeeZ/KBM-PS4",
+  "name": "KBM-PS4"
+ },
+ "KRGR00001": {
+  "repo": "smolkrieger/hamer-ps4",
+  "name": "Hamer"
+ },
+ "LODS00001": {
+  "repo": "felipebasurto/Lodestar-PS4",
+  "name": "Lodestar"
+ },
+ "MLNT00001": {
+  "repo": "JaimeJimenezG/Moonlight-ps4",
+  "name": "Moonlight PS4"
+ },
+ "MONO00001": {
+  "repo": "marcussacana/PS4-OpenOrbis-Mono",
+  "name": "OpenOrbis Mono Sample"
+ },
+ "MRCH00033": {
+  "repo": "iHaiDeeZ/M33",
+  "name": "M33"
+ },
+ "NAVF00001": {
+  "repo": "TechFreq/NaviFreq",
+  "name": "NaviFreq"
+ },
+ "NOVA00003": {
+  "repo": "WetOttersPocket/NovaCore",
+  "name": "NovaCore 1.1.0-rc.44"
+ },
+ "NTXS10053": {
+  "repo": "ScratchEverywhere/ScratchEverywhere",
+  "name": "Scratch Everywhere!"
+ },
+ "NUEX00001": {
+  "repo": "nueex/ps-mtp-explorer",
+  "name": "PS MTP Explorer"
+ },
+ "NULL00001": {
+  "repo": "lastrowcritic/null-store-ps4",
+  "name": "NULL_store"
+ },
+ "OJDK00003": {
+  "repo": "CyreneLauncher/CyreneLauncher",
+  "name": "Cyrene Launcher"
+ },
+ "OMNI00001": {
+  "repo": "OlusenBg/Omni-Station",
+  "name": "Omni-Station"
+ },
+ "ONOW00001": {
+  "repo": "iHaiDeeZ/OpenNOW-PS4",
+  "name": "OpenNOW PS4"
+ },
+ "ORBT00001": {
+  "repo": "C2V4ZA/ORBIT",
+  "name": "ORBIT"
+ },
+ "ORBT00002": {
+  "repo": "saawant12/orbit-store-ps4",
+  "name": "Orbit Store"
+ },
+ "ORPC00001": {
+  "repo": "SirHumza/orbisRPC",
+  "name": "orbisRPC Setup"
+ },
+ "ORTB00001": {
+  "repo": "SajjadRahim/OLL",
+  "name": "Orbis Localization Library"
+ },
+ "OVBD00001": {
+  "repo": "MDashK/Sonic-Time-Twisted-PS4",
+  "name": "Sonic Time Twisted"
+ },
+ "PAPT00260": {
+  "repo": "victorrjimenezz/PS4-4PT",
+  "name": "4PT"
+ },
+ "PBOX00001": {
+  "repo": "noan511ee-dot/PBOX-PS4",
+  "name": "PBOX-NOW"
+ },
+ "PBOX00011": {
+  "repo": "noan511ee-dot/PBOX-PS4",
+  "name": "PBOX - PS4"
+ },
+ "PGIN00001": {
+  "repo": "e1z0/PS4-Games-Installer",
+  "name": "PS4 Games Installer"
+ },
+ "PHST00002": {
+  "repo": "PratikHackTR/PS4-PHStore",
+  "name": "PHStore"
+ },
+ "PKGI13337": {
+  "repo": "ItsJokerZz/FPKGi",
+  "name": "FPKGi"
+ },
+ "PKGM40924": {
+  "repo": "VityaSchel/ps4-app-merge-pkgs",
+  "name": "PKG merger"
+ },
+ "PLFN00000": {
+  "repo": "LowganDev/PlayfinPS4",
+  "name": "Playfin"
+ },
+ "PLTB00000": {
+  "repo": "LowganDev/PlaytubePS4",
+  "name": "Playtube"
+ },
+ "PLUG00001": {
+  "repo": "aidam1980/ps4-plugins-manager",
+  "name": "Plugin Manager"
+ },
+ "PMOU23225": {
+  "repo": "ps5xploit/PS5-data-extractor-pkg",
+  "name": " ★ data extract [Plugins- etaHEN]"
+ },
+ "PPSS00001": {
+  "repo": "ps4-homebrew-dev/ppsspp",
+  "name": "PPSSPP"
+ },
+ "PRCN00006": {
+  "repo": "joojofc13-wq/ProCon",
+  "name": "ProCon"
+ },
+ "PSBX00001": {
+  "repo": "RafaelNGP/psbox-cloud-gaming",
+  "name": "PSBox Cloud Gaming - PS4"
+ },
+ "PSMT00001": {
+  "repo": "Vld439/PS4Mount-PS4",
+  "name": "PS4Mount"
+ },
+ "RCKT00001": {
+  "repo": "Gizooyx/RocketStore",
+  "name": "RocketStore"
+ },
+ "RHZR00001": {
+  "repo": "MDashK/Relic-Hunters-Zero-PS4",
+  "name": "Relic Hunters Zero"
+ },
+ "RMTC00001": {
+  "repo": "cy33hc/ps4-ezremote-client",
+  "name": "ezRemote Client"
+ },
+ "ROMM00002": {
+  "repo": "s0liton/RommPS",
+  "name": "RommPS"
+ },
+ "RPCS00001": {
+  "repo": "iHaiDeeZ/rcps3",
+  "name": "RPCS3"
+ },
+ "RPIN00001": {
+  "repo": "AldySan/ps4_remote_pkg_installer_nextgen",
+  "name": "Remote PKG Installer NextGen"
+ },
+ "SBCK00001": {
+  "repo": "FourZeroCode/PS4-YT-AdBlock-SponsorBlock-Installer",
+  "name": "AdlessTube"
+ },
+ "SFIN00000": {
+  "repo": "dragonflylee/switchfin",
+  "name": "switchfin"
+ },
+ "SHMY00091": {
+  "repo": "mitchshimy/PS4-Ambilight",
+  "name": "PS4 Ambilight"
+ },
+ "SMBC00001": {
+  "repo": "cy33hc/ps4-smb-client",
+  "name": "PS4 SMB Client"
+ },
+ "SMSR00001": {
+  "repo": "MDashK/sonic-1-sms-remake-ps4",
+  "name": "Sonic SMS Remake"
+ },
+ "SMSR00002": {
+  "repo": "MDashK/Sonic-2-SMS-Remake-PS4",
+  "name": "Sonic SMS Remake 2"
+ },
+ "SNES00001": {
+  "repo": "worldchane/snesui",
+  "name": "ALLESIU"
+ },
+ "SOHP00001": {
+  "repo": "alechurri/shipofharkinian-ps4",
+  "name": "Ship of Harkinian"
+ },
+ "SRCE00001": {
+  "repo": "sausage88/OrangeBox-PS4",
+  "name": "Orange Box SP"
+ },
+ "SRCE00002": {
+  "repo": "sausage88/CSS-PS4",
+  "name": "Counter-Strike Source"
+ },
+ "SRCH00001": {
+  "repo": "Xyhlo/SSPI",
+  "name": "Super Simple Package Installer"
+ },
+ "STRM00010": {
+  "repo": "Navinas3460/Stremio-PS4",
+  "name": "Stremio PS4"
+ },
+ "UEFI00004": {
+  "repo": "NarYuki/PS4-EDK2",
+  "name": "42EDK II"
+ },
+ "UNLR00001": {
+  "repo": "neiove/Sonic-Unleashed-Recompiled-Ps4",
+  "name": "Unleashed Recompiled"
+ },
+ "VCFG00001": {
+  "repo": "vcfg-labs/vcfg",
+  "name": "VCFG"
+ },
+ "VITA00003": {
+  "repo": "iHaiDeeZ/HENkaku-PS4",
+  "name": "HENkaku"
+ },
+ "VTHX21368": {
+  "repo": "VitaHEX-Games/Consolepedia-3D",
+  "name": "Consolepedia 3D"
+ },
+ "WDVC00001": {
+  "repo": "cy33hc/ps4-webdav-client",
+  "name": "PS4 WebDAV Client"
+ },
+ "WIFI00001": {
+  "repo": "spikespiegel1998/BetterWifi",
+  "name": "BetterWifi"
+ },
+ "WILI00000": {
+  "repo": "xfangfang/wiliwili",
+  "name": "wiliwili"
+ },
+ "WINE00002": {
+  "repo": "iHaiDeeZ/WinePS4",
+  "name": "WinePS4"
+ },
+ "WISP00001": {
+  "repo": "iHaiDeeZ/OrbisWeb",
+  "name": "OrbisWeb"
+ },
+ "WOWE00001": {
+  "repo": "01cedric/WoWPS",
+  "name": "WoWPS"
+ },
+ "XASH00001": {
+  "repo": "Andrewst22/xash3d-ps4-port",
+  "name": "Xash3D FWGS ★ Port By Andrewst★"
+ },
+ "XBOX00001": {
+  "repo": "ChiricoG/OneFamily",
+  "name": "OneFamily Companion"
+ },
+ "XCLD00003": {
+  "repo": "asp11edgr/XCloud4",
+  "name": "XCloud4"
+ },
+ "XDPX20004": {
+  "repo": "xXxTheDarkprogramerxXx/PS4_Tools",
+  "name": "PS4 Tools"
+ },
+ "XDPX20006": {
+  "repo": "xXxTheDarkprogramerxXx/PS4-PluginX",
+  "name": "PS4 PluginX"
+ },
+ "XEMU00001": {
+  "repo": "iHaiDeeZ/xemu-ps4",
+  "name": "xemu"
+ },
+ "XMFX00001": {
+  "repo": "OnlyMoisties/XeMoFX",
+  "name": "XeMoFX"
+ },
+ "YTSB42069": {
+  "repo": "earthonion/Sponsorblock-PS4-Installer",
+  "name": "Install Sponsorblock"
+ },
+ "ZERU00001": {
+  "repo": "felipebasurto/caliza",
+  "name": "Caliza"
+ }
+}

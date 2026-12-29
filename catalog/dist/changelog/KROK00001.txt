@@ -1,0 +1,1 @@
+Source code: GoldenNote-01.000.000-source.tar.gz is the game's own. The two library-sources archives hold the source of the libraries in the console and Windows packages; you don't need them to play. Their checksums are inside each archive.

@@ -1,0 +1,1 @@
+First public release. Browse NTFS USB drives and PS4 storage, preview files, and install PKGs with GoldHEN. Press L1 to switch storage.

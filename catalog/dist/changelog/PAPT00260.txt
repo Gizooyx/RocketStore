@@ -1,0 +1,1 @@
+Changes  •  Change Keyboard to UI IME  •  When removing a download, the option selected is switched to the download button

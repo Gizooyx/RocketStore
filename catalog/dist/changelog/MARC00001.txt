@@ -1,0 +1,1 @@
+Hyper Neiva 4.24 para PS4.  •  Versao 4.24 com TITLEID/CONTENTID MARC00001  •  Inclui detalhe do tempo com graficos, SSH/SFTP e melhorias de video/audio  •  PKG oficial validado, APPVER 4.24  •  Arquivo: HyperNeivav4.24.pkg  •  SHA256: 249B24D49F441EFB519C24502C3D50EA3C520ED238EF567CC4DCA206BE647888  •  Observacao: o token Dropbox pessoal nao foi incluido no pacote.

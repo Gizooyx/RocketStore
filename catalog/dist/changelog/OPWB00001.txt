@@ -1,0 +1,1 @@
+OpenWorld PKG Browser & File Manager for jailbroken PS4 (GoldHEN). Created by tec-ali.  •  Install: copy OpenWorld-Browser-v1.6.1.pkg to a USB drive (exFAT/FAT32) and install it with the GoldHEN Package Installer.  •  UI languages: English and German (automatic, or Settings > Language).

@@ -1,0 +1,1 @@
+Built from 7816a89f9bffd791fc1284fb4afc06e1b6d21f96 on main .  •  ps4-linux-installer.pkg is the fake package. initramfs.cpio.gz is  •  the patched rescue initramfs bundled inside it, published separately  •  for anyone replacing it on a card by hand.

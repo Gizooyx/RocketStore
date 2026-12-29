@@ -1,0 +1,1 @@
+Made libraries static to reduce amount of code  •  Trimmed amount of code in main()  •  Added getfirmware() and getxfast() functions

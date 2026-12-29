@@ -1,0 +1,1 @@
+PS4 Manager v2.00 (BREW00420): cheats GoldHEN (RDR1 1.04 mc4, RDR2 1.29/1.32 json), gerenciador de arquivos (copiar/mover/renomear/apagar/nova pasta), instalador de PKG, FTP do GoldHEN + servidor web de upload na porta 8080, extras (info, relogio, teste de controle, DVD, cores, notificacao, cara ou coroa). Cheats somente offline/story mode.

@@ -1,0 +1,1 @@
+Controller layout brought closer to the CS:GO pad: same weapon/utility habits; crouch and aim stay on the normal Valve binds (no separate Options toggles for crouch hold / L2 aim).  •  Opening Options no longer stutters the audio while the menu is open.  •  Installers for PC and Mac are attached a few minutes after this page appears.
