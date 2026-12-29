@@ -590,7 +590,17 @@ int main(void) {
         icons_to_textures();
         job_tick();
         poll_keyboard();
-        if (view == V_BOOT) { draw_boot(); continue; }
+        if (view == V_BOOT) {
+            /* the start animation should run smoothly: note every frame that took too long */
+            static double last_boot_frame;
+            double b0 = plat_now();
+            draw_boot();
+            double gap = b0 - last_boot_frame, took = plat_now() - b0;
+            if (last_boot_frame > 0 && (gap > 0.05 || took > 0.05))
+                plat_log("boot: slow frame at %.2f s (gap %.0f ms, draw %.0f ms)", b0 - boot_t0, gap * 1000, took * 1000);
+            last_boot_frame = b0;
+            continue;
+        }
         /* only draw when something changed: the software renderer is slow, and idle frames would steal CPU from the icon decoders */
         double now = plat_now();
         static double last_job_draw, last_toast_state, last_clock;
