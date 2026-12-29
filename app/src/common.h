@@ -6,6 +6,7 @@
 #include <SDL2/SDL.h>
 
 #define OS_DATA_DIR  "/data/rocketstore"
+#define OS_BIN_DIR   OS_DATA_DIR "/bin"   /* the self-updated program, started instead of the one in the package */
 #define OS_TMP_DIR   "/data/rocketstore/tmp"
 #define SCREEN_W 1920
 #define SCREEN_H 1080
@@ -24,6 +25,7 @@ bool   plat_text_begin(const char* title, const char* initial);
 int    plat_text_poll(char* out, size_t cap);
 const char* plat_source(void);        /* where the catalog comes from: GitHub, or the dev server named in source.txt */
 bool plat_source_is_dev(void);
+void plat_start_newer_program(void);  /* starts the self-updated program when it is newer than this one */
 int  plat_restart(void);               /* starts RocketStore again, after its own update */
 size_t plat_read_file(const char* path, uint8_t** out);
 

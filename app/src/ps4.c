@@ -281,6 +281,29 @@ static bool installer_init(void) {
 }
 
 /* Removes an installed app, like deleting it on the home screen. */
+static int version_cmp(const char* a, const char* b) {
+    int x[3] = {0}, y[3] = {0};
+    sscanf(a, "%d.%d.%d", &x[0], &x[1], &x[2]);
+    sscanf(b, "%d.%d.%d", &y[0], &y[1], &y[2]);
+    for (int i = 0; i < 3; i++) if (x[i] != y[i]) return x[i] < y[i] ? -1 : 1;
+    return 0;
+}
+
+/* The system will not install a package over the same app, so RocketStore updates itself like the
+ * original PS4-Store: the new program goes to /data and the one in the package starts it. */
+void plat_start_newer_program(void) {
+    uint8_t* v = NULL;
+    size_t n = plat_read_file(OS_BIN_DIR "/version.txt", &v);
+    char ver[16] = {0};
+    if (n) snprintf(ver, sizeof ver, "%.*s", (int)strcspn((char*)v, "\r\n"), (char*)v);
+    free(v);
+    if (!ver[0] || version_cmp(ver, OS_VERSION) <= 0) return;
+    plat_log("starting the updated program %s", ver);
+    if (logf_) fflush(logf_);
+    int r = sceSystemServiceLoadExec(OS_BIN_DIR "/eboot.bin", NULL);
+    plat_log("could not start it: 0x%08X, staying on %s", (unsigned)r, OS_VERSION);
+}
+
 int plat_restart(void) {
     plat_log("restarting");
     if (logf_) fflush(logf_);

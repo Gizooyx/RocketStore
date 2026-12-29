@@ -39,6 +39,18 @@ def describe(a, hand, about):
     best = r if len(r) > len(d) + 10 else d
     return best[:400] or f"Homebrew app by {a['repo'].split('/')[0]}."
 
+def self_txt(apps):
+    """The store's own program for its self-update: version, URL, SHA-256, size (empty if the release has none)."""
+    a = next((x for x in apps if x["title_id"] == "RCKT00001"), None)
+    if not a or not a.get("pkg"):
+        return ""
+    url = a["pkg"]["url"].rsplit("/", 1)[0] + "/rocketstore.bin"
+    info = load_json("selfbin.json", {})
+    sha = load_json("digests.json", {}).get(url)
+    if not sha or info.get("url") != url:
+        return ""
+    return f"{a.get('release', '').lstrip('v')}\t{url}\t{sha}\t{info['size']}\n"
+
 def catalog_txt(apps):
     hand, about = load_json("descriptions.json", {}), load_json("about.json", {})
     cats, meta, sums = load_json("categories.json", {}), load_json("pkgmeta.json", {}), load_json("digests.json", {})
@@ -83,6 +95,7 @@ def build():
     apps = load_json("catalog.json", {"apps": []})["apps"]
     ids = {a["title_id"] for a in apps}
     write(os.path.join(DIST, "catalog.txt"), catalog_txt(apps))
+    write(os.path.join(DIST, "self.txt"), self_txt(apps))
     items = []
     for tid in sorted(ids):
         small = icon(tid, 176, os.path.join(ROOT, "downloads", "icons", f"{tid}_176.png"))
