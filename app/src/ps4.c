@@ -393,7 +393,19 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
         if (pr.length && pr.transferred >= pr.length) break;
         sceKernelUsleep(100000);
     }
-    if (ret == 0) {
+    if (ret == 0 && !is_app) {
+        /* not an app (a theme or other add-on): note where the system put it, for the library */
+        sceKernelUsleep(3000000);
+        const char* roots[] = {"/user/addcont", "/user/themes", "/user/app"};
+        for (int r = 0; r < 3; r++) {
+            DIR* d = opendir(roots[r]);
+            if (!d) continue;
+            struct dirent* e;
+            while ((e = readdir(d))) if (strstr(e->d_name, title_id)) plat_log("install %s: found %s/%s", title_id, roots[r], e->d_name);
+            closedir(d);
+        }
+    }
+    if (ret == 0 && is_app) {
         /* the installer has taken the package, but the system is still writing the app: removing the package or the
          * task now cancels the install of large apps. Wait until the installed copy is complete (up to 20 minutes). */
         char dst[96];
