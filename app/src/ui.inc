@@ -446,7 +446,7 @@ static void setting_value(int i, char* out, size_t n) {
     case S_VOLUME: snprintf(out, n, "%d %%", cfg.volume); break;
     default:
         if (self_app >= 0) snprintf(out, n, "%s  ·  update %s available", OS_VERSION, apps[self_app].release);
-        else snprintf(out, n, "%s", OS_VERSION);
+        else snprintf(out, n, "%s  ·  %s", OS_VERSION, catalog_offline ? "offline" : "up to date");
     }
 }
 static void change_setting(int i, int d) {
