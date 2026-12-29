@@ -393,6 +393,26 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
         if (pr.length && pr.transferred >= pr.length) break;
         sceKernelUsleep(100000);
     }
+    if (ret == 0) {
+        /* the installer has taken the package, but the system is still writing the app: removing the package or the
+         * task now cancels the install of large apps. Wait until the installed copy is complete (up to 20 minutes). */
+        char dst[96];
+        snprintf(dst, sizeof dst, "/user/app/%s/app.pkg", title_id);
+        job_say(SAY_INFO, "finishing the install …");
+        unsigned long have = 0;
+        int waited = 0;
+        for (; waited < 12000; waited++) {
+            FILE* f = fopen(dst, "rb");
+            have = 0;
+            if (f) { if (fseeko(f, 0, SEEK_END) == 0) have = (unsigned long)ftello(f); fclose(f); }
+            if (have >= pkg_size) break;
+            if (cb && pkg_size) cb(user, have, pkg_size);
+            sceKernelUsleep(100000);
+        }
+        plat_log("install %s: installed copy %lu of %lu bytes after %.1f s", title_id, have, pkg_size, waited / 10.0);
+        if (have < pkg_size) { job_say(SAY_ERR, "the system did not finish the install"); ret = -1; }
+        else sceKernelUsleep(2000000); /* let the system write the app's info */
+    }
     unlink(pkg);
     int u = sceBgftServiceIntDownloadUnregisterTask(task);
     plat_log("install %s done: 0x%08X (task %d removed: 0x%08X)", title_id, (unsigned)ret, task, (unsigned)u);
