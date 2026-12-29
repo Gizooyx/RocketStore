@@ -336,7 +336,11 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
     dp.param.id = cid;
     dp.param.package_type = is_app ? "PS4GD" : "";
     dp.param.package_sub_type = "";
-    dp.param.package_size = (unsigned long)rs.st_size;
+    /* stat() reports wrong sizes here (its struct layout differs on the PS4), so the size is measured with fseeko */
+    unsigned long pkg_size = 0;
+    FILE* sf = fopen(pkg, "rb");
+    if (sf) { if (fseeko(sf, 0, SEEK_END) == 0) pkg_size = (unsigned long)ftello(sf); fclose(sf); }
+    dp.param.package_size = pkg_size;
     dp.param.content_url = real;
     dp.param.content_name = name;
     dp.param.icon_path = "/update/fakepic.png";
