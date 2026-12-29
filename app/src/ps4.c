@@ -347,6 +347,30 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
         ret = sceBgftServiceIntDownloadRegisterTaskByStorageEx(&dp, &task);
         plat_log("install %s: install over it: 0x%08X", title_id, (unsigned)ret);
     }
+    if (ret == (int)0x80990088 || ret == (int)0x80990015) {
+        /* second way: the app installer's own overwrite, which keeps the installed app until it is replaced */
+        char cid[40] = {0};
+        FILE* f = fopen(pkg, "rb");
+        if (f) { fseek(f, 0x40, SEEK_SET); fread(cid, 1, 36, f); fclose(f); }
+        int prep = sceAppInstUtilAppPrepareOverwritePkg(real);
+        static uint8_t meta[512];
+        memset(meta, 0, sizeof meta);
+        int inst = sceAppInstUtilAppInstallPkg(real, meta);
+        plat_log("install %s: overwrite prepare 0x%08X, install 0x%08X", title_id, (unsigned)prep, (unsigned)inst);
+        if (inst == 0) {
+            pthread_mutex_unlock(&inst_mu);
+            for (int i = 0; i < 6000; i++) { /* up to 10 minutes */
+                uint32_t progress = 0;
+                int pr = sceAppInstUtilGetInstallProgress(cid, &progress);
+                if (cb) cb(user, progress, 100);
+                if (i > 10 && !sceAppInstUtilAppIsInInstalling(cid)) { plat_log("install %s: overwrite done (%u %%, 0x%08X)", title_id, progress, (unsigned)pr); break; }
+                sceKernelUsleep(100000);
+            }
+            unlink(pkg);
+            return 0;
+        }
+        ret = (int)0x80990088;
+    }
     if ((ret == (int)0x80990088 || ret == (int)0x80990015) && strcmp(title_id, OS_TITLE_ID) == 0) {
         /* never remove RocketStore itself: it could not install the new version afterwards */
         job_say(SAY_ERR, "the system refused to install over RocketStore: install the package from /data/pkg");

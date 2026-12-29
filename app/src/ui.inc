@@ -886,9 +886,6 @@ static void draw_update(void) {
     gfx_round_outline(x, y, w, h, R(28), 2, rgb(C_ACCENT));
     char t[200]; snprintf(t, sizeof t, "RocketStore %s is available", a->release);
     gfx_text(F_DISPLAY, 38, t, x + 56, y + 48, rgb(C_TEXT), 0, w - 112);
-    snprintf(t, sizeof t, "You have %s", OS_VERSION);
-    gfx_text(F_REG, 22, t, x + 56, y + 112, rgb(C_MUTED), 0, w - 112);
-    gfx_text(F_REG, 22, "The update comes from GitHub, is checked and installed, then RocketStore starts again.", x + 56, y + 156, rgb(C_DIM), 0, w - 112);
     int bw = gfx_text_w(F_BOLD, 24, "Update") + 96;
     gfx_round(x + 56, y + h - 108, bw, 68, R(18), rgb(C_ACCENT));
     gfx_text(F_BOLD, 24, "Update", x + 56 + bw / 2, y + h - 88, rgb(0x120E33), 1, 0);
