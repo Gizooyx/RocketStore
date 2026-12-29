@@ -1,1 +1,0 @@
-0.7.2	https://github.com/Gizooyx/RocketStore/releases/download/v0.7.2/rocketstore.bin	f9c9a403a172e9f8e14a93076c7792890d0b67ef389cc6f6e235f28f18d4faec	2929792
