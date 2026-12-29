@@ -194,6 +194,25 @@ bool plat_init(void) {
         if (mods[i] == SYSMODULE_INTERNAL_BGFT) bgft_module_ok = mod_ret[i] == 0;
         if (mods[i] == SYSMODULE_INTERNAL_APPINSTUTIL) appinst_module_ok = mod_ret[i] == 0;
     }
+    /* RocketStore packages in /data/pkg that are installed already (this version or older): a newer one waits to be installed and stays */
+    DIR* pd = opendir("/data/pkg");
+    if (pd) {
+        struct dirent* e;
+        while ((e = readdir(pd))) {
+            int v[3] = {0}, cur[3] = {0};
+            const char* n = e->d_name;
+            size_t len = strlen(n);
+            if (strncmp(n, "RocketStore-", 12) || len < 16 || strcmp(n + len - 4, ".pkg")) continue;
+            if (sscanf(n + 12 + (n[12] == 'v'), "%d.%d.%d", &v[0], &v[1], &v[2]) != 3) continue;
+            sscanf(OS_VERSION, "%d.%d.%d", &cur[0], &cur[1], &cur[2]);
+            long a = v[0] * 1000000L + v[1] * 1000 + v[2], b = cur[0] * 1000000L + cur[1] * 1000 + cur[2];
+            if (a > b) continue;
+            char p[300];
+            snprintf(p, sizeof p, "/data/pkg/%s", n);
+            if (unlink(p) == 0) plat_log("removed installed package %s", p);
+        }
+        closedir(pd);
+    }
     /* leftovers from an interrupted install */
     DIR* td = opendir(OS_TMP_DIR);
     if (td) {
