@@ -1,1 +1,1 @@
-The PS4 installer now gets the real package size for every app install.
+Large apps now install completely: RocketStore waits until the system has finished writing the app before it cleans up.
