@@ -203,13 +203,13 @@
   "release": "v01.01",
   "text": "A fix release for OpenNOW PS4 v01.00.  •  Install  •  Download OpenNOW-PS4-v01.01.pkg below and install it with GoldHEN's Package Installer , over  •  v01.00 or on its own. Your login and settings in /data/opennow/ stay.  •  Fixed  •  Closing OpenNOW ended it with a crash report after a stream with Hardware decoding, when the CPU  •  draws the screen (on a PS4 Pro, or with Draw the screen with the GPU off). Before it closes an app,  •  the PS4 pauses it, and once the app has used the GPU it waits for the app to report its GPU work done.  •  OpenNOW now reports it every frame, also while the screen is idle, so closing it and rest mode no  •  longer time out.  •  Changed  •  1080p60 with Software decoding on a PS4 Pro. v01.00 offered it only while the GPU draws the screen,  •  which doesn't happen on a Pro: OpenNOW runs there in the Pro's NEO mode, where the CPU draws. The Pro's  •  CPU is about a third faster than a launch PS4's, so 1080p60 is offered there too, as a test. If it  •  stutters, use 1080p30 or 720p60.  •  Credits  •  PS4 port by iHaiDeeZ, built on OpenNOW PS5 by Portablelle with zortos293 and Brozz-bot ,  •  and on OpenNOW and OpenNOW-Switch by zortos293 and the Open …"
  },
- "ORPC00001": {
-  "release": "v1.1",
-  "text": "Recommended install: standalone payload  •  Download orbisRPC.elf and copy it to /data/payloads/orbisRPC.elf on your jailbroken PS4. Launch it with your GoldHEN payload loader. On first launch, follow the token setup guide .  •  For updates, replace the .elf and keep /data/orbisRPC/config.json so your settings and token remain in place.  •  Optional Setup PKG  •  orbisRPC-setup-1.1.pkg installs the graphical Setup app, which can install, configure, update, and uninstall the payload.  •  Version 1.1  •  Improves gateway heartbeats and reconnect recovery, hardens WebSocket frame and credential validation, protects configuration during reloads and updates, and adds broader installer and daemon regression coverage.  •  Firmware support: 5.05–13.52; hardware testing: 9.00–13.52. See the troubleshooting guide or join the Discord .  •  orbisRPC uses a Discord user session token. Review the security notes before use; never share the token or config file.  •  Full Changelog : 1.0.0...v1.1"
- },
  "ZERU00001": {
   "release": "v0.7.0",
   "text": "Caliza 0.7.0 for PS4 brings the new PS2 CPU recompiler, automatic library checks and release news to the main release. We tested this package on a physical PS4 with nine European games. Results vary by disc and scene.  •  Install  •  PS4 package for normal play.  •  Complete ZIP for the same package, computer controls, instructions and game settings.  •  Back up your saves first. This replaces Caliza under the same title ID ( ZERU00001 ). The package version is 00.07 , shared with the 0.7 previews. If your installer refuses an equal or newer version, keep your current installation. Bring your own BIOS and game dumps.  •  On the PS4  •  Open Diagnostics and press Triangle for News. The offline page was written before these tests. For this post and future releases, scan the QR code and enable News → Check GitHub on open in your browser.  •  To test a library, unzip the complete download, open Diagnostics → Test my library in the companion panel and copy the instructions. Confirm the six digits on the TV. Reports stay on your computer until you decide to share them. Use a trusted private network. Full instructions .  •  Nine PAL profiles  •  Match the disc ID first. In the companion …"
+ },
+ "ORPC00001": {
+  "release": "v1.1",
+  "text": "Recommended install: standalone payload  •  Download orbisRPC.elf and copy it to /data/payloads/orbisRPC.elf on your jailbroken PS4. Launch it with your GoldHEN payload loader. On first launch, follow the token setup guide .  •  For updates, replace the .elf and keep /data/orbisRPC/config.json so your settings and token remain in place.  •  Optional Setup PKG  •  orbisRPC-setup-1.1.pkg installs the graphical Setup app, which can install, configure, update, and uninstall the payload.  •  Version 1.1  •  Improves gateway heartbeats and reconnect recovery, hardens WebSocket frame and credential validation, protects configuration during reloads and updates, and adds broader installer and daemon regression coverage.  •  Firmware support: 5.05–13.52; hardware testing: 9.00–13.52. See the troubleshooting guide or join the Discord .  •  orbisRPC uses a Discord user session token. Review the security notes before use; never share the token or config file.  •  Full Changelog : 1.0.0...v1.1"
  },
  "HRBG40001": {
   "release": "v1.2.0",
@@ -224,8 +224,8 @@
   "text": "AI slop."
  },
  "FRJA00002": {
-  "release": "compilacion-166",
-  "text": "Forja SX2 1.13 (compilación 166): menos juegos trabados, el sonido ya no se corta, vuelven los trucos y eliges el idioma del juego.  •  Instala ForjaSX2-Emulador-v1.13.pkg en la PS4 con GoldHEN, encima de la versión que tengas, o deja que Forja se actualice sola desde la biblioteca. Tus juegos, partidas y ajustes se quedan. Guía: LEEMEFORJASX2.md . No incluye BIOS ni juegos.  •  Únete al Discord de Forja SX2  •  Lo nuevo  •  Trucos (L3+R3 > Extras): GTA San Andreas trae 84 listos. Para más de 500 juegos, Bajar los trucos de este juego los pide a la colección de xs1l3n7x . Y Escribir un truco tuyo abre el teclado de la PS4. Guarda antes en otra ranura.  •  Idioma del juego: con una BIOS americana los juegos PAL salían en inglés. Ahora pon el cursor sobre el juego, aprieta OPTIONS y elige el idioma antes de abrirlo, con cualquier BIOS. Es para los juegos que traen varios.  •  Teclado de la PS4: al escribir en Forja, la equis cerraba el teclado sin guardar. Ya escribe.  •  Sonido entrecortado: el juego iba bien y el sonido se cortaba. En Need for Speed Most Wanted se perdían 2.170 ms en 35 segundos y ahora 0 . Vale para todos los juegos.  •  Juegos que solo abrían con «Plan B»: …"
+  "release": "compilacion-169",
+  "text": "Forja SX2 1.14 (compilación 169): juega en línea con tus amigos, gana logros, y Battlefield 2 va a su velocidad.  •  Instala ForjaSX2-Emulador-v1.14.pkg en la PS4 con GoldHEN, encima de la versión que tengas, o deja que Forja se actualice sola desde la biblioteca. Tus juegos, partidas y ajustes se quedan. Guía: LEEMEFORJASX2.md . No incluye BIOS ni juegos.  •  Únete al Discord de Forja SX2  •  Lo nuevo  •  Jugar en línea con un código (en prueba): en la biblioteca, pestaña En línea > Crear una sala . Sirve para los juegos en que dos o más personas juegan en la misma consola, aunque nunca hayan tenido modo en línea. Todos necesitan la 1.14, la misma BIOS y la misma copia del juego. El código lleva tu dirección de internet: dáselo solo a tus amigos.  •  Logros de RetroAchievements (en prueba): pestaña En línea > Logros , con tu cuenta gratis. No bajan los FPS, y se apagan en L3+R3 > Partida > Logros.  •  Battlefield 2: Modern Combat (americano), en un combate pesado: de 9,5 a 30 FPS al 100 % , y hasta 60 donde hay menos que dibujar.  •  Shadow of the Colossus a 60 Hz, agarrado de un coloso: de 30 a 55 FPS . Al caer cerca de uno sigue en 30.  •  Importar una partida desde la memoria …"
  },
  "LODS00001": {
   "release": "v3.2.0",
@@ -380,8 +380,8 @@
   "text": "NaviFreq v0.7.4 Beta  •  c1bddc13770efa89a513dfb3133fe194827da92cdb4343b1266742087cd250a5  •  Your Music. Your Frequency.  •  NaviFreq returns with background music through Shell Companion, refreshed branding, artwork and queue fixes, and the v0.7.3 Beta improvements.  •  Background music and Quick Menu handoff via the bundled Shell Companion plugin.  •  Now Playing → BGM , the new Home BGM button, or sidebar Exit while playing hands the current queue to the shell player and exits.  •  Music keeps playing on the Home screen, in other apps and in games.  •  Quick Menu Music shows the current NaviFreq queue with cover art and playback controls.  •  Queue sync keeps Quick Menu current when the queue or track changes.  •  Relaunching NaviFreq leaves shell music playing while you browse; starting a track takes playback back and resumes the same track at the shell position.  •  Seamless handoff: NaviFreq stops its own audio before starting the shell player and sends one combined reload/volume/repeat/shuffle/play command.  •  New 2000x2000 NaviFreq artwork for the home-screen icon, in-app logos and startup splashes.  •  Full-bleed widescreen startup splash that fills the frame with the …"
  },
  "RCKT00001": {
-  "release": "v0.6.1",
-  "text": "Full Changelog : v0.6.0...v0.6.1"
+  "release": "v0.6.2",
+  "text": "Full Changelog : v0.6.1...v0.6.2"
  },
  "BBFF12362": {
   "release": "1.00",
@@ -891,13 +891,13 @@
   "release": "avplayer-0.02",
   "text": "A test homebrew for playing H.264 encoded MP4 video files with stereo 48 KHz audio tracks. Works on  •  real hardware, but it's stuttery for some reason;  •  shadPS4, but has a green line on the bottom due to an issue in video decoding;  •  psOff, but the color channels are wrong;  •  RPCSX for a few seconds, it plays a bit of audio and crashes before showing anything;  •  fpPS4, but the video is just random noise and there's no audio."
  },
- "TONI88888": {
-  "release": "v1.5.4",
-  "text": "Novedades v1.5.4 (01.54)  •  Conexión Instantánea en Arranque en Frío ( vpadprewarmsubsystem ): Pre-inicialización de libSceMbus , libScePad y libSceUserService al cargar el payload en GoldHEN antes de encender cualquier mando, eliminando el retraso de minutos en mostrar ¿Quién está usando este mando? tras días sin encender la consola.  •  Supresión del Botón PS de Encendido ( suppresspoweronps ) y Reintento Automático: Garantiza un pulso corto limpio de 160 ms a los 150 ms de conectar aunque se mantenga pulsado el botón PS físico al encender el DualSense, con respaldo automático a los +1.5 s y +3.3 s si SceShellUI estaba ocupado.  •  Estabilidad Bluetooth DualSense 1 + 2 y DualShock 4: Sondeo rápido de 4 ms tras el evento 0x18 , parche de 78 bytes sincronizado tras el primer reporte HID y preservación de sesión en micro-cortes sin pulsar PS accidentalmente."
- },
  "BREW95438": {
   "release": "v0.3",
   "text": "No content."
+ },
+ "TONI88888": {
+  "release": "v1.5.4",
+  "text": "Novedades v1.5.4 (01.54)  •  Conexión Instantánea en Arranque en Frío ( vpadprewarmsubsystem ): Pre-inicialización de libSceMbus , libScePad y libSceUserService al cargar el payload en GoldHEN antes de encender cualquier mando, eliminando el retraso de minutos en mostrar ¿Quién está usando este mando? tras días sin encender la consola.  •  Supresión del Botón PS de Encendido ( suppresspoweronps ) y Reintento Automático: Garantiza un pulso corto limpio de 160 ms a los 150 ms de conectar aunque se mantenga pulsado el botón PS físico al encender el DualSense, con respaldo automático a los +1.5 s y +3.3 s si SceShellUI estaba ocupado.  •  Estabilidad Bluetooth DualSense 1 + 2 y DualShock 4: Sondeo rápido de 4 ms tras el evento 0x18 , parche de 78 bytes sincronizado tras el primer reporte HID y preservación de sesión en micro-cortes sin pulsar PS accidentalmente."
  },
  "XEMO00420": {
   "release": "release",
@@ -999,6 +999,10 @@
   "release": "v8.12-prueba",
   "text": "Versión de prueba / Trial version. Leer el README antes de instalar / Read the README before installing"
  },
+ "CUSA00000": {
+  "release": "1.0",
+  "text": "Animiertes PS4-Theme im Juice-WRLD-/Space-Look, getestet auf FW 14.02 mit GoldHEN.  •  Animated PS4 theme with a Juice WRLD / space look, tested on FW 14.02 with GoldHEN.  •  Deutsch  •  UP9000-CUSA0000000-KAZUJUICETHEME14-A0000-V0100.pkg runterladen und auf einen USB-Stick kopieren.  •  PS4: Einstellungen > Debug Settings > Game > Package Installer > PKG installieren.  •  Einstellungen > Themen > Juice Wrld Theme by Kazu auswählen.  •  Ältere Version vorher löschen (erst Standard-Theme aktivieren, dann OPTIONS > Löschen).  •  Das Theme hat keine Hintergrundmusik.  •  English  •  Download UP9000-CUSA0000000-KAZUJUICETHEME14-A0000-V0100.pkg and copy it to a USB stick.  •  PS4: Settings > Debug Settings > Game > Package Installer > install the PKG.  •  Settings > Themes > select Juice Wrld Theme by Kazu.  •  Remove an older version first (switch to a default theme, then OPTIONS > Delete).  •  The theme has no background music."
+ },
  "PSTC42291": {
   "release": "Release",
   "text": "Custom Themes for PlayStation 4.  •  Reference  •  UP0001-PSTC4229100-PSTCTHEME0100000-A0000-V0200 -> 001 interactMediation  •  UP0001-PSTC4229200-PSTCTHEME0100000-A0000-V0200 -> 002 interactSpeed  •  UP0001-PSTC4229300-PSTCTHEME0100000-A0000-V0200 -> 003 interactAnalysis  •  UP0001-PSTC4229400-PSTCTHEME0100000-A0000-V0200 -> 004 interactSubstance  •  UP0001-PSTC4229500-PSTCTHEME0100000-A0000-V0200 -> 005 interactClarity  •  UP0001-PSTC4229600-PSTCTHEME0100000-A0000-V0200 -> 006 interactStyle  •  UP0001-PSTC4229700-PSTCTHEME0100000-A0000-V0200 -> 007 interactConstruct  •  UP0001-PSTC4229800-PSTCTHEME0100000-A0000-V0200 -> 008 interactForm"
@@ -1027,21 +1031,53 @@
   "release": "v0.2.7",
   "text": "Use the first DualShock 4 touchpad to move the mouse. Physically press to click and hold while moving to drag.  •  Hold two fingers on the touchpad to open stream controls. Resume, disconnect, or reconnect in Desktop or Big Picture mode.  •  Avoids an unnecessary video redraw when refreshing the FPS overlay while frames are arriving.  •  OpenOrbis validated the PKG. Touchpad input, mode switching, and in-app installation still need verification on a physical PS4."
  },
+ "CUSA99555": {
+  "release": "new",
+  "text": "No content."
+ },
+ "CHRI12252": {
+  "release": "new",
+  "text": "No content."
+ },
+ "CUSA04958": {
+  "release": "new",
+  "text": "No content."
+ },
+ "CUSA13666": {
+  "release": "new",
+  "text": "No content."
+ },
+ "CUSA54935": {
+  "release": "new",
+  "text": "No content."
+ },
+ "CUSA63336": {
+  "release": "new",
+  "text": "No content."
+ },
+ "CUSA86339": {
+  "release": "weed",
+  "text": ""
+ },
  "PSGD00001": {
   "release": "v1.0.0",
   "text": "First public release of PS4Guard, a C++17 background parental control, playtime limit, and app filter daemon for jailbroken PS4 consoles running GoldHEN, paired with a local Web/PWA panel on port 8844 .  •  Includes the one-time Companion installer ( PSGD00001.pkg ), GoldHEN [AutoRun] boot setup ( payloads.ini + fallback ps4guardboot.prx ), multi-user profiles, Blacklist/Whitelist filtering with native PS4 browser blocking, monotonic playtime/break tracking, and on-screen PS4 notifications (English & Arabic).  •  Install  •  Download PSGD00001.pkg below and install it via GoldHEN -> Package Installer .  •  Open PS4Guard from an Admin PS4 account and press X (Install & Start).  •  Scan the QR code from a phone on the same Wi-Fi network (or open http://  •  8844 ) and finish the 3-step setup.  •  After setup, PS4Guard starts automatically on every reboot when GoldHEN loads.  •  Screenshots  •  Dashboard  •  App Filter  •  Schedule  •  Licensed under GNU GPLv3 . If you find PS4Guard useful, you can support the project on Ko-fi .  •  Verification  •  SHA-256 ( PSGD00001.pkg ): 24765b90658804208607cfd7151f927c319021eaf7d75c6a13fa38094311b2f8  •  VirusTotal: Scan Result"
- },
- "AVST00001": {
-  "release": "1.0",
-  "text": "Change your PS4 profile picture on the console itself, with any picture you like. For firmware 14.02 with GoldHEN.  •  Install  •  Download avatar-studio-1.0.pkg below.  •  Copy it to the top folder of a USB drive (exFAT or FAT32) and plug the drive into the PS4.  •  Load GoldHEN.  •  Open Settings, Debug Settings, Game, Package Installer, and choose the file.  •  What it does  •  Takes pictures from a USB drive, the console, your screenshots or a Wallhaven search  •  Moves, zooms, turns, mirrors, recolours and shapes them  •  Removes the background and puts one of 24 built-in ones behind the picture  •  Draws, adds stickers and sorts layers, under Advanced options  •  Keeps your original avatar, so you can go back at any time  •  This app was made with AI. Use it at your own risk.  •  This software is based in part on the work of the Independent JPEG Group. The licences of everything inside are in the licenses folder."
  },
  "GPUT00001": {
   "release": "v01.02",
   "text": "PS4 GPU Test v01.02 , banc d'essai Vulkan pour PS4 jailbreakée (GoldHEN) · Vulkan test bench for jailbroken PS4 (GoldHEN) .  •  Vulkan 1.3 sur la puce AMD Liverpool via Mesa RADV (couche GNM de Crema ), affichage VideoOut 1080p 60 Hz repris de PS4SX2 .  •  Trois modes d'agrandissement en boucle (pixels nets, net + lissé, lignes de télé), mesures dans /data/gputest/log.txt .  •  Testé sur PS4 « Fat », firmware 11.00, GoldHEN : 59,7 images/s, sans erreur.  •  Licence GPL-3.0. Crédits complets dans NOTICE.md . Aucun logiciel Sony fourni ; projet non affilié à Sony.  •  Tested on a PS4 \"Fat\", firmware 11.00, GoldHEN: Vulkan 1.3, 59.7 frames/s, no errors. GPL-3.0, full credits in NOTICE.md. No Sony software included.  •  Plus de projets : papageeklab.com"
  },
+ "AVST00001": {
+  "release": "1.0",
+  "text": "Change your PS4 profile picture on the console itself, with any picture you like. For firmware 14.02 with GoldHEN.  •  Install  •  Download avatar-studio-1.0.pkg below.  •  Copy it to the top folder of a USB drive (exFAT or FAT32) and plug the drive into the PS4.  •  Load GoldHEN.  •  Open Settings, Debug Settings, Game, Package Installer, and choose the file.  •  What it does  •  Takes pictures from a USB drive, the console, your screenshots or a Wallhaven search  •  Moves, zooms, turns, mirrors, recolours and shapes them  •  Removes the background and puts one of 24 built-in ones behind the picture  •  Draws, adds stickers and sorts layers, under Advanced options  •  Keeps your original avatar, so you can go back at any time  •  This app was made with AI. Use it at your own risk.  •  This software is based in part on the work of the Independent JPEG Group. The licences of everything inside are in the licenses folder."
+ },
  "GPUS00001": {
   "release": "v1.0",
   "text": "PS4 GPU Screen (SNES) v1.0 : a Super Nintendo emulator (Snes9x) for homebrew PS4 whose picture is scaled and filtered by the GPU (Vulkan, Mesa RADV).  •  4 filters: sharp pixels, sharp + smooth, TV lines, CRT (default); R3 switches.  •  Steady 60 fps, about 4 ms of work per frame on a PS4 \"Fat\" (firmware 11.00, GoldHEN).  •  Cartridge saves every 10 s; log in /data/gpuscreen/log.txt .  •  Install GPUScreen-SNES-v1.0.pkg with GoldHEN's Package Installer, copy your own games to /data/gpuscreen/roms/snes/ . Check the file with the .sha256 .  •  Free and non-commercial : the package contains Snes9x, licensed for non-commercial use only ( Snes9x-LICENSE.txt ). Our code is MIT. No game, BIOS or Sony software is included. Not affiliated with Sony or Nintendo."
+ },
+ "CMND00001": {
+  "release": "v01.03",
+  "text": "Comando PS4 v01.03 — network remote for your own PS4 homebrews (GoldHEN).  •  Install a package from the PC (copied over GoldHEN's FTP), follow its progress, launch an installed app.  •  Updates itself.  •  Tested on a PS4 Fat.  •  Install Comando-v01.03.pkg with GoldHEN's Package Installer, then use comando.ps1 from the repository. Check the file with Comando-v01.03.pkg.sha256 .  •  Use only on your own console with your own software. Not affiliated with Sony. No game, firmware or key is provided."
  },
  "LICH00001": {
   "release": "v01.10",
@@ -1075,10 +1111,6 @@
   "release": "v1.1.3",
   "text": "A note about our original collection  •  Sadly, the A–Z FPKG collection we used as our main source was taken down on Archive.org. All 26 listings stopped returning files. If you saw “metadata has no file list,” it wasn’t a problem with your login. Signing in again won’t bring those listings back.  •  A’s Store v1.1.3 now includes a replacement catalog. You can browse it offline, without waiting for Archive.org to load. It’s a snapshot, not a complete restoration of the original collection.  •  What’s new  •  Switch between Games, Updates, DLC, Themes, Other and Review with L1/R1. The catalog has 3,088 entries, not 3,088 games.  •  Press Triangle in Updates or DLC to show matches for installed title IDs. Press R2 to search by title or ID.  •  The intro now lasts one second . The app loads the catalog during the animation. Total launch time can vary on PS4.  •  Other and Review are browse-only. Downloads still require internet access and permission to use the files. Restricted listings may not be accessible even with an account. No game binaries are bundled.  •  PS4 build: r75 · APPVER 00.75 · ASTO00001. Package validation and desktop startup tests passed; not tested on console.  •  …"
  },
- "CMND00001": {
-  "release": "v01.03",
-  "text": "Comando PS4 v01.03 — network remote for your own PS4 homebrews (GoldHEN).  •  Install a package from the PC (copied over GoldHEN's FTP), follow its progress, launch an installed app.  •  Updates itself.  •  Tested on a PS4 Fat.  •  Install Comando-v01.03.pkg with GoldHEN's Package Installer, then use comando.ps1 from the repository. Check the file with Comando-v01.03.pkg.sha256 .  •  Use only on your own console with your own software. Not affiliated with Sony. No game, firmware or key is provided."
- },
  "TORB00001": {
   "release": "v1.3",
   "text": "What's new in V1.3  •  Logs cap themselves: both logs stop at 2 MB and trim to the newest part on their own. No more giant log files eating the drive.  •  Long lines wrap instead of running off the edge, in both the dashboard terminal and the in-game terminal.  •  In-game scrolling flows: hold Ctrl+Up/Down and the view moves slowly at first, faster the longer you hold. Long output stays whole — scroll right back to the top of it.  •  Wire password (optional, off unless you set one): wire pass at the console sets it, wire pass off removes it. Changes only work at the console, never over a wire session.  •  Pack push over the wire: send a verified pack to the console from your PC with pushpack . Unverified packs still come in by USB.  •  Autoload list: autoload add  •  to choose which packs wake up at start. No list = everything loads, same as before.  •  Music pack, free with V1.3: play your own MP3s in-game from any folder on the console or USB. No internet, no streaming service. Changing game pauses the song; resume it in the next game where it left off. Install: unzip, put the music folder in /data/torbinal/packs/ , relaunch your game, type packs .  •  Torbinal is a terminal for …"
@@ -1088,8 +1120,8 @@
   "text": "Versão mais recente.  •  4 interfaces: Vision, Clássico, Retrô 2000 e Vision Glass, configuráveis no Interface Studio  •  Tela inicial com destaque, Continue jogando e visão geral  •  Biblioteca, PKG Manager, DLC Manager, Updates Manager e Storage Manager  •  Configurações salvas em /data/JSLauncher  •  Arquivo: JSLauncher3.07.pkg  •  Como instalar  •  Copie o .pkg para o PS4 (pendrive FAT32/exFAT ou instalador pela rede) e instale pelo Package Installer do Debug Settings ou pelo GoldHEN.  •  Requer: PS4 desbloqueado com GoldHEN."
  },
  "AJHY00001": {
-  "release": "v04.00-AJ-REVISION-38",
-  "text": "AJBlox  •  — v04.00-AJ-REVISION-38  •  Novedades y Mejoras  •  Overlay FPS inteligente y más limpio: eliminada la etiqueta FG: OFF cuando Frame Gen está apagado. Ahora muestra FG ON / FG AUTO solo cuando está activo ( 30 FPS ), y PACE cuando Frame Pacing está encendido.  •  Opacidad Baja corregida: borde neutro azul-cian escalado con la opacidad para que el HUD en opacidad baja se vea transparente y limpio (sin tinte rojizo).  •  Nueva fila FPS: dentro del menú en juego.  •  Oculta automáticamente FRAME GEN cuando estás a 60 FPS (y lo muestra al bajar a 30 FPS ).  •  Tipografía renovada: etiquetas en MAYÚSCULAS y valores en minúsculas .  •  Ayuda instantánea al posicionarte (hover): moverte con la cruceta en el menú principal y en Herramientas y Cuenta actualiza al instante la tarjeta derecha antes de pulsar X .  •  Escáner dinámico de PKGs antiguos: Limpiar PKGs antiguos escanea /data/pkg/ , muestra exactamente cuántos AJHY00001-AJBlox-.pkg encontró y cuántos MB ocupan, y pide confirmación ( Sí / No ) antes de borrarlos.  •  Fix de telemetría [qmenu] frame latency (reinicia gqmenurequs tras cada lectura).  •  Badge actualizado: +38 cambios .  •  Verified Environment  •  PS4 Pro …"
+  "release": "v04.00-AJ-REVISION-40",
+  "text": "AJBlox  •  — v04.00-AJ-REVISION-40  •  Novedades y Fixes  •  Espacio libre real en /data ( SYSstatfs ): reemplazado el stub statvfs() por la llamada nativa de FreeBSD ( SYSstatfs = 396 ) para mostrar los GB libres reales en Herramientas y Cuenta .  •  Tamaño real de caché de shaders: ahora muestra tanto la cantidad de archivos como el tamaño exacto en KB (si es ) o MB .  •  Compilación con 0 warnings: eliminados loguniquetexfmt y el inicializador incompleto de ghydroidcfg .  •  Badge actualizado: +40 cambios .  •  Verified Environment  •  PS4 Pro (FW 9.00, GoldHEN), Title ID AJHY00001 , OpenGL ES (Zink)  •  Base: Hydroid PS4 ( nayefss16/roblox-on-jailbreak-ps4 )"
  },
  "OPCE00001": {
   "release": "v2.10",
@@ -1143,6 +1175,14 @@
   "release": "v0.12",
   "text": "added native UI + no more needed phone/pc"
  },
+ "CUSA99902": {
+  "release": "v1.0.0",
+  "text": "Two PCValley themes for the PS4, in the game's pixel art.  •  PCValley Day : the valley by day, with the shop, the pond and Mars the cat.  •  PCValley Night : the same valley under the stars and the moon.  •  Each puts its picture behind both the home screen and the function screen. The top-row icons (Settings, Trophies, Friends and the rest) and the system tiles (Library, TV & Video, Browser and the rest) keep the PS4's shapes, redrawn in the game's style, with a yellow highlight.  •  Install  •  You need a PS4 that can install homebrew packages, for example one running GoldHEN.  •  Download PCValley-Day.pkg and/or PCValley-Night.pkg below.  •  Install them with GoldHEN's Package Installer. They install side by side.  •  Choose one in Settings > Themes > Select Theme .  •  Tested on a PS4 Pro. The PS Store, What's New and GoldHEN entries keep their usual icons, because themes can't change those."
+ },
+ "CUSA99903": {
+  "release": "v1.0.0",
+  "text": "Two PCValley themes for the PS4, in the game's pixel art.  •  PCValley Day : the valley by day, with the shop, the pond and Mars the cat.  •  PCValley Night : the same valley under the stars and the moon.  •  Each puts its picture behind both the home screen and the function screen. The top-row icons (Settings, Trophies, Friends and the rest) and the system tiles (Library, TV & Video, Browser and the rest) keep the PS4's shapes, redrawn in the game's style, with a yellow highlight.  •  Install  •  You need a PS4 that can install homebrew packages, for example one running GoldHEN.  •  Download PCValley-Day.pkg and/or PCValley-Night.pkg below.  •  Install them with GoldHEN's Package Installer. They install side by side.  •  Choose one in Settings > Themes > Select Theme .  •  Tested on a PS4 Pro. The PS Store, What's New and GoldHEN entries keep their usual icons, because themes can't change those."
+ },
  "CLIP00001": {
   "release": "v1.20",
   "text": "Dark / Light Mode Toggle: Switch themes directly from your smartphone ().  •  Smart File Sorting: Sort captures by Newest, Oldest, Largest (MB), or Smallest (MB).  •  Direct Instant Access: Clean one-scan QR connection with no password prompt."
@@ -1191,13 +1231,13 @@
   "release": "v1",
   "text": "Primera version de Doctor del Mando  •  Co-Authored-By: Claude Sonnet 5.6  •  Claude-Session"
  },
- "VOYA00001": {
-  "release": "v0.1.1",
-  "text": "Known launch failure on firmware 13.50 / GoldHEN: this version reaches startup, then fails because the linked OpenOrbis lstat / fstatat implementation returns ENOSYS. The console reports CE-34878-0 when the app exits. A 0.1.2 storage repair candidate is being tested on the console; see the diagnostic branch . Successful native launch and downloads are not yet verified.  •  Version 0.1.1 fixes a packaging defect in 0.1.0: the mandatory OpenOrbis libc.prx and  •  libSceFios2.prx stubs were missing. The build now extracts its final PKG and checks the  •  runtime files in addition to digest/signature validation. Startup milestones are saved  •  locally in /data/voyaps4/boot.log for console debugging.  •  Native PS4 homebrew download manager with a persistent queue, pause/resume,  •  reconnect retries, byte-range validation, SHA-256 verification and update discovery.  •  Download VoyaPS4.pkg and install it with your existing homebrew package installer.  •  Initial installation is also possible through an existing URL-capable remote package  •  installer using the direct release asset URL. A normal PS4 browser cannot install a  •  PKG merely by visiting a webpage.  •  Keep VoyaPS4 open …"
- },
  "RDLR02027": {
   "release": "V2.27",
   "text": "R3D K1T V2.27 - VSH PS4 menu  •  NEW  •  Mod Manager: new VSH PS4 MENU category, next to R3D K1T MODS and GTA V 1.57.  •  Bundles the VSH PS4 V2.5B4 payload (a PS3-style menu for the PS4 home screen).  •  Install + start: copies VSHPS4.bin to /data/payloads and sends it to  •  GoldHEN's payload loader (port 9090), so the menu loads right away.  •  Install only: copies VSHPS4.bin to /data/payloads; start it later from  •  GoldHEN -> Payloads.  •  The result shows on screen: menu started, or the reason it could not start  •  (for example, GoldHEN's BinLoader server is off).  •  Open / close the menu on the home screen with L3+R3.  •  Version History: V2.27 entry.  •  NOTES  •  Needs GoldHEN with the BinLoader server enabled for Install + start.  •  If VSH PS4 is already running, restart the console before using  •  Install + start, so two copies are not loaded at once.  •  The bundled VSH PS4 version is fixed at V2.5B4; a newer one needs an  •  R3D K1T rebuild.  •  Package: R3DK1TV2.27.pkg  •  SHA-256 4ce39710d71e438ecb5d4fcc856aa6f21639487f96267a507d2503147cbf9c9f  •  Source: R3DK1TV2.27Source.zip (git be0cb7f), 60/60 host tests pass.  •  Full Changelog : v2.24...V2.27"
+ },
+ "VOYA00001": {
+  "release": "v0.1.1",
+  "text": "Known launch failure on firmware 13.50 / GoldHEN: this version reaches startup, then fails because the linked OpenOrbis lstat / fstatat implementation returns ENOSYS. The console reports CE-34878-0 when the app exits. A 0.1.2 storage repair candidate is being tested on the console; see the diagnostic branch . Successful native launch and downloads are not yet verified.  •  Version 0.1.1 fixes a packaging defect in 0.1.0: the mandatory OpenOrbis libc.prx and  •  libSceFios2.prx stubs were missing. The build now extracts its final PKG and checks the  •  runtime files in addition to digest/signature validation. Startup milestones are saved  •  locally in /data/voyaps4/boot.log for console debugging.  •  Native PS4 homebrew download manager with a persistent queue, pause/resume,  •  reconnect retries, byte-range validation, SHA-256 verification and update discovery.  •  Download VoyaPS4.pkg and install it with your existing homebrew package installer.  •  Initial installation is also possible through an existing URL-capable remote package  •  installer using the direct release asset URL. A normal PS4 browser cannot install a  •  PKG merely by visiting a webpage.  •  Keep VoyaPS4 open …"
  },
  "BREW00420": {
   "release": "v2.00",
@@ -1339,17 +1379,21 @@
   "release": "v1.0.39",
   "text": "Standalone PS4 high-speed download manager (:8080) with peak multi-stream download speeds, automatic pause/resume across restarts, proactive 'Fresh link will boost speed' throttling/expiry detection, and instant in-browser .log file viewing."
  },
- "XISO00001": {
-  "release": "ps4homebrew",
-  "text": "upgraded version + more features and UI"
- },
  "QRAN00001": {
   "release": "v1.1",
   "text": "The app now starts with Maher Al-Muaiqly, and Mishary Alafasy is no longer among the first favourites. He is still in the list of reciters.  •  If you already have 1.0, install this one over it. Your favourites and downloads stay as they are.  •  SHA-256: 56e0d0579870f04c8cc69753875af6aca4cabd9b56b1fb308e39dc96aaca788b"
  },
+ "XISO00001": {
+  "release": "ps4homebrew",
+  "text": "upgraded version + more features and UI"
+ },
  "MSHF00001": {
   "release": "v0.9.2",
   "text": "The touch pad answers every time, the search has the keyboard you are used to, and a French translation comes with the app.  •  Touch pad. A finger that you put down, kept there and then slid could stay without effect until you lifted it. This is fixed. A thumb resting on the pad no longer blocks the finger that slides, and the finger now also moves through the lists, the menu and the keyboard.  •  Keyboard. The Arabic letters come in the order of phones or of the alphabet, the others as AZERTY, QWERTY, QWERTZ, A B C or Russian. L2 goes from one alphabet to the other, OPTIONS changes the order.  •  Search. You can now search the words of the translation, in its language, whatever the keyboard. Accents don't matter, words are proposed as you type, and the passage found is highlighted.  •  Translation. The French translation of Nabil Aliouane is in the package. It shows by itself when the app is in French; in another language, choose it in the settings. To add others, see Translations .  •  To install, you need GoldHEN. Download Mushaf.pkg and install it with GoldHEN's Package Installer, over the version you have. Your bookmarks and settings stay.  •  SHA-256: …"
+ },
+ "CUSA01436": {
+  "release": "tema-20261220-175710",
+  "text": "Tema de PS4 generado automaticamente. Instalar con GoldHEN > Package Installer y aplicar en Ajustes > Temas."
  },
  "RMDN00001": {
   "release": "v0.9.1",
@@ -1362,5 +1406,17 @@
  "STAI00003": {
   "release": "v2.0.0-swarm",
   "text": "Station AI 9B Swarm — SmolSwarm-9B on a PS4's GPU  •  A third app, next to Station AI (the 9B) and Station AI 3B: SmolSwarm-9B , taken in as the 9B's own architecture  •  (a qwen35 , 24 of its 32 blocks Gated DeltaNet), so it runs on the app's kernels and its TurboQuant 4-bit cache with  •  nothing new on the GPU side — only the weights, the index and the name of the file change.  •  model  •  SmolSwarm-9B — 32 blocks (24 DeltaNet), 16 q / 4 kv heads of 256, 12288 feed-forward, 8.9 G parameters  •  weights  •  32 GiB of q4s/q3s (q4s attention and DeltaNet, q3s feed-forward), untied head kept  •  cache  •  TurboQuant 4-bit on the full-attention blocks, the shipped 9B's cache at the same block size  •  context  •  8K blocks of positions, as many as the console's memory leaves  •  head  •  none published for MTP, so no speculative decoding — the app says so instead of guessing  •  Two packages  •  station-9b-swarm-2.0.0-slim.pkg — the app on its own. On first start, Download a model pulls model.idx and the  •  weights from officialmobai/station-9b-swarm on the console.  •  station-9b-swarm-2.0.0-full.pkg.part00 … — the app with the weights inside, nothing to download. It is  •  37 …"
+ },
+ "KNOX89889": {
+  "release": "ps4",
+  "text": ""
+ },
+ "CUSA01715": {
+  "release": "v1.0",
+  "text": "No content."
+ },
+ "CUSA45307": {
+  "release": "ps4",
+  "text": ""
  }
 }

@@ -938,15 +938,15 @@
 ]
 },
 "josephguerra562-ux/forja-sx2": {
-"tag": "compilacion-166",
+"tag": "compilacion-169",
 "pkgs": [
 {
-"url": "https://github.com/josephguerra562-ux/forja-sx2/releases/download/compilacion-166/ForjaSX2-Emulador-v1.13.pkg",
-"name": "ForjaSX2-Emulador-v1.13.pkg",
-"size": 95944704,
+"url": "https://github.com/josephguerra562-ux/forja-sx2/releases/download/compilacion-169/ForjaSX2-Emulador-v1.14.pkg",
+"name": "ForjaSX2-Emulador-v1.14.pkg",
+"size": 98435072,
 "content_id": "IV0000-FRJA00002_00-FORJASX2EMULADOR",
-"app_ver": "02.66",
-"version": "02.66",
+"app_ver": "02.69",
+"version": "02.69",
 "title": "Forja SX2",
 "category": "gd"
 }
@@ -5878,26 +5878,26 @@
 ]
 },
 "Gizooyx/RocketStore": {
-"tag": "v0.6.1",
+"tag": "v0.6.2",
 "pkgs": [
 {
-"url": "https://github.com/Gizooyx/RocketStore/releases/download/v0.6.1/IV0000-RCKT00001_00-ROCKETSTORE00000.pkg",
+"url": "https://github.com/Gizooyx/RocketStore/releases/download/v0.6.2/IV0000-RCKT00001_00-ROCKETSTORE00000.pkg",
 "name": "IV0000-RCKT00001_00-ROCKETSTORE00000.pkg",
 "size": 13959168,
 "content_id": "IV0000-RCKT00001_00-ROCKETSTORE00000",
-"app_ver": "00.61",
-"version": "00.61",
+"app_ver": "00.62",
+"version": "00.62",
 "title": "RocketStore",
 "category": "gd"
 }
 ]
 },
 "AJfiles/AJBlox-PS4-Jailbreak": {
-"tag": "v04.00-AJ-REVISION-38",
+"tag": "v04.00-AJ-REVISION-40",
 "pkgs": [
 {
-"url": "https://github.com/AJfiles/AJBlox-PS4-Jailbreak/releases/download/v04.00-AJ-REVISION-38/AJHY00001-AJBlox-v04.00-AJ-REVISION-38.pkg",
-"name": "AJHY00001-AJBlox-v04.00-AJ-REVISION-38.pkg",
+"url": "https://github.com/AJfiles/AJBlox-PS4-Jailbreak/releases/download/v04.00-AJ-REVISION-40/AJHY00001-AJBlox-v04.00-AJ-REVISION-40.pkg",
+"name": "AJHY00001-AJBlox-v04.00-AJ-REVISION-40.pkg",
 "size": 39583744,
 "content_id": "IV0000-AJHY00001_00-PS4HYDROIDROBLOX",
 "app_ver": "04.00",
@@ -5993,6 +5993,226 @@
 "version": "0.91",
 "title": "Halal Station",
 "category": "gd"
+}
+]
+},
+"F1R3xS1NN3R/SEBOS-Repository": {
+"tag": "new",
+"pkgs": [
+{
+"url": "https://github.com/F1R3xS1NN3R/SEBOS-Repository/releases/download/new/One_piece.pkg",
+"name": "One_piece.pkg",
+"size": 29818880,
+"content_id": "UP0001-CUSA99555_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "ONE PIECE",
+"category": "ac"
+},
+{
+"url": "https://github.com/F1R3xS1NN3R/SEBOS-Repository/releases/download/new/UP0001-CHRI12252_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"name": "UP0001-CHRI12252_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"size": 15532032,
+"content_id": "UP0001-CHRI12252_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "CHRITSMAS",
+"category": "ac"
+},
+{
+"url": "https://github.com/F1R3xS1NN3R/SEBOS-Repository/releases/download/new/UP0001-CUSA04958_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"name": "UP0001-CUSA04958_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"size": 16842752,
+"content_id": "UP0001-CUSA04958_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "SMILY",
+"category": "ac"
+},
+{
+"url": "https://github.com/F1R3xS1NN3R/SEBOS-Repository/releases/download/new/UP0001-CUSA13666_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"name": "UP0001-CUSA13666_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"size": 19726336,
+"content_id": "UP0001-CUSA13666_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "TRIPPYTHEME",
+"category": "ac"
+},
+{
+"url": "https://github.com/F1R3xS1NN3R/SEBOS-Repository/releases/download/new/UP0001-CUSA54935_00-PSTCTHEME0100000-A0000-V0200.1.pkg",
+"name": "UP0001-CUSA54935_00-PSTCTHEME0100000-A0000-V0200.1.pkg",
+"size": 17301504,
+"content_id": "UP0001-CUSA54935_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "WEED-THEME",
+"category": "ac"
+},
+{
+"url": "https://github.com/F1R3xS1NN3R/SEBOS-Repository/releases/download/new/UP0001-CUSA63336_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"name": "UP0001-CUSA63336_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"size": 20512768,
+"content_id": "UP0001-CUSA63336_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "SOUNDS-OF-NATURE",
+"category": "ac"
+}
+]
+},
+"F1R3xS1NN3R/Weed-PS4-Theme": {
+"tag": "weed",
+"pkgs": [
+{
+"url": "https://github.com/F1R3xS1NN3R/Weed-PS4-Theme/releases/download/weed/UP0001-CUSA86339_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"name": "UP0001-CUSA86339_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"size": 16384000,
+"content_id": "UP0001-CUSA86339_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "WEED-THEME",
+"category": "ac"
+}
+]
+},
+"F1R3xS1NN3R/UP0001-CUSA13666_00-PSTCTHEME0100000": {
+"tag": "Ps4theme",
+"pkgs": [
+{
+"url": "https://github.com/F1R3xS1NN3R/UP0001-CUSA13666_00-PSTCTHEME0100000/releases/download/Ps4theme/UP0001-CUSA13666_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"name": "UP0001-CUSA13666_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"size": 19726336,
+"content_id": "UP0001-CUSA13666_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "TRIPPYTHEME",
+"category": "ac"
+}
+]
+},
+"F1R3xS1NN3R/sound-of-nature": {
+"tag": "ps4",
+"pkgs": [
+{
+"url": "https://github.com/F1R3xS1NN3R/sound-of-nature/releases/download/ps4/UP0001-CUSA63336_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"name": "UP0001-CUSA63336_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"size": 20512768,
+"content_id": "UP0001-CUSA63336_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "SOUNDS-OF-NATURE",
+"category": "ac"
+}
+]
+},
+"F1R3xS1NN3R/royknox-dubsep-theme": {
+"tag": "ps4",
+"pkgs": [
+{
+"url": "https://github.com/F1R3xS1NN3R/royknox-dubsep-theme/releases/download/ps4/UP0001-KNOX89889_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"name": "UP0001-KNOX89889_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"size": 15400960,
+"content_id": "UP0001-KNOX89889_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "ROXKNOX",
+"category": "ac"
+}
+]
+},
+"ferreira179/ferreira-theme-store": {
+"tag": "v1.0",
+"pkgs": [
+{
+"url": "https://github.com/ferreira179/ferreira-theme-store/releases/download/v1.0/God.of.War.-.10th.Anniversary_1.pkg",
+"name": "God.of.War.-.10th.Anniversary_1.pkg",
+"size": 131072,
+"content_id": "EP9000-CUSA01715_00-GOW10ANNIVERSARY",
+"app_ver": null,
+"version": "01.00",
+"title": "God of War Dynamic Theme",
+"category": "ac"
+}
+]
+},
+"F1R3xS1NN3R/Christmas-Theme-ps4": {
+"tag": "ps4",
+"pkgs": [
+{
+"url": "https://github.com/F1R3xS1NN3R/Christmas-Theme-ps4/releases/download/ps4/UP0001-CHRI12252_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"name": "UP0001-CHRI12252_00-PSTCTHEME0100000-A0000-V0200.pkg",
+"size": 15532032,
+"content_id": "UP0001-CHRI12252_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "CHRITSMAS",
+"category": "ac"
+}
+]
+},
+"F1R3xS1NN3R/One-piece-anime-theme-ps4": {
+"tag": "1.0",
+"pkgs": [
+{
+"url": "https://github.com/F1R3xS1NN3R/One-piece-anime-theme-ps4/releases/download/1.0/One_piece.pkg",
+"name": "One_piece.pkg",
+"size": 29818880,
+"content_id": "UP0001-CUSA99555_00-PSTCTHEME0100000",
+"app_ver": null,
+"version": "02.00",
+"title": "ONE PIECE",
+"category": "ac"
+}
+]
+},
+"kkaixzz/ps4-neon-coast-theme": {
+"tag": "theme-v5",
+"pkgs": [
+{
+"url": "https://github.com/kkaixzz/ps4-neon-coast-theme/releases/download/theme-v5/Magical-Girl-Park-Still.pkg",
+"name": "Magical-Girl-Park-Still.pkg",
+"size": 11665408,
+"content_id": "UP9000-CUSA00000_00-MAGICALGIRLST001",
+"app_ver": null,
+"version": "01.00",
+"title": "Magical Girl Park Still",
+"category": "ac"
+},
+{
+"url": "https://github.com/kkaixzz/ps4-neon-coast-theme/releases/download/theme-v5/Magical-Girl-Park.pkg",
+"name": "Magical-Girl-Park.pkg",
+"size": 11337728,
+"content_id": "UP9000-CUSA00000_00-MAGICALGIRLPK001",
+"app_ver": null,
+"version": "01.00",
+"title": "Magical Girl Park",
+"category": "ac"
+},
+{
+"url": "https://github.com/kkaixzz/ps4-neon-coast-theme/releases/download/theme-v5/Pastel-Anime-30fps.pkg",
+"name": "Pastel-Anime-30fps.pkg",
+"size": 11337728,
+"content_id": "UP9000-CUSA00000_00-PASTELANIME30FPS",
+"app_ver": null,
+"version": "01.00",
+"title": "Magical Girl Park 30fps",
+"category": "ac"
+}
+]
+},
+"F1R3xS1NN3R/StarWars-Dynamic-Ps4-Theme": {
+"tag": "ps4",
+"pkgs": [
+{
+"url": "https://github.com/F1R3xS1NN3R/StarWars-Dynamic-Ps4-Theme/releases/download/ps4/UP4530-CUSA45307_00-NQT2HRRSU1C3ZHBU-A0000-V0100.pkg",
+"name": "UP4530-CUSA45307_00-NQT2HRRSU1C3ZHBU-A0000-V0100.pkg",
+"size": 10223616,
+"content_id": "UP4530-CUSA45307_00-NQT2HRRSU1C3ZHBU",
+"app_ver": null,
+"version": "01.00",
+"title": "starwar-dynamic-theme",
+"category": "ac"
 }
 ]
 }
