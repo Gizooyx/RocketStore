@@ -1,1 +1,1 @@
-Installed RocketStore packages are now removed from /data/pkg automatically at start.
+The PS4 installer now gets the real package size for every app install.
