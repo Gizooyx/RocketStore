@@ -11,7 +11,7 @@ if gh release view "$tag" >/dev/null 2>&1; then echo "release $tag exists alread
 . toolchain/env.sh
 ( cd app && rm -f sce_sys/param.sfo && make clean >/dev/null 2>&1 || true; make -j4 GITHUB_REPO="$repo" )
 pkg=$(ls app/IV0000-RCKT00001_00-*.pkg)
-head -c 4 "$pkg" | grep -q $'\x7fCNT' || { echo "$pkg is not a PS4 package" >&2; exit 1; }
-strings app/eboot.bin | grep -q "raw.githubusercontent.com/$repo/" || { echo "catalog URL missing in the build" >&2; exit 1; }
+[ "$(head -c 4 "$pkg" | od -An -tx1 | tr -d " ")" = 7f434e54 ] || { echo "$pkg is not a PS4 package" >&2; exit 1; }
+strings app/eboot.bin | grep -c "raw.githubusercontent.com/$repo/" >/dev/null || { echo "catalog URL missing in the build" >&2; exit 1; }
 gh release create "$tag" "$pkg" --title "RocketStore $tag" --generate-notes
 echo "published $tag from $repo"
