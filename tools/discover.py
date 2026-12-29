@@ -21,7 +21,9 @@ MANUAL = os.path.join(CAT, "apps.json")
 UA = "RocketStore-catalog (PS4 homebrew index)"
 QUERIES = ["topic:ps4-homebrew", "topic:goldhen", "topic:ps4 homebrew", "topic:openorbis",
            "topic:ps4-pkg", "topic:ps4-app", "ps4 homebrew pkg in:readme,description",
-           "ps4 pkg goldhen in:readme,description"]
+           "ps4 pkg goldhen in:readme,description",
+           "topic:ps4-theme", "ps4 theme in:name,description", "ps4 dynamic theme in:name,description,readme"]
+
 def is_theme(repo, pkg):
     """Home screen themes are additional content ("ac") and often carry a game title ID."""
     text = " ".join([repo, pkg.get("title") or "", pkg.get("content_id") or "", pkg.get("name") or ""]).lower()
