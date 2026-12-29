@@ -179,6 +179,7 @@ bool plat_init(void) {
 
     mkdir(OS_DATA_DIR, 0777);
     mkdir(OS_TMP_DIR, 0777);
+    rename(OS_DATA_DIR "/log.txt", OS_DATA_DIR "/log.prev.txt"); /* keep the run before, e.g. the one an update closed */
     logf_ = fopen(OS_DATA_DIR "/log.txt", "w");
     uint8_t* s; size_t n = plat_read_file(OS_DATA_DIR "/source.txt", &s); /* for testing against the dev server */
     if (n) {
@@ -330,7 +331,9 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
     dp.param.icon_path = "/update/fakepic.png";
     dp.param.playgo_scenario_id = "0";
     dp.param.option = BGFT_TASK_OPTION_INVISIBLE;
+    plat_log("install: registering %s (user %d, type %s, %lu bytes)", cid, user_id, dp.param.package_type, dp.param.package_size);
     ret = sceBgftServiceIntDownloadRegisterTaskByStorageEx(&dp, &task);
+    plat_log("install: register 0x%08X, task %d", (unsigned)ret, task);
     if (ret == (int)0x80990086) {
         /* a task for this package is still in the system's download list (an earlier failed try): remove it */
         int removed = 0;

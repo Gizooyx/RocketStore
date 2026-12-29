@@ -1,10 +1,15 @@
 """RocketStore: puts the latest RocketStore release into the catalog right away, without a full refresh.
 Run after publishing a release; installed stores see the update at their next start."""
-import json, os, sys
+import json, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import discover, digests, dist
 
 TID = "RCKT00001"
+
+def release_notes(repo, tag):
+    out = subprocess.run(["gh", "release", "view", tag, "-R", repo, "--json", "body", "--jq", ".body"],
+                         capture_output=True, text=True).stdout
+    return "\n".join(l for l in out.splitlines() if "Full Changelog" not in l).strip()
 
 def main(repo):
     rel, assets = discover.latest_release(repo)
@@ -19,6 +24,10 @@ def main(repo):
     dg = json.load(open(dg_p))
     dg.update(digests.release_digests(repo, rel["tag"]))
     json.dump(dg, open(dg_p, "w"), indent=0, sort_keys=True)
+    notes_p = os.path.join(discover.CAT, "changelog.json")
+    notes = json.load(open(notes_p))
+    notes[TID] = {"release": rel["tag"], "text": release_notes(repo, rel["tag"])}
+    json.dump(notes, open(notes_p, "w"), indent=1, ensure_ascii=False)
     dist.build()
     print(f"catalog: RocketStore {rel['tag']} ({pkg.get('version')}), sha256 {'known' if dg.get(url) else 'missing'}")
 

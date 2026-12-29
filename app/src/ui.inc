@@ -872,6 +872,7 @@ static int lib_row_of(int app) {
     return -1;
 }
 static void start_self_update(void) {
+    plat_log("self-update to %s started", self_app >= 0 ? apps[self_app].release : "?");
     if (self_app < 0) return;
     enqueue(self_app);
     detail = self_app;
@@ -881,11 +882,14 @@ static void start_self_update(void) {
 static void draw_update(void) {
     App* a = &apps[self_app];
     gfx_rect(0, 0, SCREEN_W, SCREEN_H, rgba(0x05030F, 190));
-    int w = 900, h = 330, x = (SCREEN_W - w) / 2, y = (SCREEN_H - h) / 2;
+    load_changelog(self_app);
+    bool notes = cl_state == 2 && cl_text[0] && !strcmp(cl_id, a->id);
+    int w = 900, h = notes ? 430 : 330, x = (SCREEN_W - w) / 2, y = (SCREEN_H - h) / 2;
     gfx_round(x, y, w, h, R(28), rgb(C_SIDE));
     gfx_round_outline(x, y, w, h, R(28), 2, rgb(C_ACCENT));
     char t[200]; snprintf(t, sizeof t, "RocketStore %s is available", a->release);
     gfx_text(F_DISPLAY, 38, t, x + 56, y + 48, rgb(C_TEXT), 0, w - 112);
+    if (notes) wrap_text(F_REG, 22, cl_text, x + 56, y + 120, w - 112, 4, 32, rgb(C_DIM));
     int bw = gfx_text_w(F_BOLD, 24, "Update") + 96;
     gfx_round(x + 56, y + h - 108, bw, 68, R(18), rgb(C_ACCENT));
     gfx_text(F_BOLD, 24, "Update", x + 56 + bw / 2, y + h - 88, rgb(0x120E33), 1, 0);
