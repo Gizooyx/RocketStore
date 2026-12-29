@@ -28,11 +28,6 @@ def main(repo):
     notes = json.load(open(notes_p))
     notes[TID] = {"release": rel["tag"], "text": release_notes(repo, rel["tag"])}
     json.dump(notes, open(notes_p, "w"), indent=1, ensure_ascii=False)
-    binurl = url.rsplit("/", 1)[0] + "/rocketstore.bin"
-    size = next((x.get("size") for x in json.loads(subprocess.run(["gh", "release", "view", rel["tag"], "-R", repo, "--json", "assets",
-                 "--jq", ".assets"], capture_output=True, text=True).stdout or "[]") if x.get("name") == "rocketstore.bin"), None)
-    if size:
-        json.dump({"url": binurl, "size": size}, open(os.path.join(discover.CAT, "selfbin.json"), "w"))
     dist.build()
     print(f"catalog: RocketStore {rel['tag']} ({pkg.get('version')}), sha256 {'known' if dg.get(url) else 'missing'}")
 

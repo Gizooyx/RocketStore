@@ -42,7 +42,7 @@ Every app in the catalog belongs to its developers; RocketStore only links to th
   current version, with a live install log
 - **Safe installs** – every package is checked against the SHA-256 that GitHub publishes for
   the release, and against its title ID and size, before it is installed
-- **Self-update** – RocketStore updates itself from its own GitHub releases
+- **Self-update** – a new RocketStore release is downloaded, checked and placed in `/data/pkg` for the GoldHEN Package Installer
 - **Settings** – Modern or Retro arcade theme, start animation, welcome message, which apps
   are shown, music and volume
 - **Daily catalog** – a GitHub Action looks for new projects and releases every day

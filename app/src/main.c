@@ -178,8 +178,6 @@ static bool update_ask;        /* the update dialog is open */
  * app is listed with its catalog version yet. */
 static bool refresh_installed(int app) {
     int n = plat_scan_installed(installed, 512);
-    for (int i = 0; i < n; i++) /* after a self-update the package is older than the program that runs */
-        if (!strcmp(installed[i].title_id, OS_TITLE_ID)) snprintf(installed[i].app_ver, sizeof installed[i].app_ver, "%s", OS_SFO_VERSION);
     bool seen = false;
     for (int i = 0; app >= 0 && i < n; i++)
         if (!strcmp(installed[i].title_id, apps[app].id) && (!apps[app].app_ver[0] || !strcmp(installed[i].app_ver, apps[app].app_ver))) seen = true;
@@ -426,52 +424,12 @@ static bool file_sha256(const char* path, char hex[65]) {
     return true;
 }
 
-/* Self-update: download the new program described in the catalog's self.txt, check it, put it into
- * OS_BIN_DIR and start RocketStore again, which then runs it. */
-static void self_update_run(void) {
-    char url[400], sha[68], ver[16], tmp[160];
-    unsigned long long size = 0;
-    uint8_t* txt = NULL; size_t len = 0;
-    snprintf(url, sizeof url, "%s/self.txt", plat_source());
-    int st = net_get(url, &txt, &len);
-    url[0] = 0;
-    if (st == 200 && txt && sscanf((char*)txt, "%15[^\t]\t%399[^\t]\t%67[^\t]\t%llu", ver, url, sha, &size) == 4) {}
-    else url[0] = 0;
-    free(txt);
-    if (!url[0] || strncmp(url, "https://github.com/", 19) != 0) { snprintf(job.error, sizeof job.error, "No update file published for this version"); return; }
-    plat_log("self-update: %s from %s (%llu bytes)", ver, url, size);
-    job_say(SAY_INFO, "downloading RocketStore %s", ver);
-    mkdir(OS_BIN_DIR, 0777);
-    snprintf(tmp, sizeof tmp, OS_BIN_DIR "/eboot.new");
-    job.step = 1; job.total = size;
-    st = net_download(url, tmp, job_progress, NULL);
-    if (st != 200) { snprintf(job.error, sizeof job.error, "Download failed (0x%08X)", (unsigned)st); unlink(tmp); return; }
-    job.step = 2;
-    job_say(SAY_INFO, "checking SHA-256 …");
-    char got[65];
-    if (!file_sha256(tmp, got) || strcmp(got, sha)) {
-        plat_log("self-update sha256: got %s, expected %s", got, sha);
-        snprintf(job.error, sizeof job.error, "Checksum does not match the GitHub release");
-        unlink(tmp); return;
-    }
-    job_say(SAY_OK, "SHA-256 matches the GitHub release");
-    job.step = 3;
-    unlink(OS_BIN_DIR "/eboot.bin");
-    if (rename(tmp, OS_BIN_DIR "/eboot.bin") != 0) { snprintf(job.error, sizeof job.error, "Could not save the update"); unlink(tmp); return; }
-    FILE* f = fopen(OS_BIN_DIR "/version.txt", "w");
-    if (f) { fputs(ver, f); fclose(f); }
-    plat_log("self-update: %s saved", ver);
-    job_say(SAY_OK, "RocketStore %s saved, starting it", ver);
-    job.step = 5;
-}
-
 static void* job_run(void* arg) {
     (void)arg;
     App* a = &apps[job.app];
     char path[160], line[256];
     snprintf(path, sizeof path, OS_TMP_DIR "/%s.pkg", a->id);
     job.step = 0; job.done = 0; job.total = a->size;
-    if (!strcmp(a->id, OS_TITLE_ID)) { self_update_run(); goto out; }
     /* 0 connect, 1 download: straight from the GitHub release (HTTPS, redirects followed by libSceHttp) */
     if (strncmp(a->url, "https://github.com/", 19) != 0) { snprintf(job.error, sizeof job.error, "No GitHub package URL"); goto out; }
     double t0 = plat_now();
@@ -527,6 +485,19 @@ static void* job_run(void* arg) {
     } else {
         job_say(SAY_WARN, "no SHA-256 published for this release");
     }
+    if (!strcmp(a->id, OS_TITLE_ID)) {
+        /* the system does not install a package over the running app: leave it for the GoldHEN Package Installer */
+        char dest[160];
+        mkdir("/data/pkg", 0777);
+        snprintf(dest, sizeof dest, "/data/pkg/RocketStore-%s.pkg", a->release);
+        unlink(dest);
+        if (rename(path, dest) != 0) { snprintf(job.error, sizeof job.error, "Could not save the package"); unlink(path); goto out; }
+        plat_log("self-update: saved %s", dest);
+        job_say(SAY_OK, "saved to %s", dest);
+        job_say(SAY_INFO, "install it in the GoldHEN menu: Package Installer");
+        job.step = 5;
+        goto out;
+    }
     /* 3: install, the platform layer deletes the file afterwards (4) */
     job.step = 3; job.done = 0; job.total = 0;
     job_say(SAY_INFO, "handing over to the PS4 installer …");
@@ -575,8 +546,7 @@ static void job_tick(void) {
         char m[200];
         App* a = &apps[job.app];
         if (!job.error[0] && job.app == self_app) {
-            plat_restart();
-            snprintf(m, sizeof m, "RocketStore %s installed. Close and start it again.", a->release);
+            snprintf(m, sizeof m, "RocketStore %s is in /data/pkg: install it in the GoldHEN menu, Package Installer", a->release);
             self_app = -1;
             show_toast(m);
             return;
@@ -599,7 +569,6 @@ int main(void) {
     if (!gfx_init()) { for (;;) sceKernelUsleep(1000000); }  /* fonts come from /app0, so before the jailbreak */
     audio_load();                                             /* the music too */
     bool jb = plat_init();
-    plat_start_newer_program();
     load_settings();
     net_init();
     if (!jb) plat_log("warning: jailbreak failed, the library and installs will not work");
