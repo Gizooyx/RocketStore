@@ -1,14 +1,14 @@
 {
 "phantomptr/ps5upload": {
-"tag": "v14.0.10",
+"tag": "v14.0.15",
 "pkgs": [
 {
-"url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.10/Play-for-PS4-FAKE99262-14.0.10.pkg",
-"name": "Play-for-PS4-FAKE99262-14.0.10.pkg",
+"url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.15/Play-for-PS4-FAKE99262-14.0.15.pkg",
+"name": "Play-for-PS4-FAKE99262-14.0.15.pkg",
 "size": 36700160,
 "content_id": "UP9000-FAKE99262_00-PS5UPLOADPLAYPS4",
-"app_ver": "14.10",
-"version": "14.10",
+"app_ver": "14.15",
+"version": "14.15",
 "title": "PS5Upload Play PS4",
 "category": "gd"
 }
@@ -105,15 +105,15 @@
 ]
 },
 "RafaelNGP/psbox-cloud-gaming": {
-"tag": "v1.9.9",
+"tag": "v2.0.1",
 "pkgs": [
 {
-"url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v1.9.9/PSBoxCloudGaming.PS4.-v1.9.9.pkg",
-"name": "PSBoxCloudGaming.PS4.-v1.9.9.pkg",
-"size": 161218560,
+"url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v2.0.1/PSBoxCloudGaming.PS4.-v2.0.1.pkg",
+"name": "PSBoxCloudGaming.PS4.-v2.0.1.pkg",
+"size": 168820736,
 "content_id": "IV0000-PSBX00001_00-PSBOXCLOUDGAME00",
-"app_ver": "01.99",
-"version": "01.99",
+"app_ver": "02.01",
+"version": "02.01",
 "title": "PSBox Cloud Gaming - PS4",
 "category": "gd"
 }
@@ -184,15 +184,15 @@
 "pkgs": []
 },
 "cy33hc/ps4-ezremote-client": {
-"tag": "2.15",
+"tag": "2.17",
 "pkgs": [
 {
-"url": "https://github.com/cy33hc/ps4-ezremote-client/releases/download/2.15/ezremote_client.pkg",
+"url": "https://github.com/cy33hc/ps4-ezremote-client/releases/download/2.17/ezremote_client.pkg",
 "name": "ezremote_client.pkg",
 "size": 64290816,
-"content_id": "IV0001-RMTC00001_00-RMTC000010201500",
-"app_ver": "02.15",
-"version": "02.15",
+"content_id": "IV0001-RMTC00001_00-RMTC000010201700",
+"app_ver": "02.17",
+"version": "02.17",
 "title": "ezRemote Client",
 "category": "gde"
 }
@@ -357,7 +357,7 @@
 ]
 },
 "fthdgn-gh/Alembic": {
-"tag": "v0.8.5",
+"tag": "v0.8.6",
 "pkgs": []
 },
 "iHaiDeeZ/Resonance": {
@@ -406,7 +406,7 @@
 ]
 },
 "cy33hc/ps5-ezremote-client": {
-"tag": "2.25",
+"tag": "2.26",
 "pkgs": []
 },
 "MoHadiShibli/Control4Free": {
@@ -495,14 +495,14 @@
 ]
 },
 "cy33hc/ps3-ezremote-client": {
-"tag": "1.17",
+"tag": "1.18",
 "pkgs": []
 },
 "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless": {
-"tag": "v0.30.1",
+"tag": "v0.30.4",
 "pkgs": [
 {
-"url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.1/cyberworld-endless.pkg",
+"url": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.30.4/cyberworld-endless.pkg",
 "name": "cyberworld-endless.pkg",
 "size": 14286848,
 "content_id": "IV0000-CWEN00001_00-CYBERWORLDENDLES",
@@ -548,30 +548,30 @@
 ]
 },
 "OlusenBg/Omni-Station": {
-"tag": "v1.0.0",
+"tag": "v1.2.0",
 "pkgs": [
 {
-"url": "https://github.com/OlusenBg/Omni-Station/releases/download/v1.0.0/OMNI-STATION-v1.0.0.pkg",
-"name": "OMNI-STATION-v1.0.0.pkg",
-"size": 82444288,
+"url": "https://github.com/OlusenBg/Omni-Station/releases/download/v1.2.0/OMNI-STATION-v1.2.0.pkg",
+"name": "OMNI-STATION-v1.2.0.pkg",
+"size": 82968576,
 "content_id": "IV0000-OMNI00001_00-OMNISTATION00000",
-"app_ver": "02.00",
-"version": "02.00",
+"app_ver": "02.20",
+"version": "02.20",
 "title": "Omni-Station",
 "category": "gd"
 }
 ]
 },
 "thaunknownartist/ps5-1300-holy-grail": {
-"tag": "bundle-20261226",
+"tag": "bundle-20261228",
 "pkgs": [
 {
-"url": "https://github.com/thaunknownartist/ps5-1300-holy-grail/releases/download/bundle-20261226/ps5upload__PS5Upload-Play-PS4-FAKE99262-14.0.8.pkg",
-"name": "ps5upload__PS5Upload-Play-PS4-FAKE99262-14.0.8.pkg",
+"url": "https://github.com/thaunknownartist/ps5-1300-holy-grail/releases/download/bundle-20261228/ps5upload__Play-for-PS4-FAKE99262-14.0.14.pkg",
+"name": "ps5upload__Play-for-PS4-FAKE99262-14.0.14.pkg",
 "size": 36700160,
 "content_id": "UP9000-FAKE99262_00-PS5UPLOADPLAYPS4",
-"app_ver": "14.08",
-"version": "14.08",
+"app_ver": "14.14",
+"version": "14.14",
 "title": "PS5Upload Play PS4",
 "category": "gd"
 }
@@ -708,25 +708,25 @@
 ]
 },
 "phantomptr/ps4upload": {
-"tag": "v14.0.10",
+"tag": "v14.0.16",
 "pkgs": [
 {
-"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.10/Minion-FAKE99266-14.0.10.pkg",
-"name": "Minion-FAKE99266-14.0.10.pkg",
+"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.16/Minion-FAKE99266-14.0.16.pkg",
+"name": "Minion-FAKE99266-14.0.16.pkg",
 "size": 6619136,
 "content_id": "UP9000-FAKE99266_00-PS4UPLOADMINION0",
-"app_ver": "14.10",
-"version": "14.10",
+"app_ver": "14.16",
+"version": "14.16",
 "title": "PS4Upload Minion",
 "category": "gd"
 },
 {
-"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.10/PS4Upload-Play-14.0.10-ps4.pkg",
-"name": "PS4Upload-Play-14.0.10-ps4.pkg",
+"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.16/PS4Upload-Play-14.0.16-ps4.pkg",
+"name": "PS4Upload-Play-14.0.16-ps4.pkg",
 "size": 36765696,
 "content_id": "UP9000-FAKE99264_00-PS4UPLOADPLAY000",
-"app_ver": "14.10",
-"version": "14.10",
+"app_ver": "14.16",
+"version": "14.16",
 "title": "PS4Upload Play",
 "category": "gd"
 }
@@ -938,30 +938,30 @@
 ]
 },
 "josephguerra562-ux/forja-sx2": {
-"tag": "compilacion-163",
+"tag": "compilacion-166",
 "pkgs": [
 {
-"url": "https://github.com/josephguerra562-ux/forja-sx2/releases/download/compilacion-163/ForjaSX2-Emulador-v1.12.pkg",
-"name": "ForjaSX2-Emulador-v1.12.pkg",
-"size": 93978624,
+"url": "https://github.com/josephguerra562-ux/forja-sx2/releases/download/compilacion-166/ForjaSX2-Emulador-v1.13.pkg",
+"name": "ForjaSX2-Emulador-v1.13.pkg",
+"size": 95944704,
 "content_id": "IV0000-FRJA00002_00-FORJASX2EMULADOR",
-"app_ver": "02.63",
-"version": "02.63",
+"app_ver": "02.66",
+"version": "02.66",
 "title": "Forja SX2",
 "category": "gd"
 }
 ]
 },
 "LowganDev/PlaytubePS4": {
-"tag": "1.8.1",
+"tag": "1.9.1",
 "pkgs": [
 {
-"url": "https://github.com/LowganDev/PlaytubePS4/releases/download/1.8.1/IV0001-PLTB00000_00-PLTB000000100000.pkg",
+"url": "https://github.com/LowganDev/PlaytubePS4/releases/download/1.9.1/IV0001-PLTB00000_00-PLTB000000100000.pkg",
 "name": "IV0001-PLTB00000_00-PLTB000000100000.pkg",
 "size": 54263808,
 "content_id": "IV0001-PLTB00000_00-PLTB000000100000",
-"app_ver": "01.08",
-"version": "01.08",
+"app_ver": "01.09",
+"version": "01.09",
 "title": "Playtube",
 "category": "gde"
 }
@@ -1283,15 +1283,25 @@
 ]
 },
 "PratikHackTR/PS4-PHStore": {
-"tag": "v2.80",
+"tag": "v2.82",
 "pkgs": [
 {
-"url": "https://github.com/PratikHackTR/PS4-PHStore/releases/download/v2.80/PHStore.pkg",
+"url": "https://github.com/PratikHackTR/PS4-PHStore/releases/download/v2.82/PHStore-FIX.pkg",
+"name": "PHStore-FIX.pkg",
+"size": 6619136,
+"content_id": "ED1633-PHFX00001_00-0000000000000000",
+"app_ver": "01.00",
+"version": "01.00",
+"title": "PHStore FIX",
+"category": "gd"
+},
+{
+"url": "https://github.com/PratikHackTR/PS4-PHStore/releases/download/v2.82/PHStore.pkg",
 "name": "PHStore.pkg",
 "size": 34865152,
 "content_id": "ED1633-PHST00002_00-0000000000000000",
-"app_ver": "02.80",
-"version": "02.80",
+"app_ver": "02.82",
+"version": "02.82",
 "title": "PHStore",
 "category": "gd"
 }
@@ -1313,40 +1323,40 @@
 ]
 },
 "laroping/ps4hub": {
-"tag": "v1.29",
+"tag": "v1.31",
 "pkgs": [
 {
-"url": "https://github.com/laroping/ps4hub/releases/download/v1.29/ps4hub.pkg",
+"url": "https://github.com/laroping/ps4hub/releases/download/v1.31/ps4hub.pkg",
 "name": "ps4hub.pkg",
-"size": 18677760,
+"size": 18743296,
 "content_id": "IV0000-CPAN00001_00-CONTROLPANEL0000",
-"app_ver": "1.29",
-"version": "1.29",
+"app_ver": "1.31",
+"version": "1.31",
 "title": "PS4Hub",
 "category": "gd"
 }
 ]
 },
 "noan511ee-dot/PBOX-PS4": {
-"tag": "v2.55.0",
+"tag": "v3.00.0",
 "pkgs": [
 {
-"url": "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v2.55.0/PBOX-NOW.pkg",
+"url": "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v3.00.0/PBOX-NOW.pkg",
 "name": "PBOX-NOW.pkg",
 "size": 86835200,
 "content_id": "IV0000-PBOX00001_00-PBOXNOW000000001",
-"app_ver": "02.55",
-"version": "02.55",
+"app_ver": "03.00",
+"version": "03.00",
 "title": "PBOX-NOW",
 "category": "gd"
 },
 {
-"url": "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v2.55.0/PBOX-PS4-v2.55.0.pkg",
-"name": "PBOX-PS4-v2.55.0.pkg",
+"url": "https://github.com/noan511ee-dot/PBOX-PS4/releases/download/v3.00.0/PBOX-PS4-v3.00.0.pkg",
+"name": "PBOX-PS4-v3.00.0.pkg",
 "size": 39649280,
 "content_id": "IV0000-PBOX00011_00-PSBOXCLOUDGAME00",
-"app_ver": "02.55",
-"version": "02.55",
+"app_ver": "03.00",
+"version": "03.00",
 "title": "PBOX - PS4",
 "category": "gd"
 }
@@ -1537,35 +1547,35 @@
 ]
 },
 "thedavidweng/orbiscast": {
-"tag": "v01.06",
+"tag": "v01.07",
 "pkgs": [
 {
-"url": "https://github.com/thedavidweng/orbiscast/releases/download/v01.06/OrbisCast-v01.06.pkg",
-"name": "OrbisCast-v01.06.pkg",
+"url": "https://github.com/thedavidweng/orbiscast/releases/download/v01.07/OrbisCast-v01.07.pkg",
+"name": "OrbisCast-v01.07.pkg",
 "size": 8192000,
 "content_id": "IV0000-ORBC00001_00-ORBISCAST0000000",
-"app_ver": "01.06",
-"version": "01.06",
+"app_ver": "01.07",
+"version": "01.07",
 "title": "OrbisCast",
 "category": "gd"
 },
 {
-"url": "https://github.com/thedavidweng/orbiscast/releases/download/v01.06/orbiscast-ps4.pkg",
+"url": "https://github.com/thedavidweng/orbiscast/releases/download/v01.07/orbiscast-ps4.pkg",
 "name": "orbiscast-ps4.pkg",
 "size": 8192000,
 "content_id": "IV0000-ORBC00001_00-ORBISCAST0000000",
-"app_ver": "01.06",
-"version": "01.06",
+"app_ver": "01.07",
+"version": "01.07",
 "title": "OrbisCast",
 "category": "gd"
 }
 ]
 },
 "LowganDev/PlayfinPS4": {
-"tag": "2.5.1",
+"tag": "2.5.2",
 "pkgs": [
 {
-"url": "https://github.com/LowganDev/PlayfinPS4/releases/download/2.5.1/IV0001-PLFN00000_00-PLFN000000100000.pkg",
+"url": "https://github.com/LowganDev/PlayfinPS4/releases/download/2.5.2/IV0001-PLFN00000_00-PLFN000000100000.pkg",
 "name": "IV0001-PLFN00000_00-PLFN000000100000.pkg",
 "size": 57081856,
 "content_id": "IV0001-PLFN00000_00-PLFN000000100000",
@@ -1701,15 +1711,15 @@
 ]
 },
 "NichlasEk/pornhub-ps4": {
-"tag": "v1.1.0",
+"tag": "v1.1.1",
 "pkgs": [
 {
-"url": "https://github.com/NichlasEk/pornhub-ps4/releases/download/v1.1.0/IV0001-PHUB00002_00-PHUB000020100000.pkg",
+"url": "https://github.com/NichlasEk/pornhub-ps4/releases/download/v1.1.1/IV0001-PHUB00002_00-PHUB000020100000.pkg",
 "name": "IV0001-PHUB00002_00-PHUB000020100000.pkg",
 "size": 27328512,
 "content_id": "IV0001-PHUB00002_00-PHUB000020100000",
-"app_ver": "01.10",
-"version": "01.10",
+"app_ver": "01.11",
+"version": "01.11",
 "title": "Pornhub PS4",
 "category": "gde"
 }
@@ -1776,15 +1786,15 @@
 ]
 },
 "i-snake-z/PS4-120Hz-Unlock": {
-"tag": "v1.0.0",
+"tag": "v1.0.4",
 "pkgs": [
 {
-"url": "https://github.com/i-snake-z/PS4-120Hz-Unlock/releases/download/v1.0.0/IV0000-HZCF00001_00-HZ120CFG00000000.pkg",
+"url": "https://github.com/i-snake-z/PS4-120Hz-Unlock/releases/download/v1.0.4/IV0000-HZCF00001_00-HZ120CFG00000000.pkg",
 "name": "IV0000-HZCF00001_00-HZ120CFG00000000.pkg",
 "size": 6619136,
 "content_id": "IV0000-HZCF00001_00-HZ120CFG00000000",
-"app_ver": "01.00",
-"version": "01.00",
+"app_ver": "01.04",
+"version": "01.04",
 "title": "PS4 120Hz Unlock",
 "category": "gd"
 }
@@ -1900,11 +1910,11 @@
 ]
 },
 "ReiKatari/STORM_PS4_PKG_INSTALLER": {
-"tag": "2.1.2",
+"tag": "2.1.4",
 "pkgs": [
 {
-"url": "https://github.com/ReiKatari/STORM_PS4_PKG_INSTALLER/releases/download/2.1.2/STORM_PS4_PKG_INSTALLER_2.1.2.pkg",
-"name": "STORM_PS4_PKG_INSTALLER_2.1.2.pkg",
+"url": "https://github.com/ReiKatari/STORM_PS4_PKG_INSTALLER/releases/download/2.1.4/STORM_PS4_PKG_INSTALLER_2.1.4.pkg",
+"name": "STORM_PS4_PKG_INSTALLER_2.1.4.pkg",
 "size": 7667712,
 "content_id": "IV0000-SPPI01313_00-STORMPKGINSTALL0",
 "app_ver": "2.1.0",
@@ -2089,15 +2099,15 @@
 ]
 },
 "NichlasEk/RobduxPs4": {
-"tag": "ps4-v1.11.0",
+"tag": "ps4-v1.17.0",
 "pkgs": [
 {
-"url": "https://github.com/NichlasEk/RobduxPs4/releases/download/ps4-v1.11.0/Robdux-PS4-Runtime-1.11.pkg",
-"name": "Robdux-PS4-Runtime-1.11.pkg",
-"size": 46989312,
+"url": "https://github.com/NichlasEk/RobduxPs4/releases/download/ps4-v1.17.0/Robdux-PS4-Runtime-1.17.pkg",
+"name": "Robdux-PS4-Runtime-1.17.pkg",
+"size": 48627712,
 "content_id": "IV0000-RBDX00002_00-ROBDUXWEEKEND002",
-"app_ver": "01.11",
-"version": "01.11",
+"app_ver": "01.17",
+"version": "01.17",
 "title": "Robdux PS4",
 "category": "gd"
 }
@@ -2234,15 +2244,15 @@
 ]
 },
 "sedsujim/PSCordia": {
-"tag": "v1.5.5",
+"tag": "v1.6.1",
 "pkgs": [
 {
-"url": "https://github.com/sedsujim/PSCordia/releases/download/v1.5.5/PSCordia-DAVE.pkg",
+"url": "https://github.com/sedsujim/PSCordia/releases/download/v1.6.1/PSCordia-DAVE.pkg",
 "name": "PSCordia-DAVE.pkg",
-"size": 40501248,
-"content_id": "IV0001-PSCD00001_00-PSCD000010100000",
-"app_ver": "01.00",
-"version": "01.00",
+"size": 41418752,
+"content_id": "IV0001-PSCD00001_00-PSCD000010106100",
+"app_ver": "01.61",
+"version": "01.61",
 "title": "PSCordia",
 "category": "gde"
 }
@@ -2394,15 +2404,15 @@
 ]
 },
 "Bib5/dcord-ps4": {
-"tag": "v1.0",
+"tag": "v1.2",
 "pkgs": [
 {
-"url": "https://github.com/Bib5/dcord-ps4/releases/download/v1.0/Dcord-PS4-v1.0.pkg",
-"name": "Dcord-PS4-v1.0.pkg",
-"size": 29097984,
+"url": "https://github.com/Bib5/dcord-ps4/releases/download/v1.2/Dcord-PS4-v1.2.pkg",
+"name": "Dcord-PS4-v1.2.pkg",
+"size": 29556736,
 "content_id": "IV0000-DCPS00001_00-DCORDPS4PORT0000",
-"app_ver": "01.00",
-"version": "01.00",
+"app_ver": "01.20",
+"version": "01.20",
 "title": "Dcord PS4",
 "category": "gde"
 }
@@ -2484,15 +2494,15 @@
 ]
 },
 "MaCHeaMaRoBi/tessel": {
-"tag": "v1.15",
+"tag": "v1.22",
 "pkgs": [
 {
-"url": "https://github.com/MaCHeaMaRoBi/tessel/releases/download/v1.15/IV0000-TESS00001_00-TESSEL0000000000.pkg",
+"url": "https://github.com/MaCHeaMaRoBi/tessel/releases/download/v1.22/IV0000-TESS00001_00-TESSEL0000000000.pkg",
 "name": "IV0000-TESS00001_00-TESSEL0000000000.pkg",
-"size": 252051456,
+"size": 252510208,
 "content_id": "IV0000-TESS00001_00-TESSEL0000000000",
-"app_ver": "1.15",
-"version": "1.15",
+"app_ver": "1.22",
+"version": "1.22",
 "title": "TESSEL",
 "category": "gd"
 }
@@ -2993,15 +3003,15 @@
 ]
 },
 "TheGoatRickyGoFast/Il-Bunker-PS4": {
-"tag": "Gioco",
+"tag": "Gioco_7.01",
 "pkgs": [
 {
-"url": "https://github.com/TheGoatRickyGoFast/Il-Bunker-PS4/releases/download/Gioco/IlBunker.pkg",
-"name": "IlBunker.pkg",
+"url": "https://github.com/TheGoatRickyGoFast/Il-Bunker-PS4/releases/download/Gioco_7.01/IlBunker_v7.01.pkg",
+"name": "IlBunker_v7.01.pkg",
 "size": 6619136,
 "content_id": "IV0000-BNKR00001_00-ILBUNKER00000000",
-"app_ver": "6.00",
-"version": "6.00",
+"app_ver": "7.01",
+"version": "7.01",
 "title": "Il Bunker",
 "category": "gd"
 }
@@ -3328,15 +3338,15 @@
 ]
 },
 "Mur3ed/McMods-Ps4": {
-"tag": "V24.1",
+"tag": "V24.2",
 "pkgs": [
 {
-"url": "https://github.com/Mur3ed/McMods-Ps4/releases/download/V24.1/McMods.pkg",
+"url": "https://github.com/Mur3ed/McMods-Ps4/releases/download/V24.2/McMods.pkg",
 "name": "McMods.pkg",
 "size": 135659520,
 "content_id": "IV0000-MCMD00022_00-MCMODSHUB0000000",
-"app_ver": "24.1",
-"version": "24.1",
+"app_ver": "24.2",
+"version": "24.2",
 "title": "McMods",
 "category": "gde"
 }
@@ -3418,15 +3428,15 @@
 ]
 },
 "g0ump45/OpenTS-PS4": {
-"tag": "v1.2",
+"tag": "v1.3",
 "pkgs": [
 {
-"url": "https://github.com/g0ump45/OpenTS-PS4/releases/download/v1.2/OpenTS-PS4-v1.2.pkg",
-"name": "OpenTS-PS4-v1.2.pkg",
+"url": "https://github.com/g0ump45/OpenTS-PS4/releases/download/v1.3/OpenTS-PS4-v1.3.pkg",
+"name": "OpenTS-PS4-v1.3.pkg",
 "size": 14024704,
 "content_id": "IV0000-OTPS40024_00-OPENTSPS4ENGN058",
-"app_ver": "01.20",
-"version": "01.20",
+"app_ver": "01.30",
+"version": "01.30",
 "title": "OpenTS-PS4 (C&C TS & FS)",
 "category": "gd"
 }
@@ -4017,17 +4027,17 @@
 ]
 },
 "davidglz659/PSXPloits-Store-PS4": {
-"tag": "v1.0.3",
+"tag": "v1.29",
 "pkgs": [
 {
-"url": "https://github.com/davidglz659/PSXPloits-Store-PS4/releases/download/v1.0.3/PSXPloits-Store-v01.03.pkg",
-"name": "PSXPloits-Store-v01.03.pkg",
-"size": 8650752,
+"url": "https://github.com/davidglz659/PSXPloits-Store-PS4/releases/download/v1.29/PSXPloits-Store-v01.29.pkg",
+"name": "PSXPloits-Store-v01.29.pkg",
+"size": 9895936,
 "content_id": "IV0000-PSXP00001_00-PSXPLOITSSTORE01",
-"app_ver": "01.03",
-"version": "01.03",
+"app_ver": "01.29",
+"version": "01.29",
 "title": "PSXPloits Store",
-"category": "gd"
+"category": "gde"
 }
 ]
 },
@@ -5746,16 +5756,15 @@
 ]
 },
 "ScratchEverywhere/ScratchEverywhere": {
-"tag": "1.3",
-"published": "2026-11-01",
+"tag": "2.0-alpha.1",
 "pkgs": [
 {
-"url": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/1.3/scratch-ps4.pkg",
+"url": "https://github.com/ScratchEverywhere/ScratchEverywhere/releases/download/2.0-alpha.1/scratch-ps4.pkg",
 "name": "scratch-ps4.pkg",
-"size": 71696384,
-"content_id": "IV0001-NTXS10053_00-SCRATCHPS4000000",
-"app_ver": "01.30",
-"version": "01.30",
+"size": 80019456,
+"content_id": "IV0000-NTXS10053_00-SCRATCHPS4000000",
+"app_ver": "02.00",
+"version": "02.00",
 "title": "Scratch Everywhere!",
 "category": "gd"
 }
@@ -5797,5 +5806,194 @@
 "tag": "v2.3.0",
 "published": "2026-12-21",
 "pkgs": []
+},
+"kiabi-design/Ps5-ui-": {
+"tag": "v2.30",
+"pkgs": [
+{
+"url": "https://github.com/kiabi-design/Ps5-ui-/releases/download/v2.30/Orbita-2.30.pkg",
+"name": "Orbita-2.30.pkg",
+"size": 10092544,
+"content_id": "IV0000-IFPS00001_00-ITEMZFLOWPS50000",
+"app_ver": "02.30",
+"version": "02.30",
+"title": "Orbita",
+"category": "gde"
+}
+]
+},
+"nayefss16/roblox-on-jailbreak-ps4": {
+"tag": "v03.00",
+"pkgs": [
+{
+"url": "https://github.com/nayefss16/roblox-on-jailbreak-ps4/releases/download/v03.00/CUSA99901-ps4-hydroid-v03.00-native-vulkan.pkg",
+"name": "CUSA99901-ps4-hydroid-v03.00-native-vulkan.pkg",
+"size": 49676288,
+"content_id": "IV0000-CUSA99901_00-PS4HYDROIDROBLOX",
+"app_ver": "03.00",
+"version": "03.00",
+"title": "Hydroid PS4 v3 (nayefss16)",
+"category": "gd"
+}
+]
+},
+"kiabi-design/Gyro-ps4": {
+"tag": "v2.2",
+"pkgs": [
+{
+"url": "https://github.com/kiabi-design/Gyro-ps4/releases/download/v2.2/GyroAim.pkg",
+"name": "GyroAim.pkg",
+"size": 6619136,
+"content_id": "IV0000-GYRO00001_00-GYROAIM000000000",
+"app_ver": "02.02",
+"version": "02.02",
+"title": "Gyro Aim",
+"category": "gd"
+}
+]
+},
+"r1tec-store/PS5Launcher-PS4": {
+"tag": "v1.00",
+"pkgs": [
+{
+"url": "https://github.com/r1tec-store/PS5Launcher-PS4/releases/download/v1.00/PS5Launcher-1.00.pkg",
+"name": "PS5Launcher-1.00.pkg",
+"size": 9961472,
+"content_id": "IV0000-PSLR00001_00-PS5LAUNCHER00000",
+"app_ver": "01.00",
+"version": "01.00",
+"title": "PS5Launcher",
+"category": "gde"
+},
+{
+"url": "https://github.com/r1tec-store/PS5Launcher-PS4/releases/download/v1.00/PS5Launcher.pkg",
+"name": "PS5Launcher.pkg",
+"size": 9961472,
+"content_id": "IV0000-PSLR00001_00-PS5LAUNCHER00000",
+"app_ver": "01.00",
+"version": "01.00",
+"title": "PS5Launcher",
+"category": "gde"
+}
+]
+},
+"Gizooyx/RocketStore": {
+"tag": "v0.6.0",
+"pkgs": [
+{
+"url": "https://github.com/Gizooyx/RocketStore/releases/download/v0.6.0/IV0000-RCKT00001_00-ROCKETSTORE00000.pkg",
+"name": "IV0000-RCKT00001_00-ROCKETSTORE00000.pkg",
+"size": 13959168,
+"content_id": "IV0000-RCKT00001_00-ROCKETSTORE00000",
+"app_ver": "00.60",
+"version": "00.60",
+"title": "RocketStore",
+"category": "gd"
+}
+]
+},
+"AJfiles/AJBlox-PS4-Jailbreak": {
+"tag": "v04.00-AJ-REVISION-37",
+"pkgs": [
+{
+"url": "https://github.com/AJfiles/AJBlox-PS4-Jailbreak/releases/download/v04.00-AJ-REVISION-37/AJHY00001-AJBlox-v04.00-AJ-REVISION-37.pkg",
+"name": "AJHY00001-AJBlox-v04.00-AJ-REVISION-37.pkg",
+"size": 39518208,
+"content_id": "IV0000-AJHY00001_00-PS4HYDROIDROBLOX",
+"app_ver": "04.00",
+"version": "04.00",
+"title": "AJBlox <PS4>",
+"category": "gd"
+}
+]
+},
+"CassioDaltrozo/DonkeyKong_PS4": {
+"tag": "v1.0.0",
+"pkgs": [
+{
+"url": "https://github.com/CassioDaltrozo/DonkeyKong_PS4/releases/download/v1.0.0/IV0000-BREW00100_00-DONKEYKONGPS4000.pkg",
+"name": "IV0000-BREW00100_00-DONKEYKONGPS4000.pkg",
+"size": 49348608,
+"content_id": "IV0000-BREW00100_00-DONKEYKONGPS4000",
+"app_ver": "1.00",
+"version": "1.00",
+"title": "Donkey Kong",
+"category": "gd"
+}
+]
+},
+"KhageshVaidya/midnight-parlour": {
+"tag": "v01.03",
+"pkgs": [
+{
+"url": "https://github.com/KhageshVaidya/midnight-parlour/releases/download/v01.03/MidnightParlour-01.03.pkg",
+"name": "MidnightParlour-01.03.pkg",
+"size": 87883776,
+"content_id": "IV0000-MDPL00001_00-MIDNIGHTPARLOUR0",
+"app_ver": "01.03",
+"version": "01.03",
+"title": "Midnight Parlour",
+"category": "gde"
+}
+]
+},
+"bookamp/stash": {
+"tag": "v1.0.0",
+"pkgs": []
+},
+"Mikadolebg/Mushaf-ps4": {
+"tag": "v0.9.2",
+"pkgs": [
+{
+"url": "https://github.com/Mikadolebg/Mushaf-ps4/releases/download/v0.9.2/Mushaf.pkg",
+"name": "Mushaf.pkg",
+"size": 105775104,
+"content_id": "IV0000-MSHF00001_00-MUSHAFPS40000000",
+"app_ver": "0.92",
+"version": "0.92",
+"title": "Mushaf",
+"category": "gd"
+}
+]
+},
+"Mikadolebg/rules-of-medina-ps4": {
+"tag": "v0.9.1",
+"pkgs": [
+{
+"url": "https://github.com/Mikadolebg/rules-of-medina-ps4/releases/download/v0.9.1/Rules-of-Medinah.pkg",
+"name": "Rules-of-Medinah.pkg",
+"size": 130940928,
+"content_id": "IV0000-RMDN00001_00-RULESOFMEDINAH00",
+"app_ver": "0.91",
+"version": "0.91",
+"title": "Rules of Medinah",
+"category": "gd"
+}
+]
+},
+"Mikadolebg/Halal-Station-ps4": {
+"tag": "v0.9.1",
+"pkgs": [
+{
+"url": "https://github.com/Mikadolebg/Halal-Station-ps4/releases/download/v0.9.1/Halal-Station-Complete.pkg",
+"name": "Halal-Station-Complete.pkg",
+"size": 251068416,
+"content_id": "IV0000-HLST00001_00-HALALSTATION0000",
+"app_ver": "0.91",
+"version": "0.91",
+"title": "Halal Station",
+"category": "gd"
+},
+{
+"url": "https://github.com/Mikadolebg/Halal-Station-ps4/releases/download/v0.9.1/Halal-Station.pkg",
+"name": "Halal-Station.pkg",
+"size": 7667712,
+"content_id": "IV0000-HLST00001_00-HALALSTATION0000",
+"app_ver": "0.91",
+"version": "0.91",
+"title": "Halal Station",
+"category": "gd"
+}
+]
 }
 }

@@ -320,5 +320,15 @@
 "goph-R/OrbisMozi": "Overlay while playing Pause menu File list Network share form",
 "Anon4844/Minecraft-Java-PS4": "Minecraft Java Edition running entirely on a PS4, as homebrew. You don't need a computer to play.",
 "onyekakaizer/OribusDM": "Built from scratch against the OpenOrbis toolchain — no libcurl, no managed runtime, no external services. OribusDM pairs a 24-stream ranged download engine with a controller-first 1080p dashboard and a POSIX-socket web UI, all in C++17.",
-"mobjakdebug/stationai": "The 1.23 release carries station-ai-1.23-slim.pkg (42 270 720 B), the app on its own, built and attached by this repository's workflow; the all-in-one package is too large for a release asset and comes out of the workflow's artifacts."
+"mobjakdebug/stationai": "The 1.23 release carries station-ai-1.23-slim.pkg (42 270 720 B), the app on its own, built and attached by this repository's workflow; the all-in-one package is too large for a release asset and comes out of the workflow's artifacts.",
+"Gizooyx/RocketStore": "RocketStore lists the PS4 homebrew that developers publish on GitHub. Pick an app and the store downloads the .pkg from the project's own release, checks it, installs it with the system installer and deletes the package right away. No accounts, no tracking, no mirrors. Every app in the catalog belongs to its developers; RocketStore only links to their releases.",
+"kiabi-design/Ps5-ui-": "A PS5-style home screen for jailbroken PlayStation 4 consoles. It launches games and apps, shows trophies and play time, and can open with the PS button instead of the stock menu.",
+"kiabi-design/Gyro-ps4": "Homebrew for PS4 with GoldHEN: an app plus a plugin that turn controller motion into stick input, so you can use the gyro in games that have no gyro support.",
+"mk990/PS4RPI": "This is a OOSDK port of flat's ps4remotepkginstaller, all credit goes to them and their amazing work!",
+"r1tec-store/PS5Launcher-PS4": "A PS5-style home screen for jailbroken PS4 consoles (GoldHEN or nexHEN).",
+"AJfiles/AJBlox-PS4-Jailbreak": "🇪🇸 Español &nbsp;•&nbsp; 🇺🇸 English &nbsp;•&nbsp; 🇸🇦 العربية",
+"KhageshVaidya/midnight-parlour": "A card room for the PS4, set in the lounge car of a 1920s night train. Play Texas Hold'em, five-card draw, blackjack and baccarat for pretend money against six characters who each have their own habits.",
+"Mikadolebg/Mushaf-ps4": "Read the Quran on a jailbroken PS4, offline, on the pages of a printed mushaf with its tajweed colours.",
+"Mikadolebg/rules-of-medina-ps4": "Learn to read Arabic on a jailbroken PS4: choose a letter with the controller, and hear it.",
+"Mikadolebg/Halal-Station-ps4": "All my Islamic apps for a jailbroken PS4, in one place. Choose a door, and the app behind it is downloaded and installed."
 }

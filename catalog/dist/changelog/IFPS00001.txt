@@ -1,0 +1,1 @@
+What’s new in v2.30  •  •Languages  •  Added Arabic and Brazilian (Portuguese) languages  •  •Pop-up window  •  A pop-up window with updates has been added. Now, if a new update is available, the application will download it automatically, but you will need to install it manually.  •  Minor bugs have also been fixed
