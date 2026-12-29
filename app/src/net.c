@@ -56,7 +56,25 @@ static int http_open(Http* h, const char* url, int method, const void* body, siz
     return status;
 }
 
+/* libSceHttp fails on GitHub's certificates (0x8095F00C), so https:// goes over the app's own TLS,
+ * into a temporary file that is read back into memory. */
+static int https_get(const char* url, uint8_t** out, size_t* out_len) {
+    static int seq;
+    char path[96];
+    snprintf(path, sizeof path, OS_TMP_DIR "/get%d.part", __sync_fetch_and_add(&seq, 1));
+    int status = https_download(url, path, NULL, NULL);
+    if (status == 200) {
+        uint8_t* b = NULL;
+        size_t n = plat_read_file(path, &b);
+        if (!b) b = calloc(1, 1); /* an empty answer is still an answer */
+        if (b) { *out = b; *out_len = n; } else status = -3;
+    }
+    remove(path);
+    return status;
+}
+
 int net_get(const char* url, uint8_t** out, size_t* out_len) {
+    if (strncmp(url, "https://", 8) == 0) { *out = NULL; *out_len = 0; return https_get(url, out, out_len); }
     Http h;
     uint64_t length;
     *out = NULL;
