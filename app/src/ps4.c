@@ -73,7 +73,7 @@ __asm__(".intel_syntax noprefix\n"
 #define GOLDHEN_SDK_CMD_JAILBREAK 2
 
 /* ---------------------------------------------------------------- BGFT (private API, as in PS4-Store) */
-enum { BGFT_TASK_OPTION_INVISIBLE = 0x2 };
+enum { BGFT_TASK_OPTION_INVISIBLE = 0x2, BGFT_TASK_OPTION_FORCE_UPDATE = 0x8 };
 struct bgft_download_param {
     int user_id;
     int entitlement_type;
@@ -340,10 +340,24 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
         ret = sceBgftServiceIntDownloadRegisterTaskByStorageEx(&dp, &task);
     }
     if (ret == (int)0x80990088 || ret == (int)0x80990015) {
-        /* same version already registered: PS4-Store removes it and registers again */
+        /* the app is installed already: install over it, keeping the app and its data */
+        plat_log("install %s: installed already (0x%08X), installing over it", title_id, (unsigned)ret);
+        job_say(SAY_INFO, "installed already: installing over the current version");
+        dp.param.option = BGFT_TASK_OPTION_INVISIBLE | BGFT_TASK_OPTION_FORCE_UPDATE;
+        ret = sceBgftServiceIntDownloadRegisterTaskByStorageEx(&dp, &task);
+        plat_log("install %s: install over it: 0x%08X", title_id, (unsigned)ret);
+    }
+    if ((ret == (int)0x80990088 || ret == (int)0x80990015) && strcmp(title_id, OS_TITLE_ID) == 0) {
+        /* never remove RocketStore itself: it could not install the new version afterwards */
+        job_say(SAY_ERR, "the system refused to install over RocketStore: install the package from /data/pkg");
+        goto fail;
+    }
+    if (ret == (int)0x80990088 || ret == (int)0x80990015) {
+        /* last resort for other apps, as PS4-Store does: remove the app and register again */
         plat_log("install %s: reinstall (0x%08X)", title_id, (unsigned)ret);
-        job_say(SAY_WARN, "this version is already installed: reinstalling");
+        job_say(SAY_WARN, "could not install over it: removing the old version first");
         if ((ret = sceAppInstUtilAppUnInstall(title_id)) != 0) goto fail;
+        dp.param.option = BGFT_TASK_OPTION_INVISIBLE;
         ret = sceBgftServiceIntDownloadRegisterTaskByStorageEx(&dp, &task);
     }
     plat_log("install: task %d (0x%08X), starting", task, (unsigned)ret);
