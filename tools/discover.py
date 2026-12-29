@@ -5,7 +5,7 @@
 2. latest release of each project via the regular GitHub pages (no API limit)
 3. reads the header of every .pkg in that release with range requests:
    content ID (=> title ID) and param.sfo (APP_VER, TITLE)
-4. drops game title IDs and denylisted projects, keeps one project per title ID:
+4. drops game title IDs, keeps one project per title ID:
    catalog/verified.json names the official project for a title ID; any other project
    shipping that ID is flagged as suspicious (see select())
 
@@ -17,7 +17,7 @@ import json, os, re, struct, sys, time, urllib.error, urllib.parse, urllib.reque
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CAT = os.path.join(ROOT, "catalog")
 OUT, CACHE = os.path.join(CAT, "catalog.json"), os.path.join(CAT, "cache.json")
-MANUAL, DENY = os.path.join(CAT, "apps.json"), os.path.join(CAT, "denylist.json")
+MANUAL = os.path.join(CAT, "apps.json")
 UA = "RocketStore-catalog (PS4 homebrew index)"
 QUERIES = ["topic:ps4-homebrew", "topic:goldhen", "topic:ps4 homebrew", "topic:openorbis",
            "topic:ps4-pkg", "topic:ps4-app", "ps4 homebrew pkg in:readme,description",
@@ -127,7 +127,6 @@ def title_id(cid):
 REPOS = os.path.join(CAT, "repos.json")
 REVIEW, REVIEW_MD = os.path.join(CAT, "review.json"), os.path.join(CAT, "review.md")
 
-ALLOW = os.path.join(CAT, "allowlist.json")
 VERIFIED = os.path.join(CAT, "verified.json")
 MIN_STARS = 10  # unverified apps below this are hidden by default in the store
 
@@ -173,16 +172,8 @@ def select(found, review, verified):
                      "alternatives": [e["repo"] for e in uniq[1:]]})
     return sorted(apps, key=lambda e: (e["status"] != "verified", -(e["stars"] or 0)))
 
-def is_denied(repo, deny):
-    """Denylist match; projects on catalog/allowlist.json are always allowed."""
-    allow = {a.lower() for a in json.load(open(ALLOW))} if os.path.exists(ALLOW) else set()
-    r = repo.lower()
-    if r in allow:
-        return False
-    return any((d[1:] in r) if d.startswith("*") else (d == r) for d in deny)
-
 def write_review(review):
-    """Filtered packages (games, denylist) for manual review. Never part of the store."""
+    """Filtered packages (games, packages without a valid title ID) for manual review. Never part of the store."""
     review = sorted(review, key=lambda e: (e["reason"], -(e.get("stars") or 0), e["repo"]))
     json.dump(review, open(REVIEW, "w"), indent=1, ensure_ascii=False)
     lines = ["# RocketStore – manual review", "",
@@ -198,7 +189,6 @@ def write_review(review):
     open(REVIEW_MD, "w").write("\n".join(lines) + "\n")
 
 def main():
-    deny = set(json.load(open(DENY))) if os.path.exists(DENY) else set()
     manual = {a["repo"]: a for a in json.load(open(MANUAL))} if os.path.exists(MANUAL) else {}
     cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
     print("1) GitHub search …")
@@ -210,7 +200,6 @@ def main():
     json.dump(repos, open(REPOS, "w"), indent=0)
     found, review = [], []
     for n, (name, meta) in enumerate(sorted(repos.items(), key=lambda kv: -kv[1]["stars"]), 1):
-        denied = is_denied(name, deny)
         try:
             rel, assets = latest_release(name)
         except Exception as ex:
@@ -240,8 +229,6 @@ def main():
                  "category": manual.get(name, {}).get("category")}
             if not tid or GAME_ID.match(tid):
                 review.append({**e, "reason": "game title ID" if tid else "no valid title ID"})
-            elif denied:
-                review.append({**e, "reason": "denylist"})
             else:
                 found.append(e)
         if n % 25 == 0:

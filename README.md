@@ -93,7 +93,7 @@ The catalog lives in [`catalog/`](catalog) and is rebuilt every day by
 | Build the files the store reads | `tools/dist.py` | `catalog/dist/` |
 
 Hand-kept files: `descriptions.json` (better descriptions), `category-overrides.json`,
-`verified.json`, `denylist.json`, `allowlist.json`.
+`verified.json`.
 
 ### Source protection
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Rebuilds catalog.json and the review list from catalog/cache.json, without a new search.
 
-Use it after changing verified.json, denylist.json or allowlist.json.
+Use it after changing verified.json.
 Project data (stars, fork, description) comes from catalog/repos.json; projects missing
 there are looked up once with the GitHub API and added to repos.json.
 """
@@ -35,14 +35,12 @@ def main():
             repos[r] = {"repo": r, "stars": None, "description": "", "license": None,
                         "fork": False, "pushed": "", "topics": []}
     json.dump(repos, open(d.REPOS, "w"), indent=0)
-    deny = set(json.load(open(d.DENY))) if os.path.exists(d.DENY) else set()
     manual = {a["repo"]: a for a in json.load(open(d.MANUAL))} if os.path.exists(d.MANUAL) else {}
     found, review = [], []
     for name, c in cache.items():
         meta = {**repos[name], "stars": repos[name].get("stars") or 0} if name in repos else None
         if not meta:
             continue
-        denied = d.is_denied(name, deny)
         for p in c.get("pkgs", []):
             tid = d.title_id(p.get("content_id"))
             e = {**meta, "title_id": tid, "name": p.get("title") or name.split("/")[1],
@@ -50,8 +48,6 @@ def main():
                  "category": manual.get(name, {}).get("category")}
             if not tid or d.GAME_ID.match(tid):
                 review.append({**e, "reason": "game title ID" if tid else "no valid title ID"})
-            elif denied:
-                review.append({**e, "reason": "denylist"})
             else:
                 found.append(e)
     # release dates are only in the old catalog; keep them
