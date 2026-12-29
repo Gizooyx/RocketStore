@@ -19,9 +19,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 240
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -49,4 +49,5 @@ jobs:
           git add catalog
           if git diff --cached --quiet; then echo "catalog unchanged"; exit 0; fi
           git commit -m "Catalog update $(date -u +%Y-%m-%d)"
+          git pull --rebase
           git push
