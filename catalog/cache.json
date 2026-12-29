@@ -5878,27 +5878,27 @@
 ]
 },
 "Gizooyx/RocketStore": {
-"tag": "v0.6.0",
+"tag": "v0.6.1",
 "pkgs": [
 {
-"url": "https://github.com/Gizooyx/RocketStore/releases/download/v0.6.0/IV0000-RCKT00001_00-ROCKETSTORE00000.pkg",
+"url": "https://github.com/Gizooyx/RocketStore/releases/download/v0.6.1/IV0000-RCKT00001_00-ROCKETSTORE00000.pkg",
 "name": "IV0000-RCKT00001_00-ROCKETSTORE00000.pkg",
 "size": 13959168,
 "content_id": "IV0000-RCKT00001_00-ROCKETSTORE00000",
-"app_ver": "00.60",
-"version": "00.60",
+"app_ver": "00.61",
+"version": "00.61",
 "title": "RocketStore",
 "category": "gd"
 }
 ]
 },
 "AJfiles/AJBlox-PS4-Jailbreak": {
-"tag": "v04.00-AJ-REVISION-37",
+"tag": "v04.00-AJ-REVISION-38",
 "pkgs": [
 {
-"url": "https://github.com/AJfiles/AJBlox-PS4-Jailbreak/releases/download/v04.00-AJ-REVISION-37/AJHY00001-AJBlox-v04.00-AJ-REVISION-37.pkg",
-"name": "AJHY00001-AJBlox-v04.00-AJ-REVISION-37.pkg",
-"size": 39518208,
+"url": "https://github.com/AJfiles/AJBlox-PS4-Jailbreak/releases/download/v04.00-AJ-REVISION-38/AJHY00001-AJBlox-v04.00-AJ-REVISION-38.pkg",
+"name": "AJHY00001-AJBlox-v04.00-AJ-REVISION-38.pkg",
+"size": 39583744,
 "content_id": "IV0000-AJHY00001_00-PS4HYDROIDROBLOX",
 "app_ver": "04.00",
 "version": "04.00",

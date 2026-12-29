@@ -270,7 +270,7 @@
 },
 "phantomptr/ps4upload": {
 "repo": "phantomptr/ps4upload",
-"stars": 40,
+"stars": 41,
 "description": "Send games, apps and homebrew to a jailbroken PS4, and manage the console from your computer, phone or browser.",
 "license": "GPL-3.0",
 "fork": false,
@@ -892,6 +892,22 @@
 "ps4homebrew"
 ]
 },
+"PortIS4/PortIS-Store": {
+"repo": "PortIS4/PortIS-Store",
+"stars": 7,
+"description": "A homebrew store featuring game ports, emulators, apps, and other stores; it is currently under development, so don't expect too much.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-06",
+"topics": [
+"goldhen",
+"goldhen-ps4",
+"ps4",
+"ps4-homebrew",
+"ps4-jailbreak",
+"ps4jailbreak"
+]
+},
 "holyarahippo06/PS4-CDN-Server-py": {
 "repo": "holyarahippo06/PS4-CDN-Server-py",
 "stars": 7,
@@ -922,22 +938,6 @@
 "ps4-homebrew",
 "sdxl",
 "stable-diffusion"
-]
-},
-"PortIS4/PortIS-Store": {
-"repo": "PortIS4/PortIS-Store",
-"stars": 7,
-"description": "A homebrew store featuring game ports, emulators, apps, and other stores; it is currently under development, so don't expect too much.",
-"license": null,
-"fork": false,
-"pushed": "2026-12-06",
-"topics": [
-"goldhen",
-"goldhen-ps4",
-"ps4",
-"ps4-homebrew",
-"ps4-jailbreak",
-"ps4jailbreak"
 ]
 },
 "birth1mark/picoplay-ps4": {
@@ -1503,6 +1503,24 @@
 "ps4-homebrew"
 ]
 },
+"zushi-grw0/opensense": {
+"repo": "zushi-grw0/opensense",
+"stars": 1,
+"description": "[MIRROR] [WIP] DualSense controller support on jailbroken PS4's.",
+"license": "0BSD",
+"fork": false,
+"pushed": "2026-11-29",
+"topics": [
+"dualsense",
+"dualsense-controller",
+"goldhen-payload",
+"goldhen-ps4",
+"openorbis",
+"playstation-4",
+"ps4",
+"ps4-homebrew"
+]
+},
 "igi4474/easyrpg-ps4": {
 "repo": "igi4474/easyrpg-ps4",
 "stars": 1,
@@ -1662,24 +1680,6 @@
 "ps4-homebrew"
 ]
 },
-"zushi-grw0/opensense": {
-"repo": "zushi-grw0/opensense",
-"stars": 1,
-"description": "[MIRROR] [WIP] DualSense controller support on jailbroken PS4's.",
-"license": "0BSD",
-"fork": false,
-"pushed": "2026-11-29",
-"topics": [
-"dualsense",
-"dualsense-controller",
-"goldhen-payload",
-"goldhen-ps4",
-"openorbis",
-"playstation-4",
-"ps4",
-"ps4-homebrew"
-]
-},
 "kazunull/JuiceBox": {
 "repo": "kazunull/JuiceBox",
 "stars": 1,
@@ -1813,36 +1813,6 @@
 "ucred"
 ]
 },
-"PapaGeekLab/TestGPU-Orbis": {
-"repo": "PapaGeekLab/TestGPU-Orbis",
-"stars": 0,
-"description": "Banc d'essai Vulkan (Mesa RADV) pour homebrews sur PS4 jailbreak\u00e9e (GoldHEN) : v\u00e9rifie la puce graphique et mesure chaque image. Aucun logiciel Sony fourni.",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-23",
-"topics": [
-"goldhen",
-"gpu-benchmark",
-"mesa",
-"openorbis",
-"ps4-homebrew",
-"vulkan"
-]
-},
-"Gizooyx/RocketStore": {
-"repo": "Gizooyx/RocketStore",
-"stars": 0,
-"description": "Open-source PS4 homebrew store: installs apps straight from their GitHub releases",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-29",
-"topics": [
-"goldhen",
-"homebrew-store",
-"ps4",
-"ps4-homebrew"
-]
-},
 "JoKeR-707/ps4guard": {
 "repo": "JoKeR-707/ps4guard",
 "stars": 0,
@@ -1948,6 +1918,36 @@
 "ps4-homebrew"
 ]
 },
+"PapaGeekLab/TestGPU-Orbis": {
+"repo": "PapaGeekLab/TestGPU-Orbis",
+"stars": 0,
+"description": "Banc d'essai Vulkan (Mesa RADV) pour homebrews sur PS4 jailbreak\u00e9e (GoldHEN) : v\u00e9rifie la puce graphique et mesure chaque image. Aucun logiciel Sony fourni.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-23",
+"topics": [
+"goldhen",
+"gpu-benchmark",
+"mesa",
+"openorbis",
+"ps4-homebrew",
+"vulkan"
+]
+},
+"Gizooyx/RocketStore": {
+"repo": "Gizooyx/RocketStore",
+"stars": 0,
+"description": "Open-source PS4 homebrew store: installs apps straight from their GitHub releases",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-29",
+"topics": [
+"goldhen",
+"homebrew-store",
+"ps4",
+"ps4-homebrew"
+]
+},
 "VortexBrew/vortexbrew.github.io": {
 "repo": "VortexBrew/vortexbrew.github.io",
 "stars": 0,
@@ -1981,21 +1981,6 @@
 "snes",
 "snes9x",
 "vulkan"
-]
-},
-"PapaGeekLab/Comando-Orbis": {
-"repo": "PapaGeekLab/Comando-Orbis",
-"stars": 0,
-"description": "T\u00e9l\u00e9commande r\u00e9seau pour homebrews sur PS4 (GoldHEN) : installer et lancer ses propres paquets depuis le PC. R\u00e9seau de la maison seulement.",
-"license": "MIT",
-"fork": false,
-"pushed": "2026-12-26",
-"topics": [
-"goldhen",
-"openorbis",
-"powershell",
-"ps4-homebrew",
-"remote-control"
 ]
 },
 "KhageshVaidya/lichess-ps4": {
@@ -2065,21 +2050,6 @@
 "web-app"
 ]
 },
-"PapaGeekLab/Orbe": {
-"repo": "PapaGeekLab/Orbe",
-"stars": 0,
-"description": "Th\u00e8me statique pour PS4 en homebrew : fond bleu nuit, orbe lumineux, ic\u00f4nes sobres. CC BY-NC-SA 4.0.",
-"license": "NOASSERTION",
-"fork": false,
-"pushed": "2026-12-13",
-"topics": [
-"goldhen",
-"liborbispkg",
-"ps4-homebrew",
-"ps4-theme",
-"theme"
-]
-},
 "sealedace/retroarch-ps4": {
 "repo": "sealedace/retroarch-ps4",
 "stars": 0,
@@ -2118,6 +2088,21 @@
 "webos",
 "wii-homebrew",
 "xbox-homebrew"
+]
+},
+"PapaGeekLab/Orbe": {
+"repo": "PapaGeekLab/Orbe",
+"stars": 0,
+"description": "Th\u00e8me statique pour PS4 en homebrew : fond bleu nuit, orbe lumineux, ic\u00f4nes sobres. CC BY-NC-SA 4.0.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-13",
+"topics": [
+"goldhen",
+"liborbispkg",
+"ps4-homebrew",
+"ps4-theme",
+"theme"
 ]
 },
 "BigmanModz420/Stranded-Deep-PS4-RTM-Tool": {
@@ -2328,7 +2313,7 @@
 },
 "blue0x1/EmuFive": {
 "repo": "blue0x1/EmuFive",
-"stars": 450,
+"stars": 451,
 "description": "A PS5 emulator for the PS4. Runs on a jailbroken PS4 with Linux, installed through PS4 Multiboot.",
 "license": "GPL-2.0",
 "fork": false,
@@ -3418,6 +3403,36 @@
 "remote-play"
 ]
 },
+"PrefectAtrium/goldhen": {
+"repo": "PrefectAtrium/goldhen",
+"stars": 0,
+"description": "Goldhen 2023 pre-configured environment for secure and efficient desktop utility software deployment.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-29",
+"topics": [
+"background-downloads",
+"developer-tools",
+"downhill-domination",
+"goldhen",
+"goldhen-guide",
+"goldhen-install",
+"goldhen-setup",
+"guide-goldhen",
+"hen",
+"install-goldhen",
+"open-source",
+"pkg-installer",
+"ps4",
+"ps4-controller",
+"ps4-manager",
+"python",
+"rdr2-mod",
+"setup-goldhen",
+"software-engineering",
+"tlauncher-alternative"
+]
+},
 "Console-Modding-Arena/ps4-memory-editor-900": {
 "repo": "Console-Modding-Arena/ps4-memory-editor-900",
 "stars": 0,
@@ -3480,36 +3495,6 @@
 "wifi-access-point"
 ]
 },
-"PrefectAtrium/goldhen": {
-"repo": "PrefectAtrium/goldhen",
-"stars": 0,
-"description": "Goldhen 2023 pre-configured environment for secure and efficient desktop utility software deployment.",
-"license": null,
-"fork": false,
-"pushed": "2026-12-29",
-"topics": [
-"background-downloads",
-"developer-tools",
-"downhill-domination",
-"goldhen",
-"goldhen-guide",
-"goldhen-install",
-"goldhen-setup",
-"guide-goldhen",
-"hen",
-"install-goldhen",
-"open-source",
-"pkg-installer",
-"ps4",
-"ps4-controller",
-"ps4-manager",
-"python",
-"rdr2-mod",
-"setup-goldhen",
-"software-engineering",
-"tlauncher-alternative"
-]
-},
 "sharkoodev/BO3ControlTool": {
 "repo": "sharkoodev/BO3ControlTool",
 "stars": 0,
@@ -3541,41 +3526,6 @@
 "wwe2k23"
 ]
 },
-"Melvin2306/jellyfin-ps4": {
-"repo": "Melvin2306/jellyfin-ps4",
-"stars": 0,
-"description": "Unofficial native Jellyfin client for jailbroken PS4 (GoldHEN, OpenOrbis): direct play, subtitles, Quick Connect, Next Up, multichannel audio",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-11-01",
-"topics": [
-"goldhen",
-"homebrew",
-"jellyfin",
-"media-player",
-"openorbis",
-"ps4"
-]
-},
-"albertolicea00/PS4-FPKG-BackupNRestore": {
-"repo": "albertolicea00/PS4-FPKG-BackupNRestore",
-"stars": 0,
-"description": "Offline-first PS4 homebrew utility for backing up, restoring, and installing FPKG packages on GoldHEN-enabled consoles.",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-11",
-"topics": [
-"backup",
-"fpkg",
-"goldhen",
-"homebrew",
-"offline-first",
-"package-manager",
-"playstation-4",
-"ps4",
-"restore"
-]
-},
 "ziedhar579-web/SISKYL-GoldHEN-Host": {
 "repo": "ziedhar579-web/SISKYL-GoldHEN-Host",
 "stars": 0,
@@ -3592,6 +3542,21 @@
 "ps4-jailbreak"
 ]
 },
+"PapaGeekLab/Comando-Orbis": {
+"repo": "PapaGeekLab/Comando-Orbis",
+"stars": 0,
+"description": "T\u00e9l\u00e9commande r\u00e9seau pour homebrews sur PS4 (GoldHEN) : installer et lancer ses propres paquets depuis le PC. R\u00e9seau de la maison seulement.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-26",
+"topics": [
+"goldhen",
+"openorbis",
+"powershell",
+"ps4-homebrew",
+"remote-control"
+]
+},
 "leofazanaro/PS4_PKG_MANAGER": {
 "repo": "leofazanaro/PS4_PKG_MANAGER",
 "stars": 0,
@@ -3605,24 +3570,6 @@
 "pkg",
 "ps4",
 "python"
-]
-},
-"diogorafael20/ps4-goldhen-host": {
-"repo": "diogorafael20/ps4-goldhen-host",
-"stars": 0,
-"description": "PS4 exploit host: one screen, one button, firmware auto-detected. Run it locally with Docker or Python on your own network. Educational use only; not affiliated with Sony.",
-"license": null,
-"fork": false,
-"pushed": "2026-11-25",
-"topics": [
-"educational",
-"exploit-host",
-"goldhen",
-"homebrew",
-"jailbreak",
-"offline-host",
-"playstation",
-"ps4"
 ]
 },
 "Senceract/Torbinal": {
@@ -3641,21 +3588,6 @@
 "playstation-4",
 "ps4",
 "terminal"
-]
-},
-"jonatan-dev-br/js-launcher": {
-"repo": "jonatan-dev-br/js-launcher",
-"stars": 0,
-"description": "Launcher homebrew para PS4 (GoldHEN) em C: 4 interfaces, fundos animados, biblioteca de apps e configura\u00e7\u00f5es.",
-"license": null,
-"fork": false,
-"pushed": "2026-12-14",
-"topics": [
-"goldhen",
-"homebrew",
-"launcher",
-"ps4",
-"sdl2"
 ]
 },
 "shitastical/oblivion-ps4": {
@@ -3700,6 +3632,74 @@
 "python",
 "save-manager",
 "windows"
+]
+},
+"diogorafael20/ps4-goldhen-host": {
+"repo": "diogorafael20/ps4-goldhen-host",
+"stars": 0,
+"description": "PS4 exploit host: one screen, one button, firmware auto-detected. Run it locally with Docker or Python on your own network. Educational use only; not affiliated with Sony.",
+"license": null,
+"fork": false,
+"pushed": "2026-11-25",
+"topics": [
+"educational",
+"exploit-host",
+"goldhen",
+"homebrew",
+"jailbreak",
+"offline-host",
+"playstation",
+"ps4"
+]
+},
+"Melvin2306/jellyfin-ps4": {
+"repo": "Melvin2306/jellyfin-ps4",
+"stars": 0,
+"description": "Unofficial native Jellyfin client for jailbroken PS4 (GoldHEN, OpenOrbis): direct play, subtitles, Quick Connect, Next Up, multichannel audio",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-01",
+"topics": [
+"goldhen",
+"homebrew",
+"jellyfin",
+"media-player",
+"openorbis",
+"ps4"
+]
+},
+"albertolicea00/PS4-FPKG-BackupNRestore": {
+"repo": "albertolicea00/PS4-FPKG-BackupNRestore",
+"stars": 0,
+"description": "Offline-first PS4 homebrew utility for backing up, restoring, and installing FPKG packages on GoldHEN-enabled consoles.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-11",
+"topics": [
+"backup",
+"fpkg",
+"goldhen",
+"homebrew",
+"offline-first",
+"package-manager",
+"playstation-4",
+"ps4",
+"restore"
+]
+},
+"jonatan-dev-br/js-launcher": {
+"repo": "jonatan-dev-br/js-launcher",
+"stars": 0,
+"description": "Launcher homebrew para PS4 (GoldHEN) em C: 4 interfaces, fundos animados, biblioteca de apps e configura\u00e7\u00f5es.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-14",
+"topics": [
+"goldhen",
+"homebrew",
+"launcher",
+"ps4",
+"sdl2"
 ]
 },
 "enacianceno/TwinFrameXR": {
@@ -3880,7 +3880,7 @@
 },
 "SvenGDK/PS-Multi-Tools": {
 "repo": "SvenGDK/PS-Multi-Tools",
-"stars": 445,
+"stars": 446,
 "description": "Backup manager with utilities for PS1, PS2, PSX (DVR), PS3, PS4, PS5, PSP & PS Vita, containing downloads for homebrew, firmwares, payloads & more.",
 "license": "AGPL-3.0",
 "fork": false,
@@ -4265,7 +4265,7 @@
 },
 "Salru13/JKIV": {
 "repo": "Salru13/JKIV",
-"stars": 17,
+"stars": 18,
 "description": "GTA IV and Vice City Nextgen on PS4: launcher, Wine runtime, native DXVK. Up to 60 FPS. Bring your own game.",
 "license": "NOASSERTION",
 "fork": false,
@@ -4949,22 +4949,6 @@
 "ps4"
 ]
 },
-"orbisdev/orbis-sysroot": {
-"repo": "orbisdev/orbis-sysroot",
-"stars": 1,
-"description": "Orbisdev builder for usr folder & CPP support",
-"license": null,
-"fork": false,
-"pushed": "2022-11-09",
-"topics": [
-"homebrew",
-"orbis",
-"orbisdev",
-"ps4",
-"toolchain",
-"usr"
-]
-},
 "lateleite/psbc": {
 "repo": "lateleite/psbc",
 "stars": 1,
@@ -4979,6 +4963,22 @@
 "mesa3d",
 "ps4",
 "zig-package"
+]
+},
+"orbisdev/orbis-sysroot": {
+"repo": "orbisdev/orbis-sysroot",
+"stars": 1,
+"description": "Orbisdev builder for usr folder & CPP support",
+"license": null,
+"fork": false,
+"pushed": "2022-11-09",
+"topics": [
+"homebrew",
+"orbis",
+"orbisdev",
+"ps4",
+"toolchain",
+"usr"
 ]
 },
 "h5d7r/XAVATAR": {
@@ -5088,7 +5088,7 @@
 "description": "pst - command-line tool for jailbroken PS4 and PS5 consoles: status, payloads, game dumps, fake packages and saves",
 "license": "NOASSERTION",
 "fork": false,
-"pushed": "2026-12-27",
+"pushed": "2026-12-29",
 "topics": [
 "cli",
 "flake",
@@ -5337,23 +5337,6 @@
 "theme"
 ]
 },
-"SirHumza/custom-build-tailscale": {
-"repo": "SirHumza/custom-build-tailscale",
-"stars": 0,
-"description": "Custom build of OrbisTunnel: LAN game networking (port 27015 TCP/UDP) for PS4 Wine/OrbisDesk games over Tailscale. Personal fork with release downloads \u2014 not upstream.",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-22",
-"topics": [
-"homebrew",
-"jailbreak",
-"lan-gaming",
-"orbistunnel",
-"ps4",
-"remote-play",
-"tailscale"
-]
-},
 "amansingh909/libtorrent-ps4": {
 "repo": "amansingh909/libtorrent-ps4",
 "stars": 0,
@@ -5369,6 +5352,23 @@
 "musl",
 "openorbis",
 "ps4"
+]
+},
+"SirHumza/custom-build-tailscale": {
+"repo": "SirHumza/custom-build-tailscale",
+"stars": 0,
+"description": "Custom build of OrbisTunnel: LAN game networking (port 27015 TCP/UDP) for PS4 Wine/OrbisDesk games over Tailscale. Personal fork with release downloads \u2014 not upstream.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-22",
+"topics": [
+"homebrew",
+"jailbreak",
+"lan-gaming",
+"orbistunnel",
+"ps4",
+"remote-play",
+"tailscale"
 ]
 },
 "thathugesamoan-byte/ps4-game-dump-database": {
@@ -5780,7 +5780,7 @@
 },
 "KytyPS5/KytyPS5": {
 "repo": "KytyPS5/KytyPS5",
-"stars": 13185,
+"stars": 13186,
 "description": "PlayStation 5 translation layer for Windows, Linux and macOS",
 "license": "GPL-2.0",
 "fork": false,
@@ -5821,7 +5821,7 @@
 },
 "phantomptr/ps5upload": {
 "repo": "phantomptr/ps5upload",
-"stars": 2171,
+"stars": 2172,
 "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
 "license": "GPL-3.0",
 "fork": false,
@@ -5915,7 +5915,7 @@
 },
 "ItsJokerZz/nexHEN": {
 "repo": "ItsJokerZz/nexHEN",
-"stars": 872,
+"stars": 874,
 "description": "A homebrew enabler for PS4 and PS5 with various features built from the ground up thanks to open source projects.",
 "license": "GPL-3.0",
 "fork": false,
@@ -6058,7 +6058,7 @@
 },
 "notmaj0r/ProsperoMgr": {
 "repo": "notmaj0r/ProsperoMgr",
-"stars": 476,
+"stars": 477,
 "description": "All-In-One manager for your PS5!",
 "license": "GPL-3.0",
 "fork": false,
@@ -6299,7 +6299,7 @@
 },
 "itsPLK/ps5-payloads-mirror": {
 "repo": "itsPLK/ps5-payloads-mirror",
-"stars": 259,
+"stars": 260,
 "description": "",
 "license": null,
 "fork": false,
@@ -6308,7 +6308,7 @@
 },
 "ChiricoG/OneFamily": {
 "repo": "ChiricoG/OneFamily",
-"stars": 258,
+"stars": 259,
 "description": "OneFamily is a high-performance background daemon for jailbroken PlayStation 4 consoles running GoldHEN that allows unsupported USB controller compatibility,",
 "license": "MIT",
 "fork": false,
@@ -6362,7 +6362,7 @@
 },
 "xXBneutzerNameXx/PS5-Cleanup": {
 "repo": "xXBneutzerNameXx/PS5-Cleanup",
-"stars": 232,
+"stars": 233,
 "description": "Clean up a jailbroken PS5 like new, no reinstall.",
 "license": "GPL-3.0",
 "fork": false,
@@ -6435,7 +6435,7 @@
 },
 "Fenix46/ShadowMountPlus-14.23": {
 "repo": "Fenix46/ShadowMountPlus-14.23",
-"stars": 195,
+"stars": 196,
 "description": "Standalone private ShadowMountPlus 1.7beta11 with PS5 14.23 ShellCore offsets and pmap support",
 "license": "GPL-3.0",
 "fork": false,
@@ -6484,7 +6484,7 @@
 "description": "Zero-copy FTP/HTTP Daemon compatible with all POSIX systems",
 "license": "MIT",
 "fork": false,
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "topics": []
 },
 "seregonwar/ShadPKG": {
@@ -6516,7 +6516,7 @@
 },
 "Kaal31/benderthemes": {
 "repo": "Kaal31/benderthemes",
-"stars": 154,
+"stars": 155,
 "description": "Home of the custom themes!",
 "license": null,
 "fork": false,
@@ -6979,7 +6979,7 @@
 "description": "Experimental project to run Gran Turismo 7 (PS4) natively on Apple Silicon Macs through ahead-of-time recompilation and Metal graphics translation",
 "license": "GPL-2.0",
 "fork": false,
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "topics": [
 "apple-silicon",
 "arm64",
@@ -7443,7 +7443,7 @@
 "description": "",
 "license": "GPL-3.0",
 "fork": false,
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "topics": []
 },
 "usdogu/awesome-stars": {
@@ -9480,6 +9480,15 @@
 "pushed": "2026-12-27",
 "topics": []
 },
+"johninnl-mirror/debrid-manager": {
+"repo": "johninnl-mirror/debrid-manager",
+"stars": 3,
+"description": "Debrid Manager: TorBox, Premiumize, Real-Debrid and AllDebrid on the PS5 as a native full-screen app",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-29",
+"topics": []
+},
 "BlackBearRevived/ps5-native-app-boilerplate": {
 "repo": "BlackBearRevived/ps5-native-app-boilerplate",
 "stars": 3,
@@ -9915,15 +9924,6 @@
 "license": "GPL-3.0",
 "fork": false,
 "pushed": "2026-12-21",
-"topics": []
-},
-"johninnl-mirror/debrid-manager": {
-"repo": "johninnl-mirror/debrid-manager",
-"stars": 2,
-"description": "Debrid Manager: TorBox, Premiumize, Real-Debrid and AllDebrid on the PS5 as a native full-screen app",
-"license": "MIT",
-"fork": false,
-"pushed": "2026-12-29",
 "topics": []
 },
 "OpenPS4/guide-to-install-orbisdev": {
@@ -10655,15 +10655,6 @@
 "pushed": "2026-10-17",
 "topics": []
 },
-"g0ump45/OpenTS-PS4": {
-"repo": "g0ump45/OpenTS-PS4",
-"stars": 1,
-"description": "PS4 port of OpenTS-A for Tiberian Sun and Firestorm, maintained by GEARS0FUMP45.",
-"license": "NOASSERTION",
-"fork": false,
-"pushed": "2026-12-27",
-"topics": []
-},
 "hamzaaichaoui8/gch": {
 "repo": "hamzaaichaoui8/gch",
 "stars": 1,
@@ -10671,6 +10662,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-11-18",
+"topics": []
+},
+"g0ump45/OpenTS-PS4": {
+"repo": "g0ump45/OpenTS-PS4",
+"stars": 1,
+"description": "PS4 port of OpenTS-A for Tiberian Sun and Firestorm, maintained by GEARS0FUMP45.",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-27",
 "topics": []
 },
 "iDarki7/AFTER-HOURS-PS4": {
@@ -10754,15 +10754,6 @@
 "pushed": "2026-10-05",
 "topics": []
 },
-"akakakjajakaksk/ps4-store": {
-"repo": "akakakjajakaksk/ps4-store",
-"stars": 1,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-12-27",
-"topics": []
-},
 "BrianBoitano/fritz-dash": {
 "repo": "BrianBoitano/fritz-dash",
 "stars": 1,
@@ -10770,6 +10761,15 @@
 "license": "MIT",
 "fork": false,
 "pushed": "2026-10-07",
+"topics": []
+},
+"akakakjajakaksk/ps4-store": {
+"repo": "akakakjajakaksk/ps4-store",
+"stars": 1,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-27",
 "topics": []
 },
 "20091211mn/chess": {
@@ -10788,15 +10788,6 @@
 "license": null,
 "fork": false,
 "pushed": "2026-12-12",
-"topics": []
-},
-"Vivian1987/garlic-llm": {
-"repo": "Vivian1987/garlic-llm",
-"stars": 1,
-"description": "",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-11-16",
 "topics": []
 },
 "ciao22king/Pc4": {
@@ -10821,6 +10812,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-11-30",
+"topics": []
+},
+"Vivian1987/garlic-llm": {
+"repo": "Vivian1987/garlic-llm",
+"stars": 1,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-16",
 "topics": []
 },
 "astkxfour/magpie-catalog": {
@@ -10936,7 +10936,7 @@
 "description": "CrossCrease launcher: game library, downloads and updates for CrossCrease NHL releases",
 "license": null,
 "fork": false,
-"pushed": "2026-12-27",
+"pushed": "2026-12-29",
 "topics": []
 },
 "tenapato/macadamia": {
@@ -11299,15 +11299,6 @@
 "pushed": "2026-10-13",
 "topics": []
 },
-"Kadetino/Kades-SteamDeck": {
-"repo": "Kadetino/Kades-SteamDeck",
-"stars": 1,
-"description": "What I use for my own Steam deck.",
-"license": null,
-"fork": false,
-"pushed": "2023-08-26",
-"topics": []
-},
 "ant-m13/ps5-save-backup": {
 "repo": "ant-m13/ps5-save-backup",
 "stars": 1,
@@ -11315,6 +11306,15 @@
 "license": "GPL-3.0",
 "fork": false,
 "pushed": "2026-11-30",
+"topics": []
+},
+"Kadetino/Kades-SteamDeck": {
+"repo": "Kadetino/Kades-SteamDeck",
+"stars": 1,
+"description": "What I use for my own Steam deck.",
+"license": null,
+"fork": false,
+"pushed": "2023-08-26",
 "topics": []
 },
 "Hultwl/KytyPS5-Legacy": {
@@ -11456,6 +11456,15 @@
 "pushed": "2019-06-04",
 "topics": []
 },
+"emtee40/awesome-piracy": {
+"repo": "emtee40/awesome-piracy",
+"stars": 1,
+"description": "",
+"license": "CC0-1.0",
+"fork": false,
+"pushed": "2024-03-18",
+"topics": []
+},
 "gamesauce-dev/game-sauce": {
 "repo": "gamesauce-dev/game-sauce",
 "stars": 1,
@@ -11475,33 +11484,6 @@
 "self-hosted",
 "sqlite"
 ]
-},
-"emtee40/awesome-piracy": {
-"repo": "emtee40/awesome-piracy",
-"stars": 1,
-"description": "",
-"license": "CC0-1.0",
-"fork": false,
-"pushed": "2024-03-18",
-"topics": []
-},
-"baobabs-ai/pir": {
-"repo": "baobabs-ai/pir",
-"stars": 1,
-"description": "This is oftentimes a clone of the original awesome piracy repo. At times, i just go along editing a little too many links from the collection, and it becomes something else.",
-"license": "CC0-1.0",
-"fork": false,
-"pushed": "2022-04-05",
-"topics": []
-},
-"DJTheNetrunna/Awsome-Piracy": {
-"repo": "DJTheNetrunna/Awsome-Piracy",
-"stars": 1,
-"description": "",
-"license": "CC0-1.0",
-"fork": false,
-"pushed": "2026-07-27",
-"topics": []
 },
 "JarrodLambert/Github-Shooting-Stars": {
 "repo": "JarrodLambert/Github-Shooting-Stars",
@@ -11537,6 +11519,24 @@
 "license": "CC0-1.0",
 "fork": false,
 "pushed": "2022-03-05",
+"topics": []
+},
+"baobabs-ai/pir": {
+"repo": "baobabs-ai/pir",
+"stars": 1,
+"description": "This is oftentimes a clone of the original awesome piracy repo. At times, i just go along editing a little too many links from the collection, and it becomes something else.",
+"license": "CC0-1.0",
+"fork": false,
+"pushed": "2022-04-05",
+"topics": []
+},
+"DJTheNetrunna/Awsome-Piracy": {
+"repo": "DJTheNetrunna/Awsome-Piracy",
+"stars": 1,
+"description": "",
+"license": "CC0-1.0",
+"fork": false,
+"pushed": "2026-07-27",
 "topics": []
 },
 "manojjainMNNIT/awesome-piracy": {
@@ -11709,15 +11709,6 @@
 "pushed": "2026-12-17",
 "topics": []
 },
-"Phononenom/ps5-native-app-boilerplate": {
-"repo": "Phononenom/ps5-native-app-boilerplate",
-"stars": 0,
-"description": "Native C/C++ PS5 homebrew boilerplate with reproducible Windows/WSL tooling and ShadowMountPlus-ready packaging.",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-10-16",
-"topics": []
-},
 "kmnlenox/NY0-PS4-Remote-Installer": {
 "repo": "kmnlenox/NY0-PS4-Remote-Installer",
 "stars": 0,
@@ -11725,6 +11716,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-11-01",
+"topics": []
+},
+"Phononenom/ps5-native-app-boilerplate": {
+"repo": "Phononenom/ps5-native-app-boilerplate",
+"stars": 0,
+"description": "Native C/C++ PS5 homebrew boilerplate with reproducible Windows/WSL tooling and ShadowMountPlus-ready packaging.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-10-16",
 "topics": []
 },
 "jisuus/OrbisShelf": {
@@ -11808,15 +11808,6 @@
 "pushed": "2026-11-18",
 "topics": []
 },
-"PlayStation-4-jailbreak/.github": {
-"repo": "PlayStation-4-jailbreak/.github",
-"stars": 0,
-"description": "PlayStation 4 homebrew, GoldHEN, jailbreak tools, payloads, plugins, game utilities, and system management resources.",
-"license": null,
-"fork": false,
-"pushed": "2026-11-18",
-"topics": []
-},
 "ZimnyySTD/ps4-app-manager": {
 "repo": "ZimnyySTD/ps4-app-manager",
 "stars": 0,
@@ -11824,6 +11815,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-10-25",
+"topics": []
+},
+"PlayStation-4-jailbreak/.github": {
+"repo": "PlayStation-4-jailbreak/.github",
+"stars": 0,
+"description": "PlayStation 4 homebrew, GoldHEN, jailbreak tools, payloads, plugins, game utilities, and system management resources.",
+"license": null,
+"fork": false,
+"pushed": "2026-11-18",
 "topics": []
 },
 "Hi6795/playstore-hb": {
@@ -11862,6 +11862,15 @@
 "pushed": "2026-12-24",
 "topics": []
 },
+"9pgmg66b54-sketch/-": {
+"repo": "9pgmg66b54-sketch/-",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-05",
+"topics": []
+},
 "bubbleyt702/USB-Formatter": {
 "repo": "bubbleyt702/USB-Formatter",
 "stars": 0,
@@ -11878,15 +11887,6 @@
 "license": null,
 "fork": false,
 "pushed": "2026-11-18",
-"topics": []
-},
-"9pgmg66b54-sketch/-": {
-"repo": "9pgmg66b54-sketch/-",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-11-05",
 "topics": []
 },
 "maroomaroo284-beep/ps4-hello-pkg": {
@@ -11952,15 +11952,6 @@
 "pushed": "2026-11-18",
 "topics": []
 },
-"NIMROD-osss1/NEXORA-ORACLE": {
-"repo": "NIMROD-osss1/NEXORA-ORACLE",
-"stars": 0,
-"description": "",
-"license": "NOASSERTION",
-"fork": false,
-"pushed": "2026-12-17",
-"topics": []
-},
 "PlayStation-4homebrew/.github": {
 "repo": "PlayStation-4homebrew/.github",
 "stars": 0,
@@ -11977,6 +11968,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-11-18",
+"topics": []
+},
+"NIMROD-osss1/NEXORA-ORACLE": {
+"repo": "NIMROD-osss1/NEXORA-ORACLE",
+"stars": 0,
+"description": "",
+"license": "NOASSERTION",
+"fork": false,
+"pushed": "2026-12-17",
 "topics": []
 },
 "PS-2-firmware/.github": {
@@ -12105,15 +12105,6 @@
 "pushed": "2026-10-03",
 "topics": []
 },
-"allisongrativol2010-eng/VeltorGameHub": {
-"repo": "allisongrativol2010-eng/VeltorGameHub",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-10-30",
-"topics": []
-},
 "enderbabaxd/carpar-store2": {
 "repo": "enderbabaxd/carpar-store2",
 "stars": 0,
@@ -12130,6 +12121,15 @@
 "license": null,
 "fork": false,
 "pushed": "2024-10-15",
+"topics": []
+},
+"allisongrativol2010-eng/VeltorGameHub": {
+"repo": "allisongrativol2010-eng/VeltorGameHub",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-10-30",
 "topics": []
 },
 "SoundlessEcho/PS4-STORE": {
@@ -12267,15 +12267,6 @@
 "pushed": "2026-12-27",
 "topics": []
 },
-"shcrypta27/ps4-lightbar-app": {
-"repo": "shcrypta27/ps4-lightbar-app",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-12-26",
-"topics": []
-},
 "alexohotnikov/ps4-remote-package-host": {
 "repo": "alexohotnikov/ps4-remote-package-host",
 "stars": 0,
@@ -12283,6 +12274,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-11-18",
+"topics": []
+},
+"shcrypta27/ps4-lightbar-app": {
+"repo": "shcrypta27/ps4-lightbar-app",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-26",
 "topics": []
 },
 "Taaz1234/PkgPs4": {
@@ -12357,15 +12357,6 @@
 "pushed": "2026-12-27",
 "topics": []
 },
-"maabra/ps4-controller-tester-pkg": {
-"repo": "maabra/ps4-controller-tester-pkg",
-"stars": 0,
-"description": "An app for jailbroken PS4s to test out up to 4 controllers connected to the PS4, unfinished",
-"license": null,
-"fork": false,
-"pushed": "2026-10-15",
-"topics": []
-},
 "murilopereirame/p2ps": {
 "repo": "murilopereirame/p2ps",
 "stars": 0,
@@ -12373,6 +12364,15 @@
 "license": "MIT",
 "fork": false,
 "pushed": "2026-12-27",
+"topics": []
+},
+"maabra/ps4-controller-tester-pkg": {
+"repo": "maabra/ps4-controller-tester-pkg",
+"stars": 0,
+"description": "An app for jailbroken PS4s to test out up to 4 controllers connected to the PS4, unfinished",
+"license": null,
+"fork": false,
+"pushed": "2026-10-15",
 "topics": []
 },
 "bitplugg/rawui": {
@@ -12438,15 +12438,6 @@
 "pushed": "2026-11-17",
 "topics": []
 },
-"2melshazly012/2melshazly_Webkit": {
-"repo": "2melshazly012/2melshazly_Webkit",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-12-20",
-"topics": []
-},
 "Only7rb-coder/FPKG-ULTIMATE": {
 "repo": "Only7rb-coder/FPKG-ULTIMATE",
 "stars": 0,
@@ -12454,6 +12445,15 @@
 "license": "MIT",
 "fork": false,
 "pushed": "2026-12-26",
+"topics": []
+},
+"2melshazly012/2melshazly_Webkit": {
+"repo": "2melshazly012/2melshazly_Webkit",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-20",
 "topics": []
 },
 "luizsan777-cyber/orion-ps4-store": {
@@ -13023,13 +13023,13 @@
 "pushed": "2026-12-28",
 "topics": []
 },
-"alexandramiart-design/ps4": {
-"repo": "alexandramiart-design/ps4",
+"scorpion511/PS4-NEX4ALL": {
+"repo": "scorpion511/PS4-NEX4ALL",
 "stars": 0,
 "description": "",
-"license": null,
+"license": "AGPL-3.0",
 "fork": false,
-"pushed": "2026-12-09",
+"pushed": "2026-12-28",
 "topics": []
 },
 "sg-scale/shadPS4--v0.0.2": {
@@ -13041,13 +13041,13 @@
 "pushed": "2026-11-09",
 "topics": []
 },
-"scorpion511/PS4-NEX4ALL": {
-"repo": "scorpion511/PS4-NEX4ALL",
+"alexandramiart-design/ps4": {
+"repo": "alexandramiart-design/ps4",
 "stars": 0,
 "description": "",
-"license": "AGPL-3.0",
+"license": null,
 "fork": false,
-"pushed": "2026-12-28",
+"pushed": "2026-12-09",
 "topics": []
 },
 "puberty-ux/ps4": {
@@ -13059,15 +13059,6 @@
 "pushed": "2026-12-04",
 "topics": []
 },
-"unknowndev333/Freely-dev": {
-"repo": "unknowndev333/Freely-dev",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-11-07",
-"topics": []
-},
 "lodarmayarder/profork": {
 "repo": "lodarmayarder/profork",
 "stars": 0,
@@ -13075,6 +13066,15 @@
 "license": "GPL-3.0",
 "fork": false,
 "pushed": "2025-10-20",
+"topics": []
+},
+"unknowndev333/Freely-dev": {
+"repo": "unknowndev333/Freely-dev",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-07",
 "topics": []
 },
 "Space-Raler/PS4-PKG-Region-Changer": {
@@ -13131,15 +13131,6 @@
 "pushed": "2026-11-22",
 "topics": []
 },
-"MrCornyball/Gmod-console-port": {
-"repo": "MrCornyball/Gmod-console-port",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-12-21",
-"topics": []
-},
 "Cynredox/DIrectPackageInstallerEnhanced": {
 "repo": "Cynredox/DIrectPackageInstallerEnhanced",
 "stars": 0,
@@ -13149,13 +13140,13 @@
 "pushed": "2026-06-28",
 "topics": []
 },
-"LJ-ctrl-gif/GTA-VI-PATCH-DOWNLOADED": {
-"repo": "LJ-ctrl-gif/GTA-VI-PATCH-DOWNLOADED",
+"MrCornyball/Gmod-console-port": {
+"repo": "MrCornyball/Gmod-console-port",
 "stars": 0,
 "description": "",
 "license": null,
 "fork": false,
-"pushed": "2026-11-27",
+"pushed": "2026-12-21",
 "topics": []
 },
 "ethanramsey558-ui/PS4-PKG-Joiner": {
@@ -13167,13 +13158,13 @@
 "pushed": "2026-11-25",
 "topics": []
 },
-"TEKLYNE-LK/Exploitps4": {
-"repo": "TEKLYNE-LK/Exploitps4",
+"LJ-ctrl-gif/GTA-VI-PATCH-DOWNLOADED": {
+"repo": "LJ-ctrl-gif/GTA-VI-PATCH-DOWNLOADED",
 "stars": 0,
-"description": "Exploit Hosts: ps4",
+"description": "",
 "license": null,
 "fork": false,
-"pushed": "2025-09-23",
+"pushed": "2026-11-27",
 "topics": []
 },
 "joaopradott-spec/Ruina-Store-Catalog": {
@@ -13192,6 +13183,15 @@
 "license": "MIT",
 "fork": false,
 "pushed": "2026-10-15",
+"topics": []
+},
+"TEKLYNE-LK/Exploitps4": {
+"repo": "TEKLYNE-LK/Exploitps4",
+"stars": 0,
+"description": "Exploit Hosts: ps4",
+"license": null,
+"fork": false,
+"pushed": "2025-09-23",
 "topics": []
 },
 "Gold-HEN/.github": {
@@ -13230,15 +13230,6 @@
 "pushed": "2026-10-19",
 "topics": []
 },
-"well0nez/m0shad": {
-"repo": "well0nez/m0shad",
-"stars": 0,
-"description": "Dedicated PS4 shader baking and extraction utility",
-"license": null,
-"fork": false,
-"pushed": "2026-08-22",
-"topics": []
-},
 "joseluiscarvajalbermudez86p-blip/doctor-mandops": {
 "repo": "joseluiscarvajalbermudez86p-blip/doctor-mandops",
 "stars": 0,
@@ -13246,6 +13237,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-12-21",
+"topics": []
+},
+"well0nez/m0shad": {
+"repo": "well0nez/m0shad",
+"stars": 0,
+"description": "Dedicated PS4 shader baking and extraction utility",
+"license": null,
+"fork": false,
+"pushed": "2026-08-22",
 "topics": []
 },
 "Toln46/RIDA-MUSIC-PS4": {
@@ -13320,15 +13320,6 @@
 "pushed": "2026-12-22",
 "topics": []
 },
-"kkaixzz/VentureVX": {
-"repo": "kkaixzz/VentureVX",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-12-21",
-"topics": []
-},
 "Abodysoma2021/VoyaPS4": {
 "repo": "Abodysoma2021/VoyaPS4",
 "stars": 0,
@@ -13336,6 +13327,15 @@
 "license": "GPL-3.0",
 "fork": false,
 "pushed": "2026-11-04",
+"topics": []
+},
+"kkaixzz/VentureVX": {
+"repo": "kkaixzz/VentureVX",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-21",
 "topics": []
 },
 "aztecyt2022/R3D-K1T": {
@@ -13392,15 +13392,6 @@
 "pushed": "2026-11-29",
 "topics": []
 },
-"Ambitionz777/nebulahub": {
-"repo": "Ambitionz777/nebulahub",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-11-25",
-"topics": []
-},
 "antoniohauren/Pantheon": {
 "repo": "antoniohauren/Pantheon",
 "stars": 0,
@@ -13408,6 +13399,15 @@
 "license": "Apache-2.0",
 "fork": false,
 "pushed": "2026-11-13",
+"topics": []
+},
+"Ambitionz777/nebulahub": {
+"repo": "Ambitionz777/nebulahub",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-25",
 "topics": []
 },
 "davii17392837/nebulahub": {
@@ -13473,15 +13473,6 @@
 "pushed": "2026-12-29",
 "topics": []
 },
-"10574084-cmd/KillerPs4": {
-"repo": "10574084-cmd/KillerPs4",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-10-31",
-"topics": []
-},
 "hamzahamouza366-ai/-": {
 "repo": "hamzahamouza366-ai/-",
 "stars": 0,
@@ -13489,6 +13480,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-10-13",
+"topics": []
+},
+"10574084-cmd/KillerPs4": {
+"repo": "10574084-cmd/KillerPs4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-10-31",
 "topics": []
 },
 "Axagt40/PS4manager": {
@@ -13527,15 +13527,6 @@
 "pushed": "2026-11-29",
 "topics": []
 },
-"bcord63-cloud/DPI-Reborn": {
-"repo": "bcord63-cloud/DPI-Reborn",
-"stars": 0,
-"description": "",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-14",
-"topics": []
-},
 "whyKaiser/ASTORA": {
 "repo": "whyKaiser/ASTORA",
 "stars": 0,
@@ -13543,6 +13534,15 @@
 "license": "MIT",
 "fork": false,
 "pushed": "2026-10-18",
+"topics": []
+},
+"bcord63-cloud/DPI-Reborn": {
+"repo": "bcord63-cloud/DPI-Reborn",
+"stars": 0,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-14",
 "topics": []
 },
 "rezaadi0105/nexHEN": {
@@ -13590,13 +13590,13 @@
 "pushed": "2026-12-29",
 "topics": []
 },
-"makopro6/MAKOPS4": {
-"repo": "makopro6/MAKOPS4",
+"high9tech/hightechps4": {
+"repo": "high9tech/hightechps4",
 "stars": 0,
 "description": "",
 "license": null,
 "fork": false,
-"pushed": "2023-04-15",
+"pushed": "2026-07-27",
 "topics": []
 },
 "Jonardi123/PS4-Bridge": {
@@ -13608,31 +13608,13 @@
 "pushed": "2026-10-05",
 "topics": []
 },
-"high9tech/hightechps4": {
-"repo": "high9tech/hightechps4",
+"makopro6/MAKOPS4": {
+"repo": "makopro6/MAKOPS4",
 "stars": 0,
 "description": "",
 "license": null,
 "fork": false,
-"pushed": "2026-07-27",
-"topics": []
-},
-"migtam628/moobee-game-studio": {
-"repo": "migtam628/moobee-game-studio",
-"stars": 0,
-"description": "",
-"license": "MIT",
-"fork": false,
-"pushed": "2026-11-30",
-"topics": []
-},
-"ramossanchezluis22-ux/play4shop": {
-"repo": "ramossanchezluis22-ux/play4shop",
-"stars": 0,
-"description": "play 4",
-"license": null,
-"fork": false,
-"pushed": "2026-12-05",
+"pushed": "2023-04-15",
 "topics": []
 },
 "PS4DEV6969/PS4-Game-Vault": {
@@ -13644,6 +13626,15 @@
 "pushed": "2026-12-17",
 "topics": []
 },
+"ramossanchezluis22-ux/play4shop": {
+"repo": "ramossanchezluis22-ux/play4shop",
+"stars": 0,
+"description": "play 4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-05",
+"topics": []
+},
 "devcrono/PSMT-Library": {
 "repo": "devcrono/PSMT-Library",
 "stars": 0,
@@ -13651,6 +13642,15 @@
 "license": null,
 "fork": false,
 "pushed": "2023-05-14",
+"topics": []
+},
+"migtam628/moobee-game-studio": {
+"repo": "migtam628/moobee-game-studio",
+"stars": 0,
+"description": "",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-11-30",
 "topics": []
 },
 "Ahmedhamed011/A.hamed": {
@@ -13662,6 +13662,15 @@
 "pushed": "2023-12-28",
 "topics": []
 },
+"AtomFry/bloodbornerandomizerps4": {
+"repo": "AtomFry/bloodbornerandomizerps4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-04",
+"topics": []
+},
 "KhageshVaidya/midnight-parlour": {
 "repo": "KhageshVaidya/midnight-parlour",
 "stars": 0,
@@ -13671,13 +13680,13 @@
 "pushed": "2026-12-29",
 "topics": []
 },
-"AtomFry/bloodbornerandomizerps4": {
-"repo": "AtomFry/bloodbornerandomizerps4",
+"aashikhameed/onionHEN": {
+"repo": "aashikhameed/onionHEN",
 "stars": 0,
 "description": "",
-"license": null,
+"license": "GPL-3.0",
 "fork": false,
-"pushed": "2026-12-04",
+"pushed": "2026-08-24",
 "topics": []
 },
 "beilke/ps5jsongenerator": {
@@ -13707,15 +13716,6 @@
 "pushed": "2026-12-10",
 "topics": []
 },
-"aashikhameed/onionHEN": {
-"repo": "aashikhameed/onionHEN",
-"stars": 0,
-"description": "",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-08-24",
-"topics": []
-},
 "ChiSys/secret-stash-catalogs": {
 "repo": "ChiSys/secret-stash-catalogs",
 "stars": 0,
@@ -13743,15 +13743,6 @@
 "pushed": "2026-06-10",
 "topics": []
 },
-"Ashref-dev/ps4pkg": {
-"repo": "Ashref-dev/ps4pkg",
-"stars": 0,
-"description": "Turn PS4 .pkg files into folders shadPS4 can play. One command, on macOS.",
-"license": "GPL-2.0",
-"fork": false,
-"pushed": "2026-08-15",
-"topics": []
-},
 "sultanxan222222-sudo/AMEGA": {
 "repo": "sultanxan222222-sudo/AMEGA",
 "stars": 0,
@@ -13768,6 +13759,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-12-23",
+"topics": []
+},
+"Ashref-dev/ps4pkg": {
+"repo": "Ashref-dev/ps4pkg",
+"stars": 0,
+"description": "Turn PS4 .pkg files into folders shadPS4 can play. One command, on macOS.",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-08-15",
 "topics": []
 },
 "bskbsop-rgb/TikTok-PS4": {
@@ -13880,13 +13880,22 @@
 "pushed": "2026-11-24",
 "topics": []
 },
-"LostForge/LostSDK": {
-"repo": "LostForge/LostSDK",
+"thethunderturner/EntitlementDBExtractor": {
+"repo": "thethunderturner/EntitlementDBExtractor",
 "stars": 0,
-"description": "LostSDK is an open-source Rust SDK for Orbis OS (PS4), focused on native homebrew development, performance, memory safety, and modern developer tooling. Built by LostForge.",
-"license": "MIT",
+"description": "EntitlementDBExtractor is a program that extracts data from your entitlement.db file.",
+"license": null,
 "fork": false,
-"pushed": "2026-12-24",
+"pushed": "2026-01-17",
+"topics": []
+},
+"toniigibertt/PS4HOST": {
+"repo": "toniigibertt/PS4HOST",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-10-07",
 "topics": []
 },
 "idntusemodz/PhantomHEN": {
@@ -13898,15 +13907,6 @@
 "pushed": "2026-12-03",
 "topics": []
 },
-"thethunderturner/EntitlementDBExtractor": {
-"repo": "thethunderturner/EntitlementDBExtractor",
-"stars": 0,
-"description": "EntitlementDBExtractor is a program that extracts data from your entitlement.db file.",
-"license": null,
-"fork": false,
-"pushed": "2026-01-17",
-"topics": []
-},
 "shatter9652/nexhen": {
 "repo": "shatter9652/nexhen",
 "stars": 0,
@@ -13914,15 +13914,6 @@
 "license": null,
 "fork": false,
 "pushed": "2026-10-19",
-"topics": []
-},
-"toniigibertt/PS4HOST": {
-"repo": "toniigibertt/PS4HOST",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-10-07",
 "topics": []
 },
 "eduardoahumadaleall-design/Goldhen-13.52-por-sistro": {
@@ -13988,6 +13979,15 @@
 "pushed": "2026-09-28",
 "topics": []
 },
+"LostForge/LostSDK": {
+"repo": "LostForge/LostSDK",
+"stars": 0,
+"description": "LostSDK is an open-source Rust SDK for Orbis OS (PS4), focused on native homebrew development, performance, memory safety, and modern developer tooling. Built by LostForge.",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-24",
+"topics": []
+},
 "shatter9652/goldhen": {
 "repo": "shatter9652/goldhen",
 "stars": 0,
@@ -14033,15 +14033,6 @@
 "pushed": "2026-11-30",
 "topics": []
 },
-"killernos/NEXT-System-Control-Releases": {
-"repo": "killernos/NEXT-System-Control-Releases",
-"stars": 0,
-"description": "Public release packages and release notes for NEXT System Control; no development source.",
-"license": null,
-"fork": false,
-"pushed": "2026-10-28",
-"topics": []
-},
 "hiya1985/ps1-to-ps4": {
 "repo": "hiya1985/ps1-to-ps4",
 "stars": 0,
@@ -14060,6 +14051,15 @@
 "pushed": "2026-10-02",
 "topics": []
 },
+"killernos/NEXT-System-Control-Releases": {
+"repo": "killernos/NEXT-System-Control-Releases",
+"stars": 0,
+"description": "Public release packages and release notes for NEXT System Control; no development source.",
+"license": null,
+"fork": false,
+"pushed": "2026-10-28",
+"topics": []
+},
 "puberty-ux/ola-llm-": {
 "repo": "puberty-ux/ola-llm-",
 "stars": 0,
@@ -14069,15 +14069,6 @@
 "pushed": "2026-12-02",
 "topics": []
 },
-"egorkhlud9-cell/zero-ps4": {
-"repo": "egorkhlud9-cell/zero-ps4",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-12-19",
-"topics": []
-},
 "quovix/port-RMGE01-ps4-from-wii": {
 "repo": "quovix/port-RMGE01-ps4-from-wii",
 "stars": 0,
@@ -14085,6 +14076,15 @@
 "license": "Apache-2.0",
 "fork": false,
 "pushed": "2026-10-16",
+"topics": []
+},
+"egorkhlud9-cell/zero-ps4": {
+"repo": "egorkhlud9-cell/zero-ps4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-19",
 "topics": []
 },
 "sam2616/NexusMount": {
@@ -14105,15 +14105,6 @@
 "pushed": "2026-12-04",
 "topics": []
 },
-"justanormaldev/ps4-homebrew-vagrant": {
-"repo": "justanormaldev/ps4-homebrew-vagrant",
-"stars": 0,
-"description": "A vagrant box for PS4 homebrew execution and development",
-"license": null,
-"fork": false,
-"pushed": "2018-12-25",
-"topics": []
-},
 "sacksso/Sackso_PS4_Browser_Testing": {
 "repo": "sacksso/Sackso_PS4_Browser_Testing",
 "stars": 0,
@@ -14121,6 +14112,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-11-14",
+"topics": []
+},
+"justanormaldev/ps4-homebrew-vagrant": {
+"repo": "justanormaldev/ps4-homebrew-vagrant",
+"stars": 0,
+"description": "A vagrant box for PS4 homebrew execution and development",
+"license": null,
+"fork": false,
+"pushed": "2018-12-25",
 "topics": []
 },
 "shadowrater/tiny-ps4-shell": {
@@ -14213,15 +14213,6 @@
 "pushed": "2026-10-22",
 "topics": []
 },
-"Neyvoris/Ps4-WebApp": {
-"repo": "Neyvoris/Ps4-WebApp",
-"stars": 0,
-"description": "This is un app for using websites",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-24",
-"topics": []
-},
 "PliskinDev/PS4-Orbis_Pkg": {
 "repo": "PliskinDev/PS4-Orbis_Pkg",
 "stars": 0,
@@ -14229,6 +14220,15 @@
 "license": null,
 "fork": false,
 "pushed": "2019-02-15",
+"topics": []
+},
+"Neyvoris/Ps4-WebApp": {
+"repo": "Neyvoris/Ps4-WebApp",
+"stars": 0,
+"description": "This is un app for using websites",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-24",
 "topics": []
 },
 "idrissbouch/Red-IPTV": {
@@ -14258,15 +14258,6 @@
 "pushed": "2026-12-25",
 "topics": []
 },
-"elfAlchemist/ps4-hood-server": {
-"repo": "elfAlchemist/ps4-hood-server",
-"stars": 0,
-"description": "Hood Server for PlayStation 4 provides an API which allows homebrew developers to interact with their jailbroken consoles for several tasks like executing Applications on the PlayStation 4 and managing their Targets via the network during the development process.",
-"license": null,
-"fork": false,
-"pushed": "2025-08-21",
-"topics": []
-},
 "moatazabdelrhafor-etu-coder/btaudio4": {
 "repo": "moatazabdelrhafor-etu-coder/btaudio4",
 "stars": 0,
@@ -14274,6 +14265,15 @@
 "license": "MIT",
 "fork": false,
 "pushed": "2026-12-20",
+"topics": []
+},
+"elfAlchemist/ps4-hood-server": {
+"repo": "elfAlchemist/ps4-hood-server",
+"stars": 0,
+"description": "Hood Server for PlayStation 4 provides an API which allows homebrew developers to interact with their jailbroken consoles for several tasks like executing Applications on the PlayStation 4 and managing their Targets via the network during the development process.",
+"license": null,
+"fork": false,
+"pushed": "2025-08-21",
 "topics": []
 },
 "BlackRa1nFR/ESP8266-PS4Exploit-DOP-V2-": {
@@ -14339,15 +14339,6 @@
 "pushed": "2026-12-26",
 "topics": []
 },
-"g4briel4231/CH2PS4": {
-"repo": "g4briel4231/CH2PS4",
-"stars": 0,
-"description": "A custom song converter for Clone Hero and Phase Shift to Rock Band 4 on PS4, without requiring manual conversion to RB3 CON files.",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-23",
-"topics": []
-},
 "sultanxan222222-sudo/Torent": {
 "repo": "sultanxan222222-sudo/Torent",
 "stars": 0,
@@ -14364,6 +14355,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-11-25",
+"topics": []
+},
+"g4briel4231/CH2PS4": {
+"repo": "g4briel4231/CH2PS4",
+"stars": 0,
+"description": "A custom song converter for Clone Hero and Phase Shift to Rock Band 4 on PS4, without requiring manual conversion to RB3 CON files.",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-23",
 "topics": []
 },
 "NichlasEk/Dark_Messiah_PS4": {
@@ -14384,15 +14384,6 @@
 "pushed": "2026-10-25",
 "topics": []
 },
-"WhiteAnominum/PKG-Explorer": {
-"repo": "WhiteAnominum/PKG-Explorer",
-"stars": 0,
-"description": "Navegador gr\u00e1fico de arquivos .pkg de PS4: veja o conte\u00fado e extraia s\u00f3 o que quiser",
-"license": "GPL-2.0",
-"fork": false,
-"pushed": "2026-11-06",
-"topics": []
-},
 "teesunshine/PS4-MediaVault": {
 "repo": "teesunshine/PS4-MediaVault",
 "stars": 0,
@@ -14400,6 +14391,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-11-05",
+"topics": []
+},
+"WhiteAnominum/PKG-Explorer": {
+"repo": "WhiteAnominum/PKG-Explorer",
+"stars": 0,
+"description": "Navegador gr\u00e1fico de arquivos .pkg de PS4: veja o conte\u00fado e extraia s\u00f3 o que quiser",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-11-06",
 "topics": []
 },
 "ZeldaLinkGanon/nexHEN": {
@@ -14429,15 +14429,6 @@
 "pushed": "2026-12-11",
 "topics": []
 },
-"Vivian1987/android-tv-ps4": {
-"repo": "Vivian1987/android-tv-ps4",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-10-26",
-"topics": []
-},
 "Cruyfford/ARCADIA-Network": {
 "repo": "Cruyfford/ARCADIA-Network",
 "stars": 0,
@@ -14445,6 +14436,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-12-19",
+"topics": []
+},
+"Vivian1987/android-tv-ps4": {
+"repo": "Vivian1987/android-tv-ps4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-10-26",
 "topics": []
 },
 "bigbigrat18/eaglercraft-ps4": {
@@ -14474,15 +14474,6 @@
 "pushed": "2026-12-12",
 "topics": []
 },
-"alox-collab/hulk-x360-ps4": {
-"repo": "alox-collab/hulk-x360-ps4",
-"stars": 0,
-"description": "Standalone Xbox 360 game inspection and compatibility research toolchain for The Incredible Hulk (2008), with ISO/dump management and experimental PS4 feasibility testing.",
-"license": null,
-"fork": false,
-"pushed": "2026-12-20",
-"topics": []
-},
 "magdycarlos00-hub/ST-Injector-HEN": {
 "repo": "magdycarlos00-hub/ST-Injector-HEN",
 "stars": 0,
@@ -14490,6 +14481,15 @@
 "license": "GPL-3.0",
 "fork": false,
 "pushed": "2026-12-24",
+"topics": []
+},
+"alox-collab/hulk-x360-ps4": {
+"repo": "alox-collab/hulk-x360-ps4",
+"stars": 0,
+"description": "Standalone Xbox 360 game inspection and compatibility research toolchain for The Incredible Hulk (2008), with ISO/dump management and experimental PS4 feasibility testing.",
+"license": null,
+"fork": false,
+"pushed": "2026-12-20",
 "topics": []
 },
 "paulorcv/ps4-package-installer-queue": {
@@ -14501,15 +14501,6 @@
 "pushed": "2026-11-08",
 "topics": []
 },
-"free5ty1e/RockBandAutoSongLevelCreator": {
-"repo": "free5ty1e/RockBandAutoSongLevelCreator",
-"stars": 0,
-"description": "Rock Band Auto Song Level Creator - MP3 in, RB3 XBOX CON out",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-19",
-"topics": []
-},
 "Pepe424/bulanci-ps4": {
 "repo": "Pepe424/bulanci-ps4",
 "stars": 0,
@@ -14519,10 +14510,19 @@
 "pushed": "2026-12-26",
 "topics": []
 },
-"enderbabaxd/store": {
-"repo": "enderbabaxd/store",
+"wiber120-cmd/Jogosalsicha": {
+"repo": "wiber120-cmd/Jogosalsicha",
 "stars": 0,
 "description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-23",
+"topics": []
+},
+"free5ty1e/RockBandAutoSongLevelCreator": {
+"repo": "free5ty1e/RockBandAutoSongLevelCreator",
+"stars": 0,
+"description": "Rock Band Auto Song Level Creator - MP3 in, RB3 XBOX CON out",
 "license": "GPL-3.0",
 "fork": false,
 "pushed": "2026-12-19",
@@ -15661,15 +15661,6 @@
 "pushed": "2026-12-26",
 "topics": []
 },
-"Videogamesscz/PlayStation4": {
-"repo": "Videogamesscz/PlayStation4",
-"stars": 1,
-"description": "PlayStation 4",
-"license": null,
-"fork": false,
-"pushed": "2026-12-01",
-"topics": []
-},
 "ayoubnoob543-lab/polpNO-stable-1352": {
 "repo": "ayoubnoob543-lab/polpNO-stable-1352",
 "stars": 1,
@@ -15677,6 +15668,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-09-26",
+"topics": []
+},
+"Videogamesscz/PlayStation4": {
+"repo": "Videogamesscz/PlayStation4",
+"stars": 1,
+"description": "PlayStation 4",
+"license": null,
+"fork": false,
+"pushed": "2026-12-01",
 "topics": []
 },
 "LotuaStation/interactStyle-PS4": {
@@ -15719,15 +15719,6 @@
 "pushed": "2024-05-09",
 "topics": []
 },
-"Neyvoris/steam-remote-play-ps4": {
-"repo": "Neyvoris/steam-remote-play-ps4",
-"stars": 1,
-"description": "Unofficial Steam Remote Play client project for PlayStation 4",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-24",
-"topics": []
-},
 "Matheuskii/gta4-ps4": {
 "repo": "Matheuskii/gta4-ps4",
 "stars": 1,
@@ -15735,6 +15726,15 @@
 "license": "GPL-3.0",
 "fork": false,
 "pushed": "2026-12-10",
+"topics": []
+},
+"Neyvoris/steam-remote-play-ps4": {
+"repo": "Neyvoris/steam-remote-play-ps4",
+"stars": 1,
+"description": "Unofficial Steam Remote Play client project for PlayStation 4",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-24",
 "topics": []
 },
 "kagefortysix/gintamarecomp": {
@@ -15971,15 +15971,6 @@
 "pushed": "2026-11-30",
 "topics": []
 },
-"HoaDepZay/PS4_Setup": {
-"repo": "HoaDepZay/PS4_Setup",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-11-28",
-"topics": []
-},
 "pattyboi/ps4-multiput": {
 "repo": "pattyboi/ps4-multiput",
 "stars": 0,
@@ -15987,6 +15978,15 @@
 "license": "MIT",
 "fork": false,
 "pushed": "2026-09-28",
+"topics": []
+},
+"HoaDepZay/PS4_Setup": {
+"repo": "HoaDepZay/PS4_Setup",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-28",
 "topics": []
 },
 "XPANGWAN/XP-TRANSFER": {
@@ -16142,15 +16142,6 @@
 "pushed": "2026-12-25",
 "topics": []
 },
-"Con-Artist-1/bt-adapter": {
-"repo": "Con-Artist-1/bt-adapter",
-"stars": 0,
-"description": "",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-11-28",
-"topics": []
-},
 "zxoman/moonlight-ps4": {
 "repo": "zxoman/moonlight-ps4",
 "stars": 0,
@@ -16158,6 +16149,15 @@
 "license": "MIT",
 "fork": false,
 "pushed": "2026-10-31",
+"topics": []
+},
+"Con-Artist-1/bt-adapter": {
+"repo": "Con-Artist-1/bt-adapter",
+"stars": 0,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-28",
 "topics": []
 },
 "voronbuildstart/recomp4ps4": {
@@ -16340,15 +16340,6 @@
 "pushed": "2026-11-22",
 "topics": []
 },
-"No-Bloody-Body/PS4-pkg-sender": {
-"repo": "No-Bloody-Body/PS4-pkg-sender",
-"stars": 0,
-"description": "Windows app that lets you send pkgs to your PS4 wirelessly. Super basic and simple. Send to ps5 with this, then install with goldhen",
-"license": null,
-"fork": false,
-"pushed": "2026-11-09",
-"topics": []
-},
 "20091211mn/ps4-github-": {
 "repo": "20091211mn/ps4-github-",
 "stars": 0,
@@ -16356,6 +16347,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-12-15",
+"topics": []
+},
+"No-Bloody-Body/PS4-pkg-sender": {
+"repo": "No-Bloody-Body/PS4-pkg-sender",
+"stars": 0,
+"description": "Windows app that lets you send pkgs to your PS4 wirelessly. Super basic and simple. Send to ps5 with this, then install with goldhen",
+"license": null,
+"fork": false,
+"pushed": "2026-11-09",
 "topics": []
 },
 "bryanphillfn/PSbridge-Releases": {
@@ -16403,15 +16403,6 @@
 "pushed": "2026-12-03",
 "topics": []
 },
-"Warriomr988/PkgBrowser": {
-"repo": "Warriomr988/PkgBrowser",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-10-13",
-"topics": []
-},
 "vkvtomaz/dino-crisis-2-ps4-remaster-ptbr": {
 "repo": "vkvtomaz/dino-crisis-2-ps4-remaster-ptbr",
 "stars": 0,
@@ -16421,13 +16412,13 @@
 "pushed": "2026-11-27",
 "topics": []
 },
-"BlowGuardian/SmackdModLoader-mods": {
-"repo": "BlowGuardian/SmackdModLoader-mods",
+"Warriomr988/PkgBrowser": {
+"repo": "Warriomr988/PkgBrowser",
 "stars": 0,
-"description": "SmackdModLoader auto-synced PS4 mod menu catalog (GTA V, Fortnite, etc.)",
+"description": "",
 "license": null,
 "fork": false,
-"pushed": "2026-12-29",
+"pushed": "2026-10-13",
 "topics": []
 },
 "nick-reis/PPPwn_WRT": {
@@ -16437,6 +16428,15 @@
 "license": null,
 "fork": false,
 "pushed": "2025-11-09",
+"topics": []
+},
+"BlowGuardian/SmackdModLoader-mods": {
+"repo": "BlowGuardian/SmackdModLoader-mods",
+"stars": 0,
+"description": "SmackdModLoader auto-synced PS4 mod menu catalog (GTA V, Fortnite, etc.)",
+"license": null,
+"fork": false,
+"pushed": "2026-12-29",
 "topics": []
 },
 "Beka8975489/MyCusaChange": {
@@ -16466,6 +16466,15 @@
 "pushed": "2026-11-19",
 "topics": []
 },
+"ManIliyam/ps4-disc-ripper": {
+"repo": "ManIliyam/ps4-disc-ripper",
+"stars": 0,
+"description": "",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-10-22",
+"topics": []
+},
 "filezilla-ftp-client-ps3-ps4-config/patch": {
 "repo": "filezilla-ftp-client-ps3-ps4-config/patch",
 "stars": 0,
@@ -16484,15 +16493,6 @@
 "pushed": "2026-11-07",
 "topics": []
 },
-"ManIliyam/ps4-disc-ripper": {
-"repo": "ManIliyam/ps4-disc-ripper",
-"stars": 0,
-"description": "",
-"license": "MIT",
-"fork": false,
-"pushed": "2026-10-22",
-"topics": []
-},
 "INF3CONxR7/Theme_Creator_PS4": {
 "repo": "INF3CONxR7/Theme_Creator_PS4",
 "stars": 0,
@@ -16502,13 +16502,13 @@
 "pushed": "2026-11-25",
 "topics": []
 },
-"fidelmarques/PPPwn_WRT": {
-"repo": "fidelmarques/PPPwn_WRT",
+"FranciscoCV2707/snoot-game-ps4": {
+"repo": "FranciscoCV2707/snoot-game-ps4",
 "stars": 0,
-"description": "",
+"description": "Port no oficial en espa\u00f1ol de Snoot Game para PlayStation 4",
 "license": null,
 "fork": false,
-"pushed": "2025-07-14",
+"pushed": "2026-12-06",
 "topics": []
 },
 "ps4-ftp-client-access-payload-windows/patch": {
@@ -16520,13 +16520,13 @@
 "pushed": "2025-07-04",
 "topics": []
 },
-"FranciscoCV2707/snoot-game-ps4": {
-"repo": "FranciscoCV2707/snoot-game-ps4",
+"fidelmarques/PPPwn_WRT": {
+"repo": "fidelmarques/PPPwn_WRT",
 "stars": 0,
-"description": "Port no oficial en espa\u00f1ol de Snoot Game para PlayStation 4",
+"description": "",
 "license": null,
 "fork": false,
-"pushed": "2026-12-06",
+"pushed": "2025-07-14",
 "topics": []
 },
 "BrTakezo/brtakezo.github.io": {
@@ -16592,15 +16592,6 @@
 "pushed": "2026-11-22",
 "topics": []
 },
-"metisnc/GHClassic-PS4": {
-"repo": "metisnc/GHClassic-PS4",
-"stars": 0,
-"description": "GH Classic (Guitar Hero II recompil\u00e9) sur PS4 jailbreak\u00e9e : 60 fps, guitare Guitar Hero PS3 / GH Classic on jailbroken PS4: 60 fps, GH PS3 guitar",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-11-29",
-"topics": []
-},
 "Beast9265/PS4-EDK2": {
 "repo": "Beast9265/PS4-EDK2",
 "stars": 0,
@@ -16617,6 +16608,15 @@
 "license": "MIT",
 "fork": false,
 "pushed": "2026-12-27",
+"topics": []
+},
+"metisnc/GHClassic-PS4": {
+"repo": "metisnc/GHClassic-PS4",
+"stars": 0,
+"description": "GH Classic (Guitar Hero II recompil\u00e9) sur PS4 jailbreak\u00e9e : 60 fps, guitare Guitar Hero PS3 / GH Classic on jailbroken PS4: 60 fps, GH PS3 guitar",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-11-29",
 "topics": []
 },
 "abdullah2100safaa-a11y/Greol": {
@@ -16700,15 +16700,6 @@
 "pushed": "2026-05-08",
 "topics": []
 },
-"cajaritohh/cajarito": {
-"repo": "cajaritohh/cajarito",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-10-17",
-"topics": []
-},
 "Gar113/GoldHEN_Plugins-kbm": {
 "repo": "Gar113/GoldHEN_Plugins-kbm",
 "stars": 0,
@@ -16716,6 +16707,15 @@
 "license": "GPL-3.0",
 "fork": false,
 "pushed": "2026-10-21",
+"topics": []
+},
+"cajaritohh/cajarito": {
+"repo": "cajaritohh/cajarito",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-10-17",
 "topics": []
 },
 "goph-R/OrbisMozi": {
@@ -16736,15 +16736,6 @@
 "pushed": "2026-12-08",
 "topics": []
 },
-"kiabi-design/Control4Free": {
-"repo": "kiabi-design/Control4Free",
-"stars": 0,
-"description": "Control4Free - PS4 controller from phone/PC",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-17",
-"topics": []
-},
 "LeoGames-SA/vitrina-ps4": {
 "repo": "LeoGames-SA/vitrina-ps4",
 "stars": 0,
@@ -16761,6 +16752,15 @@
 "license": "MIT",
 "fork": false,
 "pushed": "2026-12-19",
+"topics": []
+},
+"kiabi-design/Control4Free": {
+"repo": "kiabi-design/Control4Free",
+"stars": 0,
+"description": "Control4Free - PS4 controller from phone/PC",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-17",
 "topics": []
 },
 "LeonardoLimaMH/PS4-CHEAT-MCP": {
@@ -16790,6 +16790,15 @@
 "pushed": "2026-12-10",
 "topics": []
 },
+"BrTakezo/pkgbrasil": {
+"repo": "BrTakezo/pkgbrasil",
+"stars": 0,
+"description": "PKG Brasil - GoldHen PS4 Jailbreak Payloads",
+"license": null,
+"fork": false,
+"pushed": "2026-11-04",
+"topics": []
+},
 "noilhuicatzin/libresprite-ps4": {
 "repo": "noilhuicatzin/libresprite-ps4",
 "stars": 0,
@@ -16806,15 +16815,6 @@
 "license": null,
 "fork": false,
 "pushed": "2026-11-08",
-"topics": []
-},
-"BrTakezo/pkgbrasil": {
-"repo": "BrTakezo/pkgbrasil",
-"stars": 0,
-"description": "PKG Brasil - GoldHen PS4 Jailbreak Payloads",
-"license": null,
-"fork": false,
-"pushed": "2026-11-04",
 "topics": []
 },
 "kagefortysix/infamous-second-son-id": {
@@ -16979,15 +16979,6 @@
 "pushed": "2026-12-21",
 "topics": []
 },
-"OSAMAxALHARBI/InfamousSecondSon-Arabic": {
-"repo": "OSAMAxALHARBI/InfamousSecondSon-Arabic",
-"stars": 0,
-"description": "Arabic translation of inFAMOUS Second Son for the iss_pc PC port (installer only, no game files)",
-"license": null,
-"fork": false,
-"pushed": "2026-11-01",
-"topics": []
-},
 "MRkil1/pdr6out": {
 "repo": "MRkil1/pdr6out",
 "stars": 0,
@@ -16995,6 +16986,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-08-09",
+"topics": []
+},
+"OSAMAxALHARBI/InfamousSecondSon-Arabic": {
+"repo": "OSAMAxALHARBI/InfamousSecondSon-Arabic",
+"stars": 0,
+"description": "Arabic translation of inFAMOUS Second Son for the iss_pc PC port (installer only, no game files)",
+"license": null,
+"fork": false,
+"pushed": "2026-11-01",
 "topics": []
 },
 "valeriaelenice-eng/android-tv-ps4-fw1400": {
@@ -17013,15 +17013,6 @@
 "license": "NOASSERTION",
 "fork": false,
 "pushed": "2026-12-13",
-"topics": []
-},
-"wiber120-cmd/Jogosalsicha": {
-"repo": "wiber120-cmd/Jogosalsicha",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-12-23",
 "topics": []
 },
 "arshamb2007/nex": {
@@ -17051,15 +17042,6 @@
 "pushed": "2026-12-08",
 "topics": []
 },
-"ksanmsaa14075-byte/pspw-echo": {
-"repo": "ksanmsaa14075-byte/pspw-echo",
-"stars": 0,
-"description": "",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-21",
-"topics": []
-},
 "manuelnoriega13/gsender": {
 "repo": "manuelnoriega13/gsender",
 "stars": 0,
@@ -17067,6 +17049,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-12-01",
+"topics": []
+},
+"ksanmsaa14075-byte/pspw-echo": {
+"repo": "ksanmsaa14075-byte/pspw-echo",
+"stars": 0,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-21",
 "topics": []
 },
 "LJ-ctrl-gif/PS4-THEME-CREATOR": {
@@ -17078,15 +17069,6 @@
 "pushed": "2026-11-22",
 "topics": []
 },
-"emiliag2005c-alt/mouse-ps4": {
-"repo": "emiliag2005c-alt/mouse-ps4",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-11-15",
-"topics": []
-},
 "SedsuGravity/SedsuGravity": {
 "repo": "SedsuGravity/SedsuGravity",
 "stars": 0,
@@ -17094,6 +17076,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-12-27",
+"topics": []
+},
+"emiliag2005c-alt/mouse-ps4": {
+"repo": "emiliag2005c-alt/mouse-ps4",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-11-15",
 "topics": []
 },
 "Innygr/Epic-Tenna-PS4": {
@@ -17105,15 +17096,6 @@
 "pushed": "2026-11-23",
 "topics": []
 },
-"sssssssfhhtgrfeg/Project-Dead": {
-"repo": "sssssssfhhtgrfeg/Project-Dead",
-"stars": 0,
-"description": "1.32 PS4-Pro-Ps5-Pro",
-"license": "MIT",
-"fork": false,
-"pushed": "2026-12-22",
-"topics": []
-},
 "bigbanana23/ps4-patch-kit": {
 "repo": "bigbanana23/ps4-patch-kit",
 "stars": 0,
@@ -17121,6 +17103,15 @@
 "license": "MIT",
 "fork": false,
 "pushed": "2026-12-28",
+"topics": []
+},
+"sssssssfhhtgrfeg/Project-Dead": {
+"repo": "sssssssfhhtgrfeg/Project-Dead",
+"stars": 0,
+"description": "1.32 PS4-Pro-Ps5-Pro",
+"license": "MIT",
+"fork": false,
+"pushed": "2026-12-22",
 "topics": []
 },
 "maroomaroo284-beep/xiso-ps4": {
@@ -17141,15 +17132,6 @@
 "pushed": "2026-12-26",
 "topics": []
 },
-"igi4474/mvmz-ps4": {
-"repo": "igi4474/mvmz-ps4",
-"stars": 0,
-"description": "Plays RPG Maker MV and MZ games on jailbroken PlayStation 4 consoles (GoldHEN)",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-14",
-"topics": []
-},
 "Teslakw/basara4-sumeragi-racikan": {
 "repo": "Teslakw/basara4-sumeragi-racikan",
 "stars": 0,
@@ -17157,6 +17139,15 @@
 "license": "GPL-2.0",
 "fork": false,
 "pushed": "2026-12-22",
+"topics": []
+},
+"igi4474/mvmz-ps4": {
+"repo": "igi4474/mvmz-ps4",
+"stars": 0,
+"description": "Plays RPG Maker MV and MZ games on jailbroken PlayStation 4 consoles (GoldHEN)",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-14",
 "topics": []
 },
 "oyuksekten/savebridge-ps": {
@@ -17249,22 +17240,13 @@
 "pushed": "2026-12-15",
 "topics": []
 },
-"iagamere/light": {
-"repo": "iagamere/light",
+"TheZappster99/rac-rs-ps4-port": {
+"repo": "TheZappster99/rac-rs-ps4-port",
 "stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-11-02",
-"topics": []
-},
-"phreaker56/Vue2.0-fast-mod-by-phreaker56": {
-"repo": "phreaker56/Vue2.0-fast-mod-by-phreaker56",
-"stars": 0,
-"description": "",
+"description": "Stopped experiment: rac-rs (Ratchet & Clank PC port) on a jailbroken PS4. Very unlikely to continue. Nothing disc-derived included.",
 "license": "GPL-3.0",
 "fork": false,
-"pushed": "2026-12-20",
+"pushed": "2026-11-12",
 "topics": []
 },
 "T-Justino/PS4": {
@@ -17276,13 +17258,13 @@
 "pushed": "2026-12-29",
 "topics": []
 },
-"TheZappster99/rac-rs-ps4-port": {
-"repo": "TheZappster99/rac-rs-ps4-port",
+"iagamere/light": {
+"repo": "iagamere/light",
 "stars": 0,
-"description": "Stopped experiment: rac-rs (Ratchet & Clank PC port) on a jailbroken PS4. Very unlikely to continue. Nothing disc-derived included.",
-"license": "GPL-3.0",
+"description": "",
+"license": null,
 "fork": false,
-"pushed": "2026-11-12",
+"pushed": "2026-11-02",
 "topics": []
 },
 "iagamere/tut": {
@@ -17292,6 +17274,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-10-24",
+"topics": []
+},
+"phreaker56/Vue2.0-fast-mod-by-phreaker56": {
+"repo": "phreaker56/Vue2.0-fast-mod-by-phreaker56",
+"stars": 0,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-20",
 "topics": []
 },
 "masterdeeb/KBM-PS4-MRD": {
@@ -17483,15 +17474,6 @@
 "pushed": "2026-02-25",
 "topics": []
 },
-"iagamere/chat": {
-"repo": "iagamere/chat",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-10-30",
-"topics": []
-},
 "ngesa-cloud/optistore-ps5": {
 "repo": "ngesa-cloud/optistore-ps5",
 "stars": 0,
@@ -17501,6 +17483,15 @@
 "pushed": "2026-10-09",
 "topics": []
 },
+"iagamere/chat": {
+"repo": "iagamere/chat",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-10-30",
+"topics": []
+},
 "iagamere/claude": {
 "repo": "iagamere/claude",
 "stars": 0,
@@ -17508,6 +17499,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-10-31",
+"topics": []
+},
+"enderbabaxd/store": {
+"repo": "enderbabaxd/store",
+"stars": 0,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-19",
 "topics": []
 },
 "iagamere/zakii": {
@@ -17618,15 +17618,6 @@
 "pushed": "2025-07-14",
 "topics": []
 },
-"kakashidesolty/xploid-ps4-2.1": {
-"repo": "kakashidesolty/xploid-ps4-2.1",
-"stars": 0,
-"description": "",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-08-28",
-"topics": []
-},
 "ori00fit-tech/PS4Wine": {
 "repo": "ori00fit-tech/PS4Wine",
 "stars": 0,
@@ -17634,6 +17625,15 @@
 "license": "LGPL-2.1",
 "fork": false,
 "pushed": "2026-11-20",
+"topics": []
+},
+"kakashidesolty/xploid-ps4-2.1": {
+"repo": "kakashidesolty/xploid-ps4-2.1",
+"stars": 0,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-08-28",
 "topics": []
 },
 "Vivian1987/WinePS4": {
@@ -17789,15 +17789,6 @@
 "pushed": "2026-11-29",
 "topics": []
 },
-"phreaker56/phreaker56-Vuefast": {
-"repo": "phreaker56/phreaker56-Vuefast",
-"stars": 0,
-"description": "",
-"license": "GPL-3.0",
-"fork": false,
-"pushed": "2026-12-19",
-"topics": []
-},
 "rezaadi0105/vue-after-free": {
 "repo": "rezaadi0105/vue-after-free",
 "stars": 0,
@@ -17805,6 +17796,15 @@
 "license": "GPL-3.0",
 "fork": false,
 "pushed": "2026-11-22",
+"topics": []
+},
+"phreaker56/phreaker56-Vuefast": {
+"repo": "phreaker56/phreaker56-Vuefast",
+"stars": 0,
+"description": "",
+"license": "GPL-3.0",
+"fork": false,
+"pushed": "2026-12-19",
 "topics": []
 },
 "GFOXSH/tlg_pc": {
@@ -17816,15 +17816,6 @@
 "pushed": "2026-11-19",
 "topics": []
 },
-"farham39/gguf_ps4-2": {
-"repo": "farham39/gguf_ps4-2",
-"stars": 0,
-"description": "",
-"license": null,
-"fork": false,
-"pushed": "2026-12-18",
-"topics": []
-},
 "CrownParkComputing/wipeout-omega-recomp": {
 "repo": "CrownParkComputing/wipeout-omega-recomp",
 "stars": 0,
@@ -17832,6 +17823,15 @@
 "license": "GPL-2.0",
 "fork": false,
 "pushed": "2026-11-17",
+"topics": []
+},
+"farham39/gguf_ps4-2": {
+"repo": "farham39/gguf_ps4-2",
+"stars": 0,
+"description": "",
+"license": null,
+"fork": false,
+"pushed": "2026-12-18",
 "topics": []
 },
 "imannajjari/garlic-llm-coding": {
@@ -17915,15 +17915,6 @@
 "pushed": "2026-11-30",
 "topics": []
 },
-"WadeVeyenath/ShadowOfTheColossus-PC": {
-"repo": "WadeVeyenath/ShadowOfTheColossus-PC",
-"stars": 0,
-"description": "",
-"license": "GPL-2.0",
-"fork": false,
-"pushed": "2026-12-27",
-"topics": []
-},
 "NoelVossinel/ShadowOfTheColossus-PC": {
 "repo": "NoelVossinel/ShadowOfTheColossus-PC",
 "stars": 0,
@@ -17931,6 +17922,15 @@
 "license": "GPL-2.0",
 "fork": false,
 "pushed": "2026-12-24",
+"topics": []
+},
+"WadeVeyenath/ShadowOfTheColossus-PC": {
+"repo": "WadeVeyenath/ShadowOfTheColossus-PC",
+"stars": 0,
+"description": "",
+"license": "GPL-2.0",
+"fork": false,
+"pushed": "2026-12-27",
 "topics": []
 },
 "kbenginer/ShadowOfTheColossus-PC": {
@@ -17996,15 +17996,6 @@
 "pushed": "2026-12-13",
 "topics": []
 },
-"C-Price-Tech/ps5-homebrew-directory": {
-"repo": "C-Price-Tech/ps5-homebrew-directory",
-"stars": 0,
-"description": "Directory of open-source PS5 homebrew, mods, emulators, ports, and documentation links. https://ps5-homebrew-directory.c-price-tech.workers.dev/",
-"license": null,
-"fork": false,
-"pushed": "2026-12-28",
-"topics": []
-},
 "ballerleodennis/PS5-OS-FOR-PS4-OS": {
 "repo": "ballerleodennis/PS5-OS-FOR-PS4-OS",
 "stars": 0,
@@ -18012,6 +18003,15 @@
 "license": null,
 "fork": false,
 "pushed": "2026-11-20",
+"topics": []
+},
+"C-Price-Tech/ps5-homebrew-directory": {
+"repo": "C-Price-Tech/ps5-homebrew-directory",
+"stars": 0,
+"description": "Directory of open-source PS5 homebrew, mods, emulators, ports, and documentation links. https://ps5-homebrew-directory.c-price-tech.workers.dev/",
+"license": null,
+"fork": false,
+"pushed": "2026-12-28",
 "topics": []
 },
 "Samuel-Ku/ps4-uk-stream": {

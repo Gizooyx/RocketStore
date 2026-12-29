@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-29T10:50Z",
+ "generated": "2026-12-29T11:44Z",
  "apps": [
   {
    "repo": "phantomptr/ps5upload",
-   "stars": 2171,
+   "stars": 2172,
    "description": "Send games, apps and homebrew to a jailbroken PS5, and manage the console from your computer, phone or browser.",
    "license": "GPL-3.0",
    "fork": false,
@@ -320,7 +320,7 @@
   },
   {
    "repo": "ChiricoG/OneFamily",
-   "stars": 258,
+   "stars": 259,
    "description": "OneFamily is a high-performance background daemon for jailbroken PlayStation 4 consoles running GoldHEN that allows unsupported USB controller compatibility,",
    "license": "MIT",
    "fork": false,
@@ -1353,7 +1353,7 @@
   },
   {
    "repo": "phantomptr/ps4upload",
-   "stars": 40,
+   "stars": 41,
    "description": "Send games, apps and homebrew to a jailbroken PS4, and manage the console from your computer, phone or browser.",
    "license": "GPL-3.0",
    "fork": false,
@@ -1399,7 +1399,7 @@
   },
   {
    "repo": "phantomptr/ps4upload",
-   "stars": 40,
+   "stars": 41,
    "description": "Send games, apps and homebrew to a jailbroken PS4, and manage the console from your computer, phone or browser.",
    "license": "GPL-3.0",
    "fork": false,
@@ -1859,7 +1859,7 @@
    "description": "",
    "license": "GPL-3.0",
    "fork": false,
-   "pushed": "2026-12-28",
+   "pushed": "2026-12-29",
    "topics": [],
    "title_id": "FRJA00002",
    "name": "Forja SX2",
@@ -3013,15 +3013,15 @@
    ],
    "title_id": "RCKT00001",
    "name": "RocketStore",
-   "release": "v0.6.0",
+   "release": "v0.6.1",
    "published": "2026-12-29",
    "pkg": {
-    "url": "https://github.com/Gizooyx/RocketStore/releases/download/v0.6.0/IV0000-RCKT00001_00-ROCKETSTORE00000.pkg",
+    "url": "https://github.com/Gizooyx/RocketStore/releases/download/v0.6.1/IV0000-RCKT00001_00-ROCKETSTORE00000.pkg",
     "name": "IV0000-RCKT00001_00-ROCKETSTORE00000.pkg",
     "size": 13959168,
     "content_id": "IV0000-RCKT00001_00-ROCKETSTORE00000",
-    "app_ver": "00.60",
-    "version": "00.60",
+    "app_ver": "00.61",
+    "version": "00.61",
     "title": "RocketStore",
     "category": "gd"
    },
@@ -3527,7 +3527,7 @@
   },
   {
    "repo": "Salru13/JKIV",
-   "stars": 17,
+   "stars": 18,
    "description": "GTA IV and Vice City Nextgen on PS4: launcher, Wine runtime, native DXVK. Up to 60 FPS. Bring your own game.",
    "license": "NOASSERTION",
    "fork": false,
@@ -4021,39 +4021,6 @@
    ]
   },
   {
-   "repo": "DJTOMATO/GarlicDiffusion",
-   "stars": 7,
-   "description": "Stable Diffusion 1.5, SDXL, and 1080p AI upscaling running on a PS4 GPU. Offline.",
-   "license": "GPL-3.0",
-   "fork": false,
-   "pushed": "2026-11-27",
-   "topics": [
-    "playstation-4",
-    "ps4",
-    "ps4-homebrew",
-    "sdxl",
-    "stable-diffusion"
-   ],
-   "title_id": "PSAI00003",
-   "name": "GarlicDiffusion",
-   "release": "v1.17",
-   "published": "2026-11-27",
-   "pkg": {
-    "url": "https://github.com/DJTOMATO/GarlicDiffusion/releases/download/v1.17/Garlic-Diffusion.pkg",
-    "name": "Garlic-Diffusion.pkg",
-    "size": 7667712,
-    "content_id": "IV0000-PSAI00003_00-PS4LOCALAIDIFF03",
-    "app_ver": "01.17",
-    "version": "01.17",
-    "title": "GarlicDiffusion",
-    "category": "gd"
-   },
-   "category": null,
-   "status": "unverified",
-   "hidden": true,
-   "alternatives": []
-  },
-  {
    "repo": "PortIS4/PortIS-Store",
    "stars": 7,
    "description": "A homebrew store featuring game ports, emulators, apps, and other stores; it is currently under development, so don't expect too much.",
@@ -4080,6 +4047,39 @@
     "app_ver": "0.4.1",
     "version": "0.4.1",
     "title": "PortIS Store",
+    "category": "gd"
+   },
+   "category": null,
+   "status": "unverified",
+   "hidden": true,
+   "alternatives": []
+  },
+  {
+   "repo": "DJTOMATO/GarlicDiffusion",
+   "stars": 7,
+   "description": "Stable Diffusion 1.5, SDXL, and 1080p AI upscaling running on a PS4 GPU. Offline.",
+   "license": "GPL-3.0",
+   "fork": false,
+   "pushed": "2026-11-27",
+   "topics": [
+    "playstation-4",
+    "ps4",
+    "ps4-homebrew",
+    "sdxl",
+    "stable-diffusion"
+   ],
+   "title_id": "PSAI00003",
+   "name": "GarlicDiffusion",
+   "release": "v1.17",
+   "published": "2026-11-27",
+   "pkg": {
+    "url": "https://github.com/DJTOMATO/GarlicDiffusion/releases/download/v1.17/Garlic-Diffusion.pkg",
+    "name": "Garlic-Diffusion.pkg",
+    "size": 7667712,
+    "content_id": "IV0000-PSAI00003_00-PS4LOCALAIDIFF03",
+    "app_ver": "01.17",
+    "version": "01.17",
+    "title": "GarlicDiffusion",
     "category": "gd"
    },
    "category": null,
@@ -7246,33 +7246,6 @@
    "alternatives": []
   },
   {
-   "repo": "g0ump45/OpenTS-PS4",
-   "stars": 1,
-   "description": "PS4 port of OpenTS-A for Tiberian Sun and Firestorm, maintained by GEARS0FUMP45.",
-   "license": "NOASSERTION",
-   "fork": false,
-   "pushed": "2026-12-27",
-   "topics": [],
-   "title_id": "OTPS40024",
-   "name": "OpenTS-PS4 (C&C TS & FS)",
-   "release": "v1.3",
-   "published": "2026-12-27",
-   "pkg": {
-    "url": "https://github.com/g0ump45/OpenTS-PS4/releases/download/v1.3/OpenTS-PS4-v1.3.pkg",
-    "name": "OpenTS-PS4-v1.3.pkg",
-    "size": 14024704,
-    "content_id": "IV0000-OTPS40024_00-OPENTSPS4ENGN058",
-    "app_ver": "01.30",
-    "version": "01.30",
-    "title": "OpenTS-PS4 (C&C TS & FS)",
-    "category": "gd"
-   },
-   "category": null,
-   "status": "unverified",
-   "hidden": true,
-   "alternatives": []
-  },
-  {
    "repo": "hamzaaichaoui8/gch",
    "stars": 1,
    "description": "",
@@ -7292,6 +7265,33 @@
     "app_ver": "02.04",
     "version": "01.00",
     "title": "PS4-Xplorer 2.0",
+    "category": "gd"
+   },
+   "category": null,
+   "status": "unverified",
+   "hidden": true,
+   "alternatives": []
+  },
+  {
+   "repo": "g0ump45/OpenTS-PS4",
+   "stars": 1,
+   "description": "PS4 port of OpenTS-A for Tiberian Sun and Firestorm, maintained by GEARS0FUMP45.",
+   "license": "NOASSERTION",
+   "fork": false,
+   "pushed": "2026-12-27",
+   "topics": [],
+   "title_id": "OTPS40024",
+   "name": "OpenTS-PS4 (C&C TS & FS)",
+   "release": "v1.3",
+   "published": "2026-12-27",
+   "pkg": {
+    "url": "https://github.com/g0ump45/OpenTS-PS4/releases/download/v1.3/OpenTS-PS4-v1.3.pkg",
+    "name": "OpenTS-PS4-v1.3.pkg",
+    "size": 14024704,
+    "content_id": "IV0000-OTPS40024_00-OPENTSPS4ENGN058",
+    "app_ver": "01.30",
+    "version": "01.30",
+    "title": "OpenTS-PS4 (C&C TS & FS)",
     "category": "gd"
    },
    "category": null,
@@ -7841,40 +7841,6 @@
    "alternatives": []
   },
   {
-   "repo": "PapaGeekLab/TestGPU-Orbis",
-   "stars": 0,
-   "description": "Banc d'essai Vulkan (Mesa RADV) pour homebrews sur PS4 jailbreakée (GoldHEN) : vérifie la puce graphique et mesure chaque image. Aucun logiciel Sony fourni.",
-   "license": "GPL-3.0",
-   "fork": false,
-   "pushed": "2026-12-23",
-   "topics": [
-    "goldhen",
-    "gpu-benchmark",
-    "mesa",
-    "openorbis",
-    "ps4-homebrew",
-    "vulkan"
-   ],
-   "title_id": "GPUT00001",
-   "name": "PS4 GPU Test",
-   "release": "v01.02",
-   "published": "2026-12-23",
-   "pkg": {
-    "url": "https://github.com/PapaGeekLab/TestGPU-Orbis/releases/download/v01.02/TestGPU-v01.02.pkg",
-    "name": "TestGPU-v01.02.pkg",
-    "size": 25821184,
-    "content_id": "IV0000-GPUT00001_00-TESTGPU000000000",
-    "app_ver": "01.02",
-    "version": "01.02",
-    "title": "PS4 GPU Test",
-    "category": "gd"
-   },
-   "category": null,
-   "status": "unverified",
-   "hidden": true,
-   "alternatives": []
-  },
-  {
    "repo": "JoKeR-707/ps4guard",
    "stars": 0,
    "description": "Self-hosted parental control daemon, mobile PWA dashboard, and zero-PC GoldHEN companion installer for jailbroken PS4 consoles.",
@@ -7941,6 +7907,40 @@
    "alternatives": []
   },
   {
+   "repo": "PapaGeekLab/TestGPU-Orbis",
+   "stars": 0,
+   "description": "Banc d'essai Vulkan (Mesa RADV) pour homebrews sur PS4 jailbreakée (GoldHEN) : vérifie la puce graphique et mesure chaque image. Aucun logiciel Sony fourni.",
+   "license": "GPL-3.0",
+   "fork": false,
+   "pushed": "2026-12-23",
+   "topics": [
+    "goldhen",
+    "gpu-benchmark",
+    "mesa",
+    "openorbis",
+    "ps4-homebrew",
+    "vulkan"
+   ],
+   "title_id": "GPUT00001",
+   "name": "PS4 GPU Test",
+   "release": "v01.02",
+   "published": "2026-12-23",
+   "pkg": {
+    "url": "https://github.com/PapaGeekLab/TestGPU-Orbis/releases/download/v01.02/TestGPU-v01.02.pkg",
+    "name": "TestGPU-v01.02.pkg",
+    "size": 25821184,
+    "content_id": "IV0000-GPUT00001_00-TESTGPU000000000",
+    "app_ver": "01.02",
+    "version": "01.02",
+    "title": "PS4 GPU Test",
+    "category": "gd"
+   },
+   "category": null,
+   "status": "unverified",
+   "hidden": true,
+   "alternatives": []
+  },
+  {
    "repo": "PapaGeekLab/GPUScreen-Orbis",
    "stars": 0,
    "description": "Émulateur Super Nintendo (Snes9x) pour homebrew PS4 : l'image est agrandie et filtrée par la puce graphique (Vulkan, Mesa RADV), 4 filtres dont CRT. Gratuit, non commercial, aucun jeu fourni.",
@@ -7968,39 +7968,6 @@
     "app_ver": "01.00",
     "version": "01.00",
     "title": "GPU Screen SNES",
-    "category": "gd"
-   },
-   "category": null,
-   "status": "unverified",
-   "hidden": true,
-   "alternatives": []
-  },
-  {
-   "repo": "PapaGeekLab/Comando-Orbis",
-   "stars": 0,
-   "description": "Télécommande réseau pour homebrews sur PS4 (GoldHEN) : installer et lancer ses propres paquets depuis le PC. Réseau de la maison seulement.",
-   "license": "MIT",
-   "fork": false,
-   "pushed": "2026-12-26",
-   "topics": [
-    "goldhen",
-    "openorbis",
-    "powershell",
-    "ps4-homebrew",
-    "remote-control"
-   ],
-   "title_id": "CMND00001",
-   "name": "Comando PS4",
-   "release": "v01.03",
-   "published": "2026-12-26",
-   "pkg": {
-    "url": "https://github.com/PapaGeekLab/Comando-Orbis/releases/download/v01.03/Comando-v01.03.pkg",
-    "name": "Comando-v01.03.pkg",
-    "size": 6619136,
-    "content_id": "IV0000-CMND00001_00-COMANDOPS4000000",
-    "app_ver": "01.03",
-    "version": "01.03",
-    "title": "Comando PS4",
     "category": "gd"
    },
    "category": null,
@@ -8279,6 +8246,39 @@
    "alternatives": []
   },
   {
+   "repo": "PapaGeekLab/Comando-Orbis",
+   "stars": 0,
+   "description": "Télécommande réseau pour homebrews sur PS4 (GoldHEN) : installer et lancer ses propres paquets depuis le PC. Réseau de la maison seulement.",
+   "license": "MIT",
+   "fork": false,
+   "pushed": "2026-12-26",
+   "topics": [
+    "goldhen",
+    "openorbis",
+    "powershell",
+    "ps4-homebrew",
+    "remote-control"
+   ],
+   "title_id": "CMND00001",
+   "name": "Comando PS4",
+   "release": "v01.03",
+   "published": "2026-12-26",
+   "pkg": {
+    "url": "https://github.com/PapaGeekLab/Comando-Orbis/releases/download/v01.03/Comando-v01.03.pkg",
+    "name": "Comando-v01.03.pkg",
+    "size": 6619136,
+    "content_id": "IV0000-CMND00001_00-COMANDOPS4000000",
+    "app_ver": "01.03",
+    "version": "01.03",
+    "title": "Comando PS4",
+    "category": "gd"
+   },
+   "category": null,
+   "status": "unverified",
+   "hidden": true,
+   "alternatives": []
+  },
+  {
    "repo": "Senceract/Torbinal",
    "stars": 0,
    "description": "A real terminal for your jailbroken PS4. Free.",
@@ -8363,12 +8363,12 @@
    ],
    "title_id": "AJHY00001",
    "name": "AJBlox <PS4>",
-   "release": "v04.00-AJ-REVISION-37",
+   "release": "v04.00-AJ-REVISION-38",
    "published": "2026-12-29",
    "pkg": {
-    "url": "https://github.com/AJfiles/AJBlox-PS4-Jailbreak/releases/download/v04.00-AJ-REVISION-37/AJHY00001-AJBlox-v04.00-AJ-REVISION-37.pkg",
-    "name": "AJHY00001-AJBlox-v04.00-AJ-REVISION-37.pkg",
-    "size": 39518208,
+    "url": "https://github.com/AJfiles/AJBlox-PS4-Jailbreak/releases/download/v04.00-AJ-REVISION-38/AJHY00001-AJBlox-v04.00-AJ-REVISION-38.pkg",
+    "name": "AJHY00001-AJBlox-v04.00-AJ-REVISION-38.pkg",
+    "size": 39583744,
     "content_id": "IV0000-AJHY00001_00-PS4HYDROIDROBLOX",
     "app_ver": "04.00",
     "version": "04.00",
