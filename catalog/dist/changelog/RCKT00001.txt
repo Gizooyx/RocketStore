@@ -1,1 +1,1 @@
-Large apps now install completely: RocketStore waits until the system has finished writing the app before it cleans up.
+New Cancel button for running downloads and installs. Themes install as add-on content, and a stuck install now stops with a clear message.
