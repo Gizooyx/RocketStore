@@ -62,7 +62,7 @@ Every app in the catalog belongs to its developers; RocketStore only links to th
 <p align="center"><i>Start: the rocket launches and bursts into the catalog's app icons</i></p>
 
 <p align="center"><img src="docs/screenshots/discover.jpg" alt="Discover" width="900"></p>
-<p align="center"><i>Discover: latest release, recently updated, most starred and a row per category</i></p>
+<p align="center"><i>Discover: latest release, updates for your installed apps, recently updated and a row per category</i></p>
 
 <p align="center"><img src="docs/screenshots/apps.jpg" alt="Apps" width="900"></p>
 <p align="center"><i>Apps: the whole catalog with category filter, search and details</i></p>
