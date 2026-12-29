@@ -120,8 +120,8 @@ cd app
 make GITHUB_REPO=Gizooyx/RocketStore
 ```
 
-The version is set once, as `APP_VERSION` in `app/Makefile`. `tools/release.sh` builds the
-package and publishes it as a GitHub release, which installed stores then offer as an update.
+The version is set once, as `APP_VERSION` in `app/Makefile`. A new version published as a
+GitHub release is offered as an update by installed stores.
 
 To test against a local copy of the catalog, run `tools/devserver.py` and put
 `http://<computer-ip>:8787` into `/data/rocketstore/source.txt` on the PS4.

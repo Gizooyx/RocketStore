@@ -16,3 +16,4 @@ __pycache__/
 # review lists and store comparisons stay local
 catalog/review*
 catalog/pkgzone-missing.json
+tools/release.sh
