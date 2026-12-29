@@ -22,6 +22,11 @@ UA = "RocketStore-catalog (PS4 homebrew index)"
 QUERIES = ["topic:ps4-homebrew", "topic:goldhen", "topic:ps4 homebrew", "topic:openorbis",
            "topic:ps4-pkg", "topic:ps4-app", "ps4 homebrew pkg in:readme,description",
            "ps4 pkg goldhen in:readme,description"]
+def is_theme(repo, pkg):
+    """Home screen themes are additional content ("ac") and often carry a game title ID."""
+    text = " ".join([repo, pkg.get("title") or "", pkg.get("content_id") or "", pkg.get("name") or ""]).lower()
+    return pkg.get("category") == "ac" and "theme" in text
+
 GAME_ID = re.compile(r"^(CUSA|PCSA|PCSE|PLAS|PCAS|PCJS|SLUS|SLES|SCES|SCUS|SLPM|SLPS|SCPS|SCAJ|SLKA|NPUB|NPEB|BLUS|BLES|BCUS|BCES|PPSA)\d")
 DELAY = float(os.environ.get("ROCKETSTORE_DELAY", "1.0"))
 
@@ -227,7 +232,7 @@ def main():
             e = {**meta, "title_id": tid, "name": p.get("title") or name.split("/")[1],
                  "release": rel["tag"], "published": rel["published"], "pkg": p,
                  "category": manual.get(name, {}).get("category")}
-            if not tid or GAME_ID.match(tid):
+            if not tid or (GAME_ID.match(tid) and not is_theme(name, p)):
                 review.append({**e, "reason": "game title ID" if tid else "no valid title ID"})
             else:
                 found.append(e)

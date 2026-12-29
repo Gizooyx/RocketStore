@@ -46,7 +46,7 @@ def main():
             e = {**meta, "title_id": tid, "name": p.get("title") or name.split("/")[1],
                  "release": c["tag"], "published": c.get("published", ""), "pkg": p,
                  "category": manual.get(name, {}).get("category")}
-            if not tid or d.GAME_ID.match(tid):
+            if not tid or (d.GAME_ID.match(tid) and not d.is_theme(name, p)):
                 review.append({**e, "reason": "game title ID" if tid else "no valid title ID"})
             else:
                 found.append(e)

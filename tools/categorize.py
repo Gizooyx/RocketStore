@@ -27,6 +27,8 @@ def main():
     for a in apps:
         tid = a["title_id"]
         text = " ".join([a.get("name") or "", hand.get(tid) or "", a.get("description") or "", " ".join(a.get("topics") or [])]).lower()
+        if (a.get("pkg") or {}).get("category") == "ac" and "theme" in (a["repo"] + " " + text).lower():
+            text += " home screen theme"
         cat = over.get(tid) or next(c for c, rx in RULES if re.search(rx, text))
         out[tid] = cat
         count[cat] = count.get(cat, 0) + 1
