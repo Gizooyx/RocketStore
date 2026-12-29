@@ -334,7 +334,7 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
     dp.param.user_id = user_id;
     dp.param.entitlement_type = 5;
     dp.param.id = cid;
-    dp.param.package_type = is_app ? "PS4GD" : "";
+    dp.param.package_type = is_app ? "PS4GD" : "PS4AC"; /* app, or additional content such as a theme */
     dp.param.package_sub_type = "";
     /* stat() reports wrong sizes here (its struct layout differs on the PS4), so the size is measured with fseeko */
     unsigned long pkg_size = 0;
@@ -382,6 +382,8 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
     if ((ret = sceBgftServiceDownloadStartTask(task)) != 0) goto fail;
     plat_log("install: started");
     pthread_mutex_unlock(&inst_mu);
+    unsigned long last_moved = 0;
+    double moved_at = plat_now();
     for (;;) {
         struct bgft_task_progress pr;
         memset(&pr, 0, sizeof pr);
@@ -391,6 +393,13 @@ int plat_install_pkg(const char* pkg, const char* name, progress_fn cb, void* us
                                job_say(SAY_ERR, "installer error 0x%08X", (unsigned)ret); break; }
         if (cb && pr.length) cb(user, pr.transferred, pr.length);
         if (pr.length && pr.transferred >= pr.length) break;
+        if (pr.transferred != last_moved) { last_moved = pr.transferred; moved_at = plat_now(); }
+        else if (plat_now() - moved_at > 90) {
+            plat_log("install: no progress for 90 s at %lu of %lu", pr.transferred, pr.length);
+            job_say(SAY_ERR, "the installer made no progress");
+            ret = -1;
+            break;
+        }
         sceKernelUsleep(100000);
     }
     if (ret == 0 && !is_app) {
