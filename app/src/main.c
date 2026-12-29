@@ -596,7 +596,7 @@ int main(void) {
             double b0 = plat_now();
             draw_boot();
             double gap = b0 - last_boot_frame, took = plat_now() - b0;
-            if (last_boot_frame > 0 && (gap > 0.05 || took > 0.05))
+            if (last_boot_frame > 0 && (gap > 0.025 || took > 0.025))
                 plat_log("boot: slow frame at %.2f s (gap %.0f ms, draw %.0f ms)", b0 - boot_t0, gap * 1000, took * 1000);
             last_boot_frame = b0;
             continue;
