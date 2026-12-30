@@ -1,0 +1,1 @@
+New interface with side menu, Recordings, Storage and Settings screens. Records games, home screen and system apps with all sound.

@@ -1,0 +1,1 @@
+Full Spanish language support.

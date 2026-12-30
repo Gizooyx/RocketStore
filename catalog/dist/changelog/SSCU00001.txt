@@ -1,0 +1,1 @@
+Legacy cleanup: removes old bundled default catalog leftovers (pkgzone-homebrew.json) from active/disabled on startup. Generic clean build, no default catalog, add catalogs via Catalogs > Add catalog. SHA-256: ff85ece504ed416c811743a9428021d788a917374fc04da10ae12433f9b1dfc7

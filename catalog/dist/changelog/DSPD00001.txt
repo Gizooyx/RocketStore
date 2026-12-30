@@ -1,0 +1,1 @@
+Use PS3 controllers on a PS4 running GoldHEN.  •  ds3-ps4.elf: the program. Copy it to /data/payloads/  •  ds3-ps4-app.pkg: optional Controllers app. Copy it to /data/pkg/ and install it  •  Bluetooth only works on firmware 12.02. USB has only been tried on 12.02.  •  See "Install" in the README for the full steps.

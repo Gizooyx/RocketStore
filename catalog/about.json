@@ -338,5 +338,15 @@
 "Y4ll/-ps4-theme-maker": "Crea temas de PS4 (estaticos y animados) desde tu propia foto, GIF o video. El generador corre en GitHub Actions; no necesitas PC.",
 "F1R3xS1NN3R/royknox-dubsep-theme": "",
 "ferreira179/ferreira-theme-store": "",
-"F1R3xS1NN3R/StarWars-Dynamic-Ps4-Theme": ""
+"F1R3xS1NN3R/StarWars-Dynamic-Ps4-Theme": "",
+"CatalystMonish/ps4-pad-tester": "PC and phone gamepad testers can only see a DualShock 4 through Bluetooth or USB drivers on another device. PS4 Pad Tester reads the controller through the PS4's own pad library, so you see exactly what games on your console see.",
+"BigmanModz420/BigmanModz-Cheat-Studio": "Cheat Studio is a PS4 app (a PKG) that lets you find and make your own cheats using only your PS4 and your controller. It saves them as GoldHEN cheat files, so you can turn them on from the GoldHEN cheat menu like any other cheat.",
+"Viratrajput01/zynex-screen-recorder": "Restart the PS4 when updating. Stop recording before powering off.",
+"millerdrew/couch-studio": "A four-track recorder and guitar amp for a jailbroken PS4, played and controlled from the couch. Plug in a guitar with a Rocksmith Real Tone cable, or sing into a USB microphone, and layer up a song with a DualShock 4.",
+"BlowGuardian/SmackdLibrary": "Native PS4 C++17 / OpenOrbis FPKG catalog browser, downloader, BGFT installer, GoldHEN patch/mod manager, and cheat repository client (TITLEID: SMKD00001, CONTENTID: IV0000-SMKD0000100-SMACKDLIBRARY000, target firmware 9.00–11.00).",
+"foxtrotdev/secret-stash-archive": "Secret Stash is a discontinued PS4 homebrew app by ThaMrX (catalog browser/installer for GoldHEN). The original releases are no longer available; this repository keeps the last known PKG (00.13) as an archival mirror.",
+"kkaixzz/as5-launcher": "AS5 is a console home screen homebrew for jailbroken PS4 consoles: a warm start-up sequence, a \"Who's playing this AS5?\" account screen, a home screen built around your real installed games, a Control Center, full settings, original sounds and music, and accounts that keep their own settings, recently played list and playtime.",
+"Yanay-Sella/ps3-ps4-controller-map": "Use an original PS3 controller (DualShock 3) on a PS4 running GoldHEN. One small background program, and an app to see and set up the controllers.",
+"izixzs232323/libraryzi-catalog": "﻿# LibraryZi — Public Static Catalog, OTA Feed & Releases",
+"foxtrotdev/secret-stash-catalogs-updater": "SSCU is a PS4 homebrew app for Secret Stash. It starts with no bundled catalog; you add your own catalogs in Catalogs > Add catalog, and SSCU keeps them updated from the configured manifest and your custom sources. It can also follow a remote bootstrap pointer if the project hosting ever moves."
 }

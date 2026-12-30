@@ -1,1 +1,1 @@
-Support IPv6 (new p2f-lib) by @murilopereirame in #8  •  Install a .pkg while it downloads by @murilopereirame in #9  •  New look: list with covers and a details panel by @murilopereirame in #10  •  Full Changelog : v1.05...v1.06
+Choose what to do when the queue is finished by @murilopereirame in #11  •  Fix a crash in the streamed install, and retry a proxy's 404 by @murilopereirame in #12  •  Choose a mount of the server by @murilopereirame in #13  •  Full Changelog : v1.06...v1.07
