@@ -348,5 +348,10 @@
 "kkaixzz/as5-launcher": "AS5 is a console home screen homebrew for jailbroken PS4 consoles: a warm start-up sequence, a \"Who's playing this AS5?\" account screen, a home screen built around your real installed games, a Control Center, full settings, original sounds and music, and accounts that keep their own settings, recently played list and playtime.",
 "Yanay-Sella/ps3-ps4-controller-map": "Use an original PS3 controller (DualShock 3) on a PS4 running GoldHEN. One small background program, and an app to see and set up the controllers.",
 "izixzs232323/libraryzi-catalog": "﻿# LibraryZi — Public Static Catalog, OTA Feed & Releases",
-"foxtrotdev/secret-stash-catalogs-updater": "SSCU is a PS4 homebrew app for Secret Stash. It starts with no bundled catalog; you add your own catalogs in Catalogs > Add catalog, and SSCU keeps them updated from the configured manifest and your custom sources. It can also follow a remote bootstrap pointer if the project hosting ever moves."
+"foxtrotdev/secret-stash-catalogs-updater": "SSCU is a PS4 homebrew app for Secret Stash. It starts with no bundled catalog; you add your own catalogs in Catalogs > Add catalog, and SSCU keeps them updated from the configured manifest and your custom sources. It can also follow a remote bootstrap pointer if the project hosting ever moves.",
+"ferrets6/FC26-PS4-SquadUpdater": "Update your EA FC 26 or FC 27 PS4 squads with the latest EA data — no need to relaunch the game.",
+"MrWallio/Core-PS": "This repository does NOT include Fortnite, a backend or a gameserver. Those are separate projects: Core V2, Core-Backend and Core-Launcher, which runs both on your PC.",
+"blgtsc1/zonafilme-ps4": "Aplicație homebrew nativă PlayStation 4 (C++17, OpenOrbis PS4 Toolchain, SDL2 / OpenGL ES 2.0, FFmpeg, mbedTLS) sincronizată live cu platforma zonafilme.com.",
+"Y4ll/Music-Studio-Ps4": "Estudio musical homebrew para PS4 (OpenOrbis). En desarrollo por fases; estamos en la Fase 6 (Beat Maker, Piano Roll e instrumentos).",
+"nyirsh/soundshaper": "Mods for Sound Shapes on the PS Vita, the PS3, the PS4 and the PS5, installed with rePatch on the Vita, r3patch on the PS3, and the SoundShaper plugin on the PS4 or payload on the PS5."
 }

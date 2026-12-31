@@ -1,14 +1,14 @@
 {
 "phantomptr/ps5upload": {
-"tag": "v14.0.19",
+"tag": "v14.0.21",
 "pkgs": [
 {
-"url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.19/Play-for-PS4-FAKE99262-14.0.19.pkg",
-"name": "Play-for-PS4-FAKE99262-14.0.19.pkg",
+"url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/Play-for-PS4-FAKE99262-14.0.21.pkg",
+"name": "Play-for-PS4-FAKE99262-14.0.21.pkg",
 "size": 36700160,
 "content_id": "UP9000-FAKE99262_00-PS5UPLOADPLAYPS4",
-"app_ver": "14.19",
-"version": "14.19",
+"app_ver": "14.21",
+"version": "14.21",
 "title": "PS5Upload Play PS4",
 "category": "gd"
 }
@@ -105,15 +105,15 @@
 ]
 },
 "RafaelNGP/psbox-cloud-gaming": {
-"tag": "v2.0.1",
+"tag": "v2.0.2",
 "pkgs": [
 {
-"url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v2.0.1/PSBoxCloudGaming.PS4.-v2.0.1.pkg",
-"name": "PSBoxCloudGaming.PS4.-v2.0.1.pkg",
-"size": 168820736,
+"url": "https://github.com/RafaelNGP/psbox-cloud-gaming/releases/download/v2.0.2/PSBoxCloudGaming.PS4.-v2.0.2.pkg",
+"name": "PSBoxCloudGaming.PS4.-v2.0.2.pkg",
+"size": 169017344,
 "content_id": "IV0000-PSBX00001_00-PSBOXCLOUDGAME00",
-"app_ver": "02.01",
-"version": "02.01",
+"app_ver": "02.02",
+"version": "02.02",
 "title": "PSBox Cloud Gaming - PS4",
 "category": "gd"
 }
@@ -135,30 +135,30 @@
 ]
 },
 "ChiricoG/OneFamily": {
-"tag": "v1.3.1",
+"tag": "v1.3.2",
 "pkgs": [
 {
-"url": "https://github.com/ChiricoG/OneFamily/releases/download/v1.3.1/onefamily_companion.pkg",
+"url": "https://github.com/ChiricoG/OneFamily/releases/download/v1.3.2/onefamily_companion.pkg",
 "name": "onefamily_companion.pkg",
 "size": 11010048,
 "content_id": "UP9000-XBOX00001_00-XBOXCONFIGURATOR",
-"app_ver": "01.31",
-"version": "01.31",
+"app_ver": "01.32",
+"version": "01.32",
 "title": "OneFamily Companion",
 "category": "gd"
 }
 ]
 },
 "JVK3R/JobeesLair-PS4": {
-"tag": "v2.2.0",
+"tag": "v2.2.1",
 "pkgs": [
 {
-"url": "https://github.com/JVK3R/JobeesLair-PS4/releases/download/v2.2.0/JobeesLair-PS4-2.2.0.pkg",
-"name": "JobeesLair-PS4-2.2.0.pkg",
-"size": 34930688,
+"url": "https://github.com/JVK3R/JobeesLair-PS4/releases/download/v2.2.1/JobeesLair-PS4-2.2.1-Steady-Downloads.pkg",
+"name": "JobeesLair-PS4-2.2.1-Steady-Downloads.pkg",
+"size": 38404096,
 "content_id": "IV0000-JOBE00001_00-JOBEESLAIR000000",
-"app_ver": "03.20",
-"version": "03.20",
+"app_ver": "03.21",
+"version": "03.21",
 "title": "Jobee'sLair",
 "category": "gde"
 }
@@ -495,7 +495,7 @@
 ]
 },
 "cy33hc/ps3-ezremote-client": {
-"tag": "1.18",
+"tag": "1.19",
 "pkgs": []
 },
 "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless": {
@@ -563,15 +563,15 @@
 ]
 },
 "thaunknownartist/ps5-1300-holy-grail": {
-"tag": "bundle-20261229",
+"tag": "bundle-20261230",
 "pkgs": [
 {
-"url": "https://github.com/thaunknownartist/ps5-1300-holy-grail/releases/download/bundle-20261229/ps5upload__Play-for-PS4-FAKE99262-14.0.15.pkg",
-"name": "ps5upload__Play-for-PS4-FAKE99262-14.0.15.pkg",
+"url": "https://github.com/thaunknownartist/ps5-1300-holy-grail/releases/download/bundle-20261230/ps5upload__Play-for-PS4-FAKE99262-14.0.19.pkg",
+"name": "ps5upload__Play-for-PS4-FAKE99262-14.0.19.pkg",
 "size": 36700160,
 "content_id": "UP9000-FAKE99262_00-PS5UPLOADPLAYPS4",
-"app_ver": "14.15",
-"version": "14.15",
+"app_ver": "14.19",
+"version": "14.19",
 "title": "PS5Upload Play PS4",
 "category": "gd"
 }
@@ -708,25 +708,25 @@
 ]
 },
 "phantomptr/ps4upload": {
-"tag": "v14.0.18",
+"tag": "v14.0.21",
 "pkgs": [
 {
-"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.18/Minion-FAKE99266-14.0.18.pkg",
-"name": "Minion-FAKE99266-14.0.18.pkg",
+"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.21/Minion-FAKE99266-14.0.21.pkg",
+"name": "Minion-FAKE99266-14.0.21.pkg",
 "size": 6619136,
 "content_id": "UP9000-FAKE99266_00-PS4UPLOADMINION0",
-"app_ver": "14.18",
-"version": "14.18",
+"app_ver": "14.21",
+"version": "14.21",
 "title": "PS4Upload Minion",
 "category": "gd"
 },
 {
-"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.18/PS4Upload-Play-14.0.18-ps4.pkg",
-"name": "PS4Upload-Play-14.0.18-ps4.pkg",
+"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.21/PS4Upload-Play-14.0.21-ps4.pkg",
+"name": "PS4Upload-Play-14.0.21-ps4.pkg",
 "size": 36765696,
 "content_id": "UP9000-FAKE99264_00-PS4UPLOADPLAY000",
-"app_ver": "14.18",
-"version": "14.18",
+"app_ver": "14.21",
+"version": "14.21",
 "title": "PS4Upload Play",
 "category": "gd"
 }
@@ -1103,15 +1103,15 @@
 ]
 },
 "JVK3R/JoPlay": {
-"tag": "v1.2.0",
+"tag": "v2.0.1",
 "pkgs": [
 {
-"url": "https://github.com/JVK3R/JoPlay/releases/download/v1.2.0/JoPlay-1.2.0.pkg",
-"name": "JoPlay-1.2.0.pkg",
-"size": 21954560,
+"url": "https://github.com/JVK3R/JoPlay/releases/download/v2.0.1/JoPlay-2.0.1.pkg",
+"name": "JoPlay-2.0.1.pkg",
+"size": 22675456,
 "content_id": "IV0000-JOST00001_00-JOPLAY0000000000",
-"app_ver": "01.20",
-"version": "01.20",
+"app_ver": "02.01",
+"version": "02.01",
 "title": "JoPlay",
 "category": "gde"
 }
@@ -1283,10 +1283,10 @@
 ]
 },
 "PratikHackTR/PS4-PHStore": {
-"tag": "v2.84",
+"tag": "v2.85",
 "pkgs": [
 {
-"url": "https://github.com/PratikHackTR/PS4-PHStore/releases/download/v2.84/PHStore-FIX.pkg",
+"url": "https://github.com/PratikHackTR/PS4-PHStore/releases/download/v2.85/PHStore-FIX.pkg",
 "name": "PHStore-FIX.pkg",
 "size": 6619136,
 "content_id": "ED1633-PHFX00001_00-0000000000000000",
@@ -1296,12 +1296,12 @@
 "category": "gd"
 },
 {
-"url": "https://github.com/PratikHackTR/PS4-PHStore/releases/download/v2.84/PHStore.pkg",
+"url": "https://github.com/PratikHackTR/PS4-PHStore/releases/download/v2.85/PHStore.pkg",
 "name": "PHStore.pkg",
 "size": 38862848,
 "content_id": "ED1633-PHST00002_00-0000000000000000",
-"app_ver": "02.84",
-"version": "02.84",
+"app_ver": "02.85",
+"version": "02.85",
 "title": "PHStore",
 "category": "gd"
 }
@@ -1786,15 +1786,15 @@
 ]
 },
 "i-snake-z/PS4-120Hz-Unlock": {
-"tag": "v1.0.5",
+"tag": "v1.0.9",
 "pkgs": [
 {
-"url": "https://github.com/i-snake-z/PS4-120Hz-Unlock/releases/download/v1.0.5/IV0000-HZCF00001_00-HZ120CFG00000000.pkg",
+"url": "https://github.com/i-snake-z/PS4-120Hz-Unlock/releases/download/v1.0.9/IV0000-HZCF00001_00-HZ120CFG00000000.pkg",
 "name": "IV0000-HZCF00001_00-HZ120CFG00000000.pkg",
 "size": 6619136,
 "content_id": "IV0000-HZCF00001_00-HZ120CFG00000000",
-"app_ver": "01.05",
-"version": "01.05",
+"app_ver": "01.09",
+"version": "01.09",
 "title": "PS4 120Hz Unlock",
 "category": "gd"
 }
@@ -2244,15 +2244,15 @@
 ]
 },
 "sedsujim/PSCordia": {
-"tag": "v1.6.1",
+"tag": "v1.6.3",
 "pkgs": [
 {
-"url": "https://github.com/sedsujim/PSCordia/releases/download/v1.6.1/PSCordia-DAVE.pkg",
+"url": "https://github.com/sedsujim/PSCordia/releases/download/v1.6.3/PSCordia-DAVE.pkg",
 "name": "PSCordia-DAVE.pkg",
-"size": 41418752,
-"content_id": "IV0001-PSCD00001_00-PSCD000010106100",
-"app_ver": "01.61",
-"version": "01.61",
+"size": 41549824,
+"content_id": "IV0001-PSCD00001_00-PSCD000010106300",
+"app_ver": "01.63",
+"version": "01.63",
 "title": "PSCordia",
 "category": "gde"
 }
@@ -2494,15 +2494,15 @@
 ]
 },
 "MaCHeaMaRoBi/tessel": {
-"tag": "v1.24",
+"tag": "v1.27",
 "pkgs": [
 {
-"url": "https://github.com/MaCHeaMaRoBi/tessel/releases/download/v1.24/IV0000-TESS00001_00-TESSEL0000000000.pkg",
+"url": "https://github.com/MaCHeaMaRoBi/tessel/releases/download/v1.27/IV0000-TESS00001_00-TESSEL0000000000.pkg",
 "name": "IV0000-TESS00001_00-TESSEL0000000000.pkg",
 "size": 252510208,
 "content_id": "IV0000-TESS00001_00-TESSEL0000000000",
-"app_ver": "1.24",
-"version": "1.24",
+"app_ver": "1.27",
+"version": "1.27",
 "title": "TESSEL",
 "category": "gd"
 }
@@ -2973,15 +2973,15 @@
 ]
 },
 "kazunull/JuiceBox": {
-"tag": "v1.04",
+"tag": "v2.00",
 "pkgs": [
 {
-"url": "https://github.com/kazunull/JuiceBox/releases/download/v1.04/JuiceBox-1.04.pkg",
-"name": "JuiceBox-1.04.pkg",
-"size": 25559040,
+"url": "https://github.com/kazunull/JuiceBox/releases/download/v2.00/JuiceBox-2.00.pkg",
+"name": "JuiceBox-2.00.pkg",
+"size": 26869760,
 "content_id": "IV0000-KZMU00001_00-KAZUMUSIC0000000",
-"app_ver": "01.04",
-"version": "01.04",
+"app_ver": "02.00",
+"version": "02.00",
 "title": "JuiceBox",
 "category": "gdn"
 }
@@ -3203,15 +3203,15 @@
 ]
 },
 "imayushsaini/bs4ps": {
-"tag": "v1.0.1",
+"tag": "v1.20",
 "pkgs": [
 {
-"url": "https://github.com/imayushsaini/bs4ps/releases/download/v1.0.1/IV0000-BOMB00001_00-BOMBSQUADPS40000.pkg",
+"url": "https://github.com/imayushsaini/bs4ps/releases/download/v1.20/IV0000-BOMB00001_00-BOMBSQUADPS40000.pkg",
 "name": "IV0000-BOMB00001_00-BOMBSQUADPS40000.pkg",
-"size": 590413824,
+"size": 594411520,
 "content_id": "IV0000-BOMB00001_00-BOMBSQUADPS40000",
-"app_ver": "1.00",
-"version": "1.00",
+"app_ver": "1.20",
+"version": "1.20",
 "title": "BombSquad",
 "category": "gde"
 }
@@ -3586,15 +3586,15 @@
 ]
 },
 "Sleryfink/ps4-capture-gallery-web": {
-"tag": "pkg-v1.0.0",
+"tag": "pkg-v1.1.1",
 "pkgs": [
 {
-"url": "https://github.com/Sleryfink/ps4-capture-gallery-web/releases/download/pkg-v1.0.0/SLER00001-ps4-gallery-web-installer.pkg",
+"url": "https://github.com/Sleryfink/ps4-capture-gallery-web/releases/download/pkg-v1.1.1/SLER00001-ps4-gallery-web-installer.pkg",
 "name": "SLER00001-ps4-gallery-web-installer.pkg",
 "size": 6619136,
 "content_id": "IV0000-SLER00001_00-SLERINSTALLER000",
-"app_ver": "1.20",
-"version": "1.20",
+"app_ver": "1.21",
+"version": "1.21",
 "title": "PS4 Capture Gallery Web Installer",
 "category": "gd"
 }
@@ -4027,15 +4027,15 @@
 ]
 },
 "davidglz659/PSXPloits-Store-PS4": {
-"tag": "v1.33",
+"tag": "v1.34",
 "pkgs": [
 {
-"url": "https://github.com/davidglz659/PSXPloits-Store-PS4/releases/download/v1.33/PSXPloits-Store-v01.33.pkg",
-"name": "PSXPloits-Store-v01.33.pkg",
-"size": 22085632,
+"url": "https://github.com/davidglz659/PSXPloits-Store-PS4/releases/download/v1.34/PSXPloits-Store-v01.34.pkg",
+"name": "PSXPloits-Store-v01.34.pkg",
+"size": 22151168,
 "content_id": "IV0000-PSXP00001_00-PSXPLOITSSTORE01",
-"app_ver": "01.33",
-"version": "01.33",
+"app_ver": "01.34",
+"version": "01.34",
 "title": "PSXPloits Store",
 "category": "gde"
 }
@@ -5406,15 +5406,25 @@
 ]
 },
 "Anon4844/Minecraft-Java-PS4": {
-"tag": "v01.02",
+"tag": "v01.03",
 "pkgs": [
 {
-"url": "https://github.com/Anon4844/Minecraft-Java-PS4/releases/download/v01.02/atelier-ps4.pkg",
-"name": "atelier-ps4.pkg",
-"size": 509739008,
+"url": "https://github.com/Anon4844/Minecraft-Java-PS4/releases/download/v01.03/atelier-ps4-leger.pkg",
+"name": "atelier-ps4-leger.pkg",
+"size": 518455296,
 "content_id": "IV0000-MCPS00189_00-ATELIERMINECRAFT",
-"app_ver": "01.02",
-"version": "01.02",
+"app_ver": "01.03",
+"version": "01.03",
+"title": "Atelier Minecraft PS4",
+"category": "gd"
+},
+{
+"url": "https://github.com/Anon4844/Minecraft-Java-PS4/releases/download/v01.03/atelier-ps4.pkg",
+"name": "atelier-ps4.pkg",
+"size": 534183936,
+"content_id": "IV0000-MCPS00189_00-ATELIERMINECRAFT",
+"app_ver": "01.03",
+"version": "01.03",
 "title": "Atelier Minecraft PS4",
 "category": "gd"
 }
@@ -5972,27 +5982,27 @@
 ]
 },
 "Mikadolebg/Halal-Station-ps4": {
-"tag": "v0.9.1",
+"tag": "v0.9.3",
 "pkgs": [
 {
-"url": "https://github.com/Mikadolebg/Halal-Station-ps4/releases/download/v0.9.1/Halal-Station-Complete.pkg",
+"url": "https://github.com/Mikadolebg/Halal-Station-ps4/releases/download/v0.9.3/Halal-Station-Complete.pkg",
 "name": "Halal-Station-Complete.pkg",
-"size": 251068416,
+"size": 251592704,
 "content_id": "IV0000-HLST00001_00-HALALSTATION0000",
-"app_ver": "0.91",
-"version": "0.91",
+"app_ver": "0.93",
+"version": "0.93",
 "title": "Halal Station",
-"category": "gd"
+"category": "gde"
 },
 {
-"url": "https://github.com/Mikadolebg/Halal-Station-ps4/releases/download/v0.9.1/Halal-Station.pkg",
+"url": "https://github.com/Mikadolebg/Halal-Station-ps4/releases/download/v0.9.3/Halal-Station.pkg",
 "name": "Halal-Station.pkg",
-"size": 7667712,
+"size": 7929856,
 "content_id": "IV0000-HLST00001_00-HALALSTATION0000",
-"app_ver": "0.91",
-"version": "0.91",
+"app_ver": "0.93",
+"version": "0.93",
 "title": "Halal Station",
-"category": "gd"
+"category": "gde"
 }
 ]
 },
@@ -6251,15 +6261,15 @@
 "pkgs": []
 },
 "Viratrajput01/zynex-screen-recorder": {
-"tag": "v01.07",
+"tag": "v01.08",
 "pkgs": [
 {
-"url": "https://github.com/Viratrajput01/zynex-screen-recorder/releases/download/v01.07/Zynex-Screen-Recorder-v01.07.pkg",
-"name": "Zynex-Screen-Recorder-v01.07.pkg",
+"url": "https://github.com/Viratrajput01/zynex-screen-recorder/releases/download/v01.08/Zynex-Screen-Recorder-v01.08.pkg",
+"name": "Zynex-Screen-Recorder-v01.08.pkg",
 "size": 6619136,
 "content_id": "IV0000-ZYNX00001_00-ZYNEXRECORDER000",
-"app_ver": "01.07",
-"version": "01.07",
+"app_ver": "01.08",
+"version": "01.08",
 "title": "Zynex",
 "category": "gd"
 }
@@ -6396,6 +6406,111 @@
 "app_ver": "24.01",
 "version": "24.01",
 "title": "Secret Stash Catalogs Updater",
+"category": "gd"
+}
+]
+},
+"Wkrotik/OrBeats": {
+"tag": "v0.26.0",
+"pkgs": [
+{
+"url": "https://github.com/Wkrotik/OrBeats/releases/download/v0.26.0/OrBeats-0.24.0.pkg",
+"name": "OrBeats-0.24.0.pkg",
+"size": 7405568,
+"content_id": "IV0000-ORBT00001_00-ORBEATSPS4APP000",
+"app_ver": "03.40",
+"version": "03.40",
+"title": "OrBeats Manager",
+"category": "gd"
+}
+]
+},
+"ferrets6/FC26-PS4-SquadUpdater": {
+"tag": "v1.07",
+"pkgs": [
+{
+"url": "https://github.com/ferrets6/FC26-PS4-SquadUpdater/releases/download/v1.07/FCSquadUpdater.pkg",
+"name": "FCSquadUpdater.pkg",
+"size": 6619136,
+"content_id": "IV0000-FCSQ00001_00-FCSQUADUPDATER00",
+"app_ver": "01.07",
+"version": "01.07",
+"title": "FC Squad Updater",
+"category": "gde"
+}
+]
+},
+"MrWallio/Core-PS": {
+"tag": "v1.04",
+"pkgs": [
+{
+"url": "https://github.com/MrWallio/Core-PS/releases/download/v1.04/Core-PS4-v1.04.pkg",
+"name": "Core-PS4-v1.04.pkg",
+"size": 6619136,
+"content_id": "IV0000-CORE00001_00-COREPS4COMP00001",
+"app_ver": "01.04",
+"version": "01.02",
+"title": "Core-PS4",
+"category": "gd"
+}
+]
+},
+"blgtsc1/zonafilme-ps4": {
+"tag": "v1.0.1",
+"pkgs": [
+{
+"url": "https://github.com/blgtsc1/zonafilme-ps4/releases/download/v1.0.1/ZonaFilme-PS4.pkg",
+"name": "ZonaFilme-PS4.pkg",
+"size": 28049408,
+"content_id": "IV0000-ZNFL00001_00-ZONAFILMEPS4HBRW",
+"app_ver": "01.01",
+"version": "01.01",
+"title": "ZonaFilme PS4",
+"category": "gde"
+}
+]
+},
+"Y4ll/Music-Studio-Ps4": {
+"tag": "v0.4.0",
+"pkgs": [
+{
+"url": "https://github.com/Y4ll/Music-Studio-Ps4/releases/download/v0.4.0/IV0000-MSTU00001_00-MUSICSTUDIOPS400.pkg",
+"name": "IV0000-MSTU00001_00-MUSICSTUDIOPS400.pkg",
+"size": 6619136,
+"content_id": "IV0000-MSTU00001_00-MUSICSTUDIOPS400",
+"app_ver": "1.04",
+"version": "1.04",
+"title": "Music Studio PS4",
+"category": "gd"
+}
+]
+},
+"ferrets6/FC-Squad-Updater": {
+"tag": "v1.08",
+"pkgs": [
+{
+"url": "https://github.com/ferrets6/FC-Squad-Updater/releases/download/v1.08/FCSquadUpdater.pkg",
+"name": "FCSquadUpdater.pkg",
+"size": 6619136,
+"content_id": "IV0000-FCSQ00001_00-FCSQUADUPDATER00",
+"app_ver": "01.08",
+"version": "01.08",
+"title": "FC Squad Updater",
+"category": "gde"
+}
+]
+},
+"nyirsh/soundshaper": {
+"tag": "2.1",
+"pkgs": [
+{
+"url": "https://github.com/nyirsh/soundshaper/releases/download/2.1/soundshaper-ps4.pkg",
+"name": "soundshaper-ps4.pkg",
+"size": 7667712,
+"content_id": "UP0001-SSHP00001_00-SOUNDSHAPERMODS0",
+"app_ver": "02.01",
+"version": "02.01",
+"title": "SoundShaper",
 "category": "gd"
 }
 ]

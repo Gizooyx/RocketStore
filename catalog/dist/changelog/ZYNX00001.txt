@@ -1,1 +1,1 @@
-New interface with side menu, Recordings, Storage and Settings screens. Records games, home screen and system apps with all sound.
+Records up to 1080p on PS4 Pro and 720p on PS4. New MP4, MOV and H.264 output options, quality and bitrate settings, and PlayStation button hints.

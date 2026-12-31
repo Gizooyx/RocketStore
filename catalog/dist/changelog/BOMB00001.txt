@@ -1,1 +1,1 @@
-Performance improvement  •  log message cleanup  •  other bug fixes
+Precompiled shaders - no more additional step to install .sprx files.  •  Enabled netplay - online and local multiplayer working!  •  Full Changelog : v1.0.1...v1.20

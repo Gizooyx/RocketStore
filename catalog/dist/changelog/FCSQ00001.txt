@@ -1,0 +1,1 @@
+feat: add an app that installs squads from the PS4 itself by @ferrets6 in #4  •  Full Changelog : v1.0.0...v1.07

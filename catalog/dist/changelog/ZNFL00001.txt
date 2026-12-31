@@ -1,0 +1,1 @@
+ZonaFilme PS4 v1.0.1 (\APPVER: 01.01\ • \TITLEID: ZNFL00001)  •  Actualizare in-place (păstrează favoritele, istoricul și cache-ul din /data/zonafilme/).  •  Remedieri & îmbunătățiri  •  Sincronizare exactă a subtitrărilor: normalizare automată \starttime\ MPEG-TS/HLS la \
