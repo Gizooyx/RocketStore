@@ -1,14 +1,14 @@
 {
 "phantomptr/ps5upload": {
-"tag": "v14.0.21",
+"tag": "v14.0.24",
 "pkgs": [
 {
-"url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.21/Play-for-PS4-FAKE99262-14.0.21.pkg",
-"name": "Play-for-PS4-FAKE99262-14.0.21.pkg",
+"url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.24/Play-for-PS4-FAKE99262-14.0.24.pkg",
+"name": "Play-for-PS4-FAKE99262-14.0.24.pkg",
 "size": 36700160,
 "content_id": "UP9000-FAKE99262_00-PS5UPLOADPLAYPS4",
-"app_ver": "14.21",
-"version": "14.21",
+"app_ver": "14.24",
+"version": "14.24",
 "title": "PS5Upload Play PS4",
 "category": "gd"
 }
@@ -237,15 +237,15 @@
 "pkgs": []
 },
 "lastrowcritic/null-store-ps4": {
-"tag": "v1.1.0",
+"tag": "v1.2.0",
 "pkgs": [
 {
-"url": "https://github.com/lastrowcritic/null-store-ps4/releases/download/v1.1.0/NULL_store-PS4-1.1.pkg",
-"name": "NULL_store-PS4-1.1.pkg",
-"size": 88014848,
+"url": "https://github.com/lastrowcritic/null-store-ps4/releases/download/v1.2.0/NULL_store-PS4-1.2.0.pkg",
+"name": "NULL_store-PS4-1.2.0.pkg",
+"size": 88408064,
 "content_id": "IV0000-NULL00001_00-NULLSTOR00000000",
-"app_ver": "01.01",
-"version": "01.01",
+"app_ver": "01.02",
+"version": "01.02",
 "title": "NULL_store",
 "category": "gde"
 }
@@ -563,15 +563,15 @@
 ]
 },
 "thaunknownartist/ps5-1300-holy-grail": {
-"tag": "bundle-20261230",
+"tag": "bundle-20261231",
 "pkgs": [
 {
-"url": "https://github.com/thaunknownartist/ps5-1300-holy-grail/releases/download/bundle-20261230/ps5upload__Play-for-PS4-FAKE99262-14.0.19.pkg",
-"name": "ps5upload__Play-for-PS4-FAKE99262-14.0.19.pkg",
+"url": "https://github.com/thaunknownartist/ps5-1300-holy-grail/releases/download/bundle-20261231/ps5upload__Play-for-PS4-FAKE99262-14.0.21.pkg",
+"name": "ps5upload__Play-for-PS4-FAKE99262-14.0.21.pkg",
 "size": 36700160,
 "content_id": "UP9000-FAKE99262_00-PS5UPLOADPLAYPS4",
-"app_ver": "14.19",
-"version": "14.19",
+"app_ver": "14.21",
+"version": "14.21",
 "title": "PS5Upload Play PS4",
 "category": "gd"
 }
@@ -708,25 +708,25 @@
 ]
 },
 "phantomptr/ps4upload": {
-"tag": "v14.0.21",
+"tag": "v14.0.23",
 "pkgs": [
 {
-"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.21/Minion-FAKE99266-14.0.21.pkg",
-"name": "Minion-FAKE99266-14.0.21.pkg",
+"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.23/Minion-FAKE99266-14.0.23.pkg",
+"name": "Minion-FAKE99266-14.0.23.pkg",
 "size": 6619136,
 "content_id": "UP9000-FAKE99266_00-PS4UPLOADMINION0",
-"app_ver": "14.21",
-"version": "14.21",
+"app_ver": "14.23",
+"version": "14.23",
 "title": "PS4Upload Minion",
 "category": "gd"
 },
 {
-"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.21/PS4Upload-Play-14.0.21-ps4.pkg",
-"name": "PS4Upload-Play-14.0.21-ps4.pkg",
+"url": "https://github.com/phantomptr/ps4upload/releases/download/v14.0.23/PS4Upload-Play-14.0.23-ps4.pkg",
+"name": "PS4Upload-Play-14.0.23-ps4.pkg",
 "size": 36765696,
 "content_id": "UP9000-FAKE99264_00-PS4UPLOADPLAY000",
-"app_ver": "14.21",
-"version": "14.21",
+"app_ver": "14.23",
+"version": "14.23",
 "title": "PS4Upload Play",
 "category": "gd"
 }
@@ -1910,15 +1910,15 @@
 ]
 },
 "ReiKatari/STORM_PS4_PKG_INSTALLER": {
-"tag": "2.1.4",
+"tag": "2.3.0",
 "pkgs": [
 {
-"url": "https://github.com/ReiKatari/STORM_PS4_PKG_INSTALLER/releases/download/2.1.4/STORM_PS4_PKG_INSTALLER_2.1.4.pkg",
-"name": "STORM_PS4_PKG_INSTALLER_2.1.4.pkg",
-"size": 7667712,
+"url": "https://github.com/ReiKatari/STORM_PS4_PKG_INSTALLER/releases/download/2.3.0/STORM_PS4_PKG_INSTALLER_2.3.0.pkg",
+"name": "STORM_PS4_PKG_INSTALLER_2.3.0.pkg",
+"size": 7143424,
 "content_id": "IV0000-SPPI01313_00-STORMPKGINSTALL0",
-"app_ver": "2.1.0",
-"version": "2.1.0",
+"app_ver": "02.20",
+"version": "02.20",
 "title": "STORM PS4 PKG INSTALLER",
 "category": "gd"
 }
@@ -2244,15 +2244,15 @@
 ]
 },
 "sedsujim/PSCordia": {
-"tag": "v1.6.3",
+"tag": "v1.6.4",
 "pkgs": [
 {
-"url": "https://github.com/sedsujim/PSCordia/releases/download/v1.6.3/PSCordia-DAVE.pkg",
+"url": "https://github.com/sedsujim/PSCordia/releases/download/v1.6.4/PSCordia-DAVE.pkg",
 "name": "PSCordia-DAVE.pkg",
 "size": 41549824,
-"content_id": "IV0001-PSCD00001_00-PSCD000010106300",
-"app_ver": "01.63",
-"version": "01.63",
+"content_id": "IV0001-PSCD00001_00-PSCD000010106400",
+"app_ver": "01.64",
+"version": "01.64",
 "title": "PSCordia",
 "category": "gde"
 }
@@ -2449,12 +2449,12 @@
 ]
 },
 "axelei/fjones": {
-"tag": "0.7.1",
+"tag": "0.8.0",
 "pkgs": [
 {
-"url": "https://github.com/axelei/fjones/releases/download/0.7.1/fjones-0.7.1-ps4.pkg",
-"name": "fjones-0.7.1-ps4.pkg",
-"size": 30277632,
+"url": "https://github.com/axelei/fjones/releases/download/0.8.0/fjones-0.8.0-ps4.pkg",
+"name": "fjones-0.8.0-ps4.pkg",
+"size": 30801920,
 "content_id": "IV0000-FJNS00001_00-FRANKIEJONES3D00",
 "app_ver": "01.00",
 "version": "01.00",
@@ -3851,15 +3851,15 @@
 ]
 },
 "Neyvoris/steam-remote-play-ps4": {
-"tag": "v0.2.7",
+"tag": "v0.2.8",
 "pkgs": [
 {
-"url": "https://github.com/Neyvoris/steam-remote-play-ps4/releases/download/v0.2.7/SteamRemotePlay-PS4-0.2.7.pkg",
-"name": "SteamRemotePlay-PS4-0.2.7.pkg",
+"url": "https://github.com/Neyvoris/steam-remote-play-ps4/releases/download/v0.2.8/SteamRemotePlay-PS4-0.2.8.pkg",
+"name": "SteamRemotePlay-PS4-0.2.8.pkg",
 "size": 6619136,
 "content_id": "IV0000-SRPL00001_00-STEAMREMOTEPLAY4",
-"app_ver": "02.07",
-"version": "02.07",
+"app_ver": "02.08",
+"version": "02.08",
 "title": "Steam Remote Play PS4",
 "category": "gd"
 }
@@ -4852,15 +4852,15 @@
 ]
 },
 "Miller1313/caos-corporativo-ps4": {
-"tag": "build-28",
+"tag": "build-29",
 "pkgs": [
 {
-"url": "https://github.com/Miller1313/caos-corporativo-ps4/releases/download/build-28/CaosCorporativo-PS4-build-28.pkg",
-"name": "CaosCorporativo-PS4-build-28.pkg",
-"size": 429654016,
+"url": "https://github.com/Miller1313/caos-corporativo-ps4/releases/download/build-29/CaosCorporativo-PS4-build-29.pkg",
+"name": "CaosCorporativo-PS4-build-29.pkg",
+"size": 429719552,
 "content_id": "IV0000-CAOS00001_00-CAOSCORPORATIVO0",
-"app_ver": "01.28",
-"version": "01.28",
+"app_ver": "01.29",
+"version": "01.29",
 "title": "Caos Corporativo",
 "category": "gd"
 }
@@ -5833,15 +5833,15 @@
 ]
 },
 "nayefss16/roblox-on-jailbreak-ps4": {
-"tag": "v03.16",
+"tag": "v03.18",
 "pkgs": [
 {
-"url": "https://github.com/nayefss16/roblox-on-jailbreak-ps4/releases/download/v03.16/CUSA99901-ps4-hydroid-v03.16-native-vulkan.pkg",
-"name": "CUSA99901-ps4-hydroid-v03.16-native-vulkan.pkg",
-"size": 49676288,
+"url": "https://github.com/nayefss16/roblox-on-jailbreak-ps4/releases/download/v03.18/CUSA99901-ps4-hydroid-v03.18-native-vulkan.pkg",
+"name": "CUSA99901-ps4-hydroid-v03.18-native-vulkan.pkg",
+"size": 49807360,
 "content_id": "IV0000-CUSA99901_00-PS4HYDROIDROBLOX",
-"app_ver": "03.16",
-"version": "03.16",
+"app_ver": "03.18",
+"version": "03.18",
 "title": "Hydroid PS4 v3 (nayefss16)",
 "category": "gd"
 }
@@ -6261,15 +6261,15 @@
 "pkgs": []
 },
 "Viratrajput01/zynex-screen-recorder": {
-"tag": "v01.08",
+"tag": "v01.10",
 "pkgs": [
 {
-"url": "https://github.com/Viratrajput01/zynex-screen-recorder/releases/download/v01.08/Zynex-Screen-Recorder-v01.08.pkg",
-"name": "Zynex-Screen-Recorder-v01.08.pkg",
+"url": "https://github.com/Viratrajput01/zynex-screen-recorder/releases/download/v01.10/Zynex-Screen-Recorder-v01.10.pkg",
+"name": "Zynex-Screen-Recorder-v01.10.pkg",
 "size": 6619136,
 "content_id": "IV0000-ZYNX00001_00-ZYNEXRECORDER000",
-"app_ver": "01.08",
-"version": "01.08",
+"app_ver": "01.10",
+"version": "01.10",
 "title": "Zynex",
 "category": "gd"
 }
@@ -6511,6 +6511,121 @@
 "app_ver": "02.01",
 "version": "02.01",
 "title": "SoundShaper",
+"category": "gd"
+}
+]
+},
+"Project-Holon/eidos": {
+"tag": "v0.3.1",
+"pkgs": [
+{
+"url": "https://github.com/Project-Holon/eidos/releases/download/v0.3.1/eidos-ps4.pkg",
+"name": "eidos-ps4.pkg",
+"size": 123666432,
+"content_id": "IV0000-EIDP00005_00-EIDOSPS4FASE0005",
+"app_ver": "00.67",
+"version": "00.67",
+"title": "Eidos",
+"category": "gd"
+}
+]
+},
+"gigachadtrey/clockwise-modded": {
+"tag": "v4.5",
+"pkgs": [
+{
+"url": "https://github.com/gigachadtrey/clockwise-modded/releases/download/v4.5/Clockwise-ps4.pkg",
+"name": "Clockwise-ps4.pkg",
+"size": 96337920,
+"content_id": "IV0000-CLKW00001_00-CLOCKWISE0000000",
+"app_ver": "04.50",
+"version": "04.50",
+"title": "Clockwise",
+"category": "gd"
+}
+]
+},
+"Tsifrokayf/fl-studio-ports": {
+"tag": "v2026.2.3-r18",
+"pkgs": [
+{
+"url": "https://github.com/Tsifrokayf/fl-studio-ports/releases/download/v2026.2.3-r18/FLStudio2026-PS4.pkg",
+"name": "FLStudio2026-PS4.pkg",
+"size": 6619136,
+"content_id": "IV0000-FLST20264_00-FLSTUDIO20260000",
+"app_ver": "01.00",
+"version": "01.00",
+"title": "FL Studio 2026",
+"category": "gd"
+}
+]
+},
+"KSOFCCS/BALDI-PS4": {
+"tag": "v1.0.0",
+"pkgs": [
+{
+"url": "https://github.com/KSOFCCS/BALDI-PS4/releases/download/v1.0.0/BALDI-143.pkg",
+"name": "BALDI-143.pkg",
+"size": 378798080,
+"content_id": "UP0000-CUSA51949_00-BALDIBASICS14300",
+"app_ver": "01.00",
+"version": "01.43",
+"title": "Baldi's Basics Classic",
+"category": "gd"
+},
+{
+"url": "https://github.com/KSOFCCS/BALDI-PS4/releases/download/v1.0.0/BALDI-BirthdayBash.pkg",
+"name": "BALDI-BirthdayBash.pkg",
+"size": 394657792,
+"content_id": "ED1633-NPXX51362_00-0000000000000000",
+"app_ver": "01.00",
+"version": "01.00",
+"title": "Baldi's Basics: 1 Year Birthday Bash",
+"category": "gd"
+}
+]
+},
+"kikerayo/NebolousStore": {
+"tag": "v1.01",
+"pkgs": [
+{
+"url": "https://github.com/kikerayo/NebolousStore/releases/download/v1.01/Nebolous-Store-v01.01.pkg",
+"name": "Nebolous-Store-v01.01.pkg",
+"size": 26607616,
+"content_id": "IV0000-NEBO00001_00-NEBOLOUSSTORE001",
+"app_ver": "01.01",
+"version": "01.01",
+"title": "Nebolous Store",
+"category": "gde"
+}
+]
+},
+"Miller1313/isla-rota": {
+"tag": "build-2",
+"pkgs": [
+{
+"url": "https://github.com/Miller1313/isla-rota/releases/download/build-2/IslaRota-PS4-build-2.pkg",
+"name": "IslaRota-PS4-build-2.pkg",
+"size": 130940928,
+"content_id": "IV0000-ISLA00001_00-ISLAROTA00000000",
+"app_ver": "01.02",
+"version": "01.02",
+"title": "Isla Rota",
+"category": "gd"
+}
+]
+},
+"novabot-dev/Jailpanion": {
+"tag": "v0.1.2",
+"pkgs": [
+{
+"url": "https://github.com/novabot-dev/Jailpanion/releases/download/v0.1.2/Jailpanion-bootstrap-v0.1.2.pkg",
+"name": "Jailpanion-bootstrap-v0.1.2.pkg",
+"size": 6619136,
+"content_id": "IV0000-JPBN00001_00-JAILPANION000100",
+"app_ver": "01.00",
+"version": "1.00",
+"title": "Jailpanion Bootstrap",
 "category": "gd"
 }
 ]

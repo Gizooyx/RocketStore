@@ -1,7 +1,7 @@
 {
  "FAKE99262": {
-  "release": "v14.0.21",
-  "text": "Which file do I download?  •  For  •  Windows  •  PS5Upload-14.0.21-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.21-win-arm64-setup.exe ; to run without installing: PS5Upload-14.0.21-win-x64.zip )  •  Mac  •  PS5Upload-14.0.21-mac-arm64.dmg (Apple Silicon) or PS5Upload-14.0.21-mac-x64.dmg (Intel)  •  Linux  •  PS5Upload-14.0.21-linux-x64.AppImage , .deb (Debian, Ubuntu) or .rpm (Fedora, Bazzite); ARM: the linux-arm64 files  •  Android  •  PS5Upload-14.0.21-android.apk (older 32-bit phones: PS5Upload-14.0.21-android-armv7.apk )  •  iPhone  •  PS5Upload-14.0.21-ios-unsigned.ipa , installed with AltStore or Sideloadly (see the README)  •  PS5Upload Play PS5 (on a PS5)  •  PS5Upload-Play-PS5-FAKE99261-14.0.21.pkg , for consoles set up to install packages (most people install it from ProsperoStore or from PS5Upload)  •  PS5Upload Play PS4 (on a PS4)  •  Play-for-PS4-FAKE99262-14.0.21.pkg , for a PS4 set up to install packages: joins Play Rooms, can't host. Don't install it on a PS5  •  Engine only (servers, Docker, advanced)  •  ps5upload-engine-14.0.21- : not the app, it has no window  •  Tried on a real PS5 (firmware 13.60): the new helper and installer, installing a package, …"
+  "release": "v14.0.24",
+  "text": "Which file do I download?  •  For  •  Windows  •  PS5Upload-14.0.24-win-x64-setup.exe (ARM PCs: PS5Upload-14.0.24-win-arm64-setup.exe ; to run without installing: PS5Upload-14.0.24-win-x64.zip )  •  Mac  •  PS5Upload-14.0.24-mac-arm64.dmg (Apple Silicon) or PS5Upload-14.0.24-mac-x64.dmg (Intel)  •  Linux  •  PS5Upload-14.0.24-linux-x64.AppImage , .deb (Debian, Ubuntu) or .rpm (Fedora, Bazzite); ARM: the linux-arm64 files  •  Android  •  PS5Upload-14.0.24-android.apk (older 32-bit phones: PS5Upload-14.0.24-android-armv7.apk )  •  iPhone  •  PS5Upload-14.0.24-ios-unsigned.ipa , installed with AltStore or Sideloadly (see the README)  •  PS5Upload Play PS5 (on a PS5)  •  PS5Upload-Play-PS5-FAKE99261-14.0.24.pkg , for consoles set up to install packages (most people install it from ProsperoStore or from PS5Upload)  •  PS5Upload Play PS4 (on a PS4)  •  Play-for-PS4-FAKE99262-14.0.24.pkg , for a PS4 set up to install packages: joins Play Rooms, can't host. Don't install it on a PS5  •  Engine only (servers, Docker, advanced)  •  ps5upload-engine-14.0.24- : not the app, it has no window  •  Activity & Logs  •  Deleted games keep their name and art in your play time ( #1433 ). The app now …"
  },
  "APOL00004": {
   "release": "v2.5.0",
@@ -23,21 +23,21 @@
   "release": "v04.20",
   "text": "Dolphin for PS4 v04.20  •  Install: say Yes to the update in Dolphin, then install the package from /data/pkg with GoldHEN's Package Installer. Or install DolphinPS4-v04.20.pkg directly.  •  New Vibration setting: Strong, Medium, Light or Off  •  PS Move: vibrates when the game rumbles  •  PS Move: pointer now follows the controller; Circle re-centres it  •  Faster graphics work: Super Mario Galaxy about 10% faster in busy scenes  •  Display and audio threads no longer slow the emulated CPU  •  Auto CPU clock no longer lowers the clock when that doesn't help  •  For developers: Hook command port (Settings → Diagnostics, off by default)"
  },
- "WINE00002": {
-  "release": "v01.64",
-  "text": "WinePS4 v01.64 fixes freezes with Steam and makes stuck programs easier to close. It also adds a light mode for games, and windows that stay in the right order.  •  What's new since v01.61  •  Light mode while games run. Steam's or Epic's web window takes about 1 GB of memory. It is closed once a game shows its first picture, or when an installer needs the room, and comes back after the game. Turn it off in Settings > Diagnostics > Light mode while games run .  •  Installers that Steam starts. They get the room they need, so more of a game's own setup steps can finish. The desktop can look empty for a minute or more while DirectX installs: wait for it.  •  Memory for the PS4 itself. WinePS4 leaves more memory to the PS4's own system, and closes a small helper program if it runs low.  •  Closing programs. Ending a program that is stuck no longer stops the desktop. When you exit, WinePS4 ends its background programs first and waits longer for the rest.  •  Windows. A click goes to the window you see on top, and a window that is minimized or behind no longer gets in the way of the one in front.  •  64-bit games. In light mode, a game's main thread gets a processor core before its …"
- },
  "VCFG00001": {
   "release": "v2.37",
   "text": "A big update: a new frame-generation engine next to the classic 2.36 one, Force FG for native 60 FPS games, automatic recovery after out-of-memory crashes, and in-app plugin updates.  •  Modes  •  Two engines: NEW and CLASSIC. FG PATH in the launcher: AUTO (picks per game) / NEW / CLASSIC (the 2.36 engine).  •  Force FG (menu row, shown when FG is on): keeps generation on for native 60 FPS games (game runs at 30, FG makes 60). Per game; safety checks can still turn FG off.  •  Image quality  •  The new engine can use the game's own motion vectors, checked before a generated frame is shown: fewer broken frames (CUSA18723, CUSA13323).  •  Stability  •  Out-of-memory recovery , on by default: the next launch uses a lighter memory mode. If it crashes again, FG is turned off for that game and retried later. To disable, put 0 on the first line of /data/bbprobe/oomadapt .  •  Optional, off by default: an empty file /data/bbprobe/valveflex lets FG start on some base PS4 games just short of memory. Little real-console testing.  •  Titles  •  Base PS4 / Slim, AUTO uses CLASSIC for CUSA18723 / CUSA18742 / CUSA28863, CUSA08519 / CUSA03041 / CUSA08532 / CUSA08568, CUSA17419 / CUSA17416 / …"
  },
- "PSBX00001": {
-  "release": "v2.0.2",
-  "text": "PSBox Cloud Gaming v2.0.2  •  A major stability, streaming quality, and platform update addressing PlayStation 4 hardware decoding freezes , LG webOS playback and Magic Remote input , live resolution and bitrate control , and GeForce NOW bitrate and input reliability .  •  Note on Android: The Android updates (including background queue keep-alive and redesigned touch controls) are already included in this codebase, and the signed v2.0.2 Android APK will be added as soon as the release signing keystore is available. In the meantime, the signed v2.0.1 Android APK is attached below.  •  1-Mbps Bitrate Slider (1–75 Mbps + Auto): Fine-tune your maximum streaming bitrate in 1 Mbps steps in Settings (from 1 to 75 Mbps, plus Auto ) to dial in the best stability for your network.  •  Best (Auto) Resolution by Default & Live In-Game Switching: Fresh installs now default to Best (Auto) so full high-bitrate streaming works out of the box. Switching resolution from the in-game menu now applies automatically mid-stream with an on-screen progress bar, and stepping back up from 720p to 1080p , 1080p HQ , or Best (Auto) properly restores both resolution and bitrate (also supported in the WebUI).  …"
+ "WINE00002": {
+  "release": "v01.64",
+  "text": "WinePS4 v01.64 fixes freezes with Steam and makes stuck programs easier to close. It also adds a light mode for games, and windows that stay in the right order.  •  What's new since v01.61  •  Light mode while games run. Steam's or Epic's web window takes about 1 GB of memory. It is closed once a game shows its first picture, or when an installer needs the room, and comes back after the game. Turn it off in Settings > Diagnostics > Light mode while games run .  •  Installers that Steam starts. They get the room they need, so more of a game's own setup steps can finish. The desktop can look empty for a minute or more while DirectX installs: wait for it.  •  Memory for the PS4 itself. WinePS4 leaves more memory to the PS4's own system, and closes a small helper program if it runs low.  •  Closing programs. Ending a program that is stuck no longer stops the desktop. When you exit, WinePS4 ends its background programs first and waits longer for the rest.  •  Windows. A click goes to the window you see on top, and a window that is minimized or behind no longer gets in the way of the one in front.  •  64-bit games. In light mode, a game's main thread gets a processor core before its …"
  },
  "JOBE00001": {
   "release": "v2.2.1",
   "text": "Jobee'sLair 2.2.1 Steady Downloads  •  Most of this one comes straight from your reports and the Discord.  •  The downloader holds its connections instead of opening a new one for every small piece. Slow ones get replaced, and the last few percent no longer drag.  •  Resume a paused download and it stays on the host it started on.  •  No more long silent wait at 100% after a resume. Checking the download shows a percent now, so let it finish.  •  Try another copy : when an install fails or a host makes you wait, press Triangle and pick another copy.  •  Get everything : R2 on a game's page queues the game, its update and its fix.  •  Fast, no debrid in Sort & filter shows games on quick free hosts. Each host shows the speed you got from it.  •  A single-part RAR can start installing while it's still coming in.  •  1fichier, MediaFire and Rootz are handled better. If a host sends a web page instead of the file, the app throws it out before the installer sees it.  •  When your DNS can't reach VikingFile, the app says so.  •  Library  •  Remove a game, its update or a DLC (Options > Remove from this PS4). Saved data stays.  •  Free up space opens when a download won't fit. Remove …"
+ },
+ "PSBX00001": {
+  "release": "v2.0.2",
+  "text": "PSBox Cloud Gaming v2.0.2  •  A major stability, streaming quality, and platform update addressing PlayStation 4 hardware decoding freezes , LG webOS playback and Magic Remote input , live resolution and bitrate control , and GeForce NOW bitrate and input reliability .  •  Note on Android: The Android updates (including background queue keep-alive and redesigned touch controls) are already included in this codebase, and the signed v2.0.2 Android APK will be added as soon as the release signing keystore is available. In the meantime, the signed v2.0.1 Android APK is attached below.  •  1-Mbps Bitrate Slider (1–75 Mbps + Auto): Fine-tune your maximum streaming bitrate in 1 Mbps steps in Settings (from 1 to 75 Mbps, plus Auto ) to dial in the best stability for your network.  •  Best (Auto) Resolution by Default & Live In-Game Switching: Fresh installs now default to Best (Auto) so full high-bitrate streaming works out of the box. Switching resolution from the in-game menu now applies automatically mid-stream with an on-screen progress bar, and stepping back up from 720p to 1080p , 1080p HQ , or Best (Auto) properly restores both resolution and bitrate (also supported in the WebUI).  …"
  },
  "XBOX00001": {
   "release": "v1.3.2",
@@ -56,8 +56,8 @@
   "text": "Build ID: 0eb783eca1f3  •  SHA-256: 8813e4f8fd3a32e8208efa37f05337b196c787e28a3166fd079a250b9cde0b75  •  This is the final PKG release of SSPI for PS4. From 5.11.7 on, SSPI updates itself: new versions arrive through the in-app updater on the safe start screen, not as new PKG downloads. This repository will only receive source code updates.  •  If you're already on 5.11.5 or later, you don't need this PKG, because SSPI has already installed 5.11.7 itself. Install it if you're on an older version or setting up SSPI for the first time.  •  What's new since 5.11.5  •  A new Silk background pattern: soft light strands on charcoal. Choose it under Background pattern in Settings.  •  If the background service can't open your USB staging drive, SSPI now downloads to that drive itself instead of waiting. Keep SSPI open for those downloads. Choosing a staging location again lets the background service try the drive again.  •  How updates work from here  •  On every launch, the safe start screen checks for an update. When one is available, SSPI downloads it, verifies it, installs it and restarts, then shows what changed.  •  Updates replace SSPI's own app files. Settings, service keys and …"
  },
  "NULL00001": {
-  "release": "v1.1.0",
-  "text": "Storefront  •  Redesigned Piglet storefront with grouped game listings, improved pagination, and translations.  •  Choose a game version before downloading. Game pages show fullscreen screenshots and play supported trailers in the app.  •  Add catalogue sources from your phone with a QR code.  •  Optional Debrid support, clearer game titles in the queue, and easier resuming of saved downloads.  •  The packaged worker has separate install and start controls so transfers can continue after you close the store. The PS4 must stay awake.  •  Installation  •  Install NULLstore-PS4-1.1.pkg with HEN active. The package includes the download worker.  •  To enable background transfers, open Downloads , press L3 , and choose Install included worker . When installation finishes, choose Start worker in the same menu.  •  SHA256SUMS.txt contains the package checksum.  •  Trailer playback depends on the publisher providing a preview. The latest playback acceleration passed local tests and still needs a PS4 retest. Installation and controls  •  Thanks  •  Special thanks to Phoenixx1202 for the Piglet storefront redesign, grouped listings, Debrid support, and translations. Storefront redesign PR  …"
+  "release": "v1.2.0",
+  "text": "New torrent engine with encrypted peer connections, DHT, port forwarding, speed limits and 1 to 99 active downloads. Find the options in Settings → Torrent client .  •  Transfers continue while data is saved, peers are asked for more data sooner, and a large torrent resumes without being read again first.  •  Finished downloads stay ready to install after a pause, a resume or seeding. Press X on a finished torrent to start or stop seeding.  •  Press R3 in Downloads to verify files, or to change a queued download between direct torrent and Debrid. The data already on the console is kept.  •  A damaged download queue can be recovered, and a cancelled installation ( 0x80990019 ) can be registered again.  •  BG worker  •  Handles network errors better and limits its memory use and disk writes.  •  The store can update, repair and start the worker. Opening the worker's icon shows a notice instead of closing at once.  •  Storefront  •  Setup guides and ads no longer show up as games.  •  Installation  •  Install NULLstore-PS4-1.2.0.pkg with HEN active. The package includes the BG worker. Settings shows v1.2.0 , and the PS4 package version is 01.02 .  •  If you use the BG worker, update …"
  },
  "EMSN00001": {
   "release": "v00.27",
@@ -111,25 +111,25 @@
   "release": "v1.17",
   "text": "HENkaku 1.17 : PlayStation Vita games on your jailbroken PS4, through Vita3K.  •  New in 1.17  •  Fixed: Uncharted froze at its first loading screen. The game hands work to its worker threads through Sony's thread library, and the wake-up sent to a sleeping worker got lost, so the loading screen waited forever. It came from Fast atomics (HENkaku > CPU): the 64-bit atomic operations, which that library's lock-free queues use, now always run exactly, while locks and counters stay fast. Other games that froze on a loading screen the same way should load now too.  •  A game thread paused in the middle of an atomic update starts that update over, as on a real Vita.  •  If a game still hangs or crashes where it didn't before, turn Fast atomics off in HENkaku > CPU (it applies when a game starts).  •  New in 1.15 and 1.16  •  Delete this game : press Square on a game for its settings, then Delete this game , with or without its saves. It removes the game, its update, DLC, license, settings and shader cache.  •  The Freeze log (HENkaku > Diagnostics, on by default) now records where every game thread is when a game shows no new frame for 30 s, so a log can show why a game froze.  •  New …"
  },
- "BTAD00001": {
-  "release": "v3.1.0",
-  "text": "No content."
- },
  "OMNI00001": {
   "release": "v1.2.0",
   "text": "Much faster in big games: Zelda TotK open world +38%, Mario Odyssey +11%, Metroid Dread +7%  •  Zelda TotK: outdoor saves load again, almost no freezes while exploring, 70+ min sessions  •  Uses the PS4's seventh CPU core (install this .pkg by hand to get it)  •  New: Smooth frames (Settings > Graphics), experimental frame generation for 30 fps games  •  New: optional crash and performance reports (it asks first, nothing personal is sent)  •  Install the .pkg by hand to get everything. The automatic update installs 1.2.0's speed-ups and  •  fixes, but the seventh CPU core needs the new .pkg (GoldHEN > Package Installer). It installs over  •  your current version and keeps your settings and saves.  •  What's new in 1.2.0  •  2.0 is the biggest update since 1.0.0. Nearly all of it went into one thing: making games run  •  faster on the PS4's CPU , which is what holds back every Switch game on a PS4. Every change below was  •  measured on a real base PS4 Slim, one at a time, and each one can be turned off on its own if it ever  •  causes a problem.  •  2.0 is the CPU update: it squeezes as much as we could out of the PS4's processor. The graphics side  •  (GPU) is next: the next …"
+ },
+ "BTAD00001": {
+  "release": "v3.1.0",
+  "text": "No content."
  },
  "MLNT00001": {
   "release": "v1.1.0",
   "text": "Moonlight PS4 1.1.0  •  Bump de versión de la app y del empaquetado a 1.1.0 .  •  Notas  •  APPVER / VERSION del .pkg → 1.1.0  •  Artefacto esperado: Moonlight-1.1.0.pkg  •  Compila con scripts/buildpkg.sh para generar el paquete instalable."
  },
- "WOWE00001": {
-  "release": "3.00",
-  "text": "New Menu  •  WotLK and all its content has been implemented.  •  Minor Performances and Bug Fixes"
- },
  "CWEN00001": {
   "release": "v0.31.1",
   "text": "Hotfix 0.31.1 · Collect rewards and Bass's Hell's Rolling  •  Two battle bugs fixed: Collect on the NaviCust could turn wins into NO DATA, and BN5's Bass froze the fight when Hell's Rolling rolled onto a broken panel. Your 0.31.0 save continues without a reset.  •  Come talk runs, folders and bugs on the game's Discord .  •  Collect and NO DATA  •  With Collect on the NaviCust, BN4 viruses, guardians, super bosses and all-zenny SP viruses could end a win in NO DATA . Collect now reads BN4 and BN5 chips past BN6's own list, and falls back to the battle's normal zenny or HP reward when a foe has no chip to drop.  •  Bass's Hell's Rolling over holes  •  When BN5's Bass launched Hell's Rolling across a broken panel, the wheel tried to jump to an invalid sub-phase and froze the battle while the rest of the shell kept running. Both wheels now end cleanly over holes and the fight keeps going (along with the same sub-phase jump fix on BN5's AqWhirl).  •  Because both fixes touch battle code, everyone in a NetBattle or crew dive needs 0.31.1.  •  Thanks to the player whose screenshots, save and clip pinned both bugs down right away.  •  Cyberworld Endless is free and stays free. If you …"
+ },
+ "WOWE00001": {
+  "release": "3.00",
+  "text": "New Menu  •  WotLK and all its content has been implemented.  •  Minor Performances and Bug Fixes"
  },
  "EDPS00001": {
   "release": "v0.1.0",
@@ -143,17 +143,17 @@
   "release": "v03.07",
   "text": "RPCS3 (PS3 emulator) for jailbroken PS4. Install rpcs3-v03.07.pkg with GoldHEN's Package Installer; folder layout in the README.  •  Faster PPU code: fewer register stores and state checks in translated blocks  •  Vulkan driver brought up to ps4-kit's level (cheaper pipeline switches)  •  Fixed device loss on wait-only GPU submissions  •  Games recompile their PPU and driver caches once on first start  •  md5 d7ffc28492d70c397ae93041aa2e428b"
  },
- "XEMU00001": {
-  "release": "v00.27",
-  "text": "The last version of xemu-ps4: development stopped here. Games run, but far below full speed (see the README's Status ).  •  Install: copy xemu-ps4-v00.27.pkg to the console ( /data/pkg ) and install it with GoldHEN's Package Installer. Then put your own BIOS files, hard disk image and games in /data/xemu ( Getting started ).  •  In this build  •  A game library at start, with each game's cover taken from its own title image. L3 + R3 opens the quick menu.  •  The DualShock 4 is the Xbox controller, with rumble.  •  xemu's Vulkan renderer draws on the PS4's GPU through Mesa RADV. Sound goes out through sceAudioOut .  •  Translated code: the console records the code a game runs, your PC compiles it ( scripts/aot-console.sh ), and the next start of the game runs it.  •  New in v00.27  •  texture uploads go into the frame's own GPU commands ( ps4.ini asynctex );  •  image copies between surfaces run on the GPU ( gpublit );  •  GPU register reads no longer wait for the GPU thread's lock;  •  translated code sits on a 2 MiB-aligned range;  •  a gpumodule thread layout option.  •  A live console on TCP 4445, and scripts/hooker.py for profiling the running game.  •  Measured on a base PS4 …"
+ "DUCK00001": {
+  "release": "v00.05",
+  "text": "Hotfix  •  Download DuckStation-v00.05.pkg below and install it over your current version with GoldHEN's Package Installer. Your settings, saves and memory cards are kept.  •  Fixed  •  RetroAchievements works now. The \"failed to create HTTPDownloader\" error is gone: the app has a real internet connection (HTTPS). ( #2 )  •  Login opens the PS4 keyboard. Settings > Achievements > turn on Enable Achievements > Login : type your user name, then your password. Only the login token is kept, never the password.  •  UI Language now works. The option was there but had nothing to choose from.  •  New  •  Download Covers (Settings > Interface): box art for every game that doesn't have one, from libretro's thumbnails, the same pictures RetroArch uses. Covers you copy into /data/DuckStation/covers/ yourself still work. ( #3 )  •  Menu languages: English, Español (Latinoamérica), Español (España) and Português (Brasil).  •  Carousel view for your games: the TV button at the top of the game list, next to the grid and the list. Left and right move, L1 and R1 jump. It can be the default under Settings > Interface > Default View.  •  New launch screen.  •  The PS4 needs to be online for covers …"
  },
  "BREW00084": {
   "release": "v0.16.61",
   "text": "PS4 Download Manager 0.16.61  •  Versão para PS4 criada por Kelvin Ries . No X: @KelvinRies  •  Baseado no PS5 Download Manager , criado por  •  jpemendonca .  •  PS4 Slim 14.02 e PS4 Pro 14.04 (usuários). Na 14.05 , um usuário confirmou o serviço de fundo, os  •  downloads e a instalação de PKG.  •  Novidades  •  O serviço de fundo agora inicia na 14.05. Antes, o app mostrava um aviso vermelho, os downloads paravam ao fechar o  •  app e não dava para instalar PKG pela página.  •  Confirmado num PS4 com 14.05: o serviço iniciou, um jogo foi baixado e instalado, e outro download continuou depois de  •  fechar e reabrir o app.  •  Se ele não iniciar ao abrir o app, o app tenta de novo sozinho, até 3 vezes.  •  Se mesmo assim não iniciar, o aviso mostra em que etapa parou. Isso ajuda muito nos relatórios.  •  Num PS4 12.52, o serviço caía ao instalar. Esta versão traz uma possível correção: se a primeira tentativa falhar, abra  •  o app de novo e tente mais uma vez.  •  O log agora mostra cada passo da instalação e registra quedas do serviço.  •  Mensagens de erro em turco, por korayaclan .  •  A quem mandou relatórios e testou na 14.05. Se algo der errado, use Log → Enviar relatório …"
  },
- "DUCK00001": {
-  "release": "v00.05",
-  "text": "Hotfix  •  Download DuckStation-v00.05.pkg below and install it over your current version with GoldHEN's Package Installer. Your settings, saves and memory cards are kept.  •  Fixed  •  RetroAchievements works now. The \"failed to create HTTPDownloader\" error is gone: the app has a real internet connection (HTTPS). ( #2 )  •  Login opens the PS4 keyboard. Settings > Achievements > turn on Enable Achievements > Login : type your user name, then your password. Only the login token is kept, never the password.  •  UI Language now works. The option was there but had nothing to choose from.  •  New  •  Download Covers (Settings > Interface): box art for every game that doesn't have one, from libretro's thumbnails, the same pictures RetroArch uses. Covers you copy into /data/DuckStation/covers/ yourself still work. ( #3 )  •  Menu languages: English, Español (Latinoamérica), Español (España) and Português (Brasil).  •  Carousel view for your games: the TV button at the top of the game list, next to the grid and the list. Left and right move, L1 and R1 jump. It can be the default under Settings > Interface > Default View.  •  New launch screen.  •  The PS4 needs to be online for covers …"
+ "XEMU00001": {
+  "release": "v00.27",
+  "text": "The last version of xemu-ps4: development stopped here. Games run, but far below full speed (see the README's Status ).  •  Install: copy xemu-ps4-v00.27.pkg to the console ( /data/pkg ) and install it with GoldHEN's Package Installer. Then put your own BIOS files, hard disk image and games in /data/xemu ( Getting started ).  •  In this build  •  A game library at start, with each game's cover taken from its own title image. L3 + R3 opens the quick menu.  •  The DualShock 4 is the Xbox controller, with rumble.  •  xemu's Vulkan renderer draws on the PS4's GPU through Mesa RADV. Sound goes out through sceAudioOut .  •  Translated code: the console records the code a game runs, your PC compiles it ( scripts/aot-console.sh ), and the next start of the game runs it.  •  New in v00.27  •  texture uploads go into the frame's own GPU commands ( ps4.ini asynctex );  •  image copies between surfaces run on the GPU ( gpublit );  •  GPU register reads no longer wait for the GPU thread's lock;  •  translated code sits on a 2 MiB-aligned range;  •  a gpumodule thread layout option.  •  A live console on TCP 4445, and scripts/hooker.py for profiling the running game.  •  Measured on a base PS4 …"
  },
  "STRM00010": {
   "release": "v1.1.0",
@@ -168,36 +168,36 @@
   "text": "Orbit can now free up space for a download and download files from links.  •  Orbit Store · PS4  •  Free up space. When a download doesn’t fit on its drive, Download now opens Not enough space instead of staying greyed out. It lists what can go from that drive, biggest first: packages the PS4 has already installed, archives kept after unpacking and cancelled downloads, then your installed games. Orbit ticks only its own files; tick a game to uninstall it. Orbit deletes them one at a time, then starts the download. Saves are not touched, and a game whose package you kept can be installed again from Downloads . Free up space is also in Library, and on a download paused without room to unpack.  •  Download from links. In Downloads, select Download from links and paste up to 20 direct download links. Orbit checks each one and adds it to Downloads; ZIP, 7z and RAR files unpack like games. If a link expires, Replace link takes a fresh one and keeps the part already downloaded.  •  Vikingfile fix. Vikingfile moved its download pages to a new address. Orbit now follows it, in the TV app and in the browser version.  •  TorBox. When TorBox’s download server can’t be reached, Orbit asks …"
  },
  "FAKE99266": {
-  "release": "v14.0.21",
-  "text": "For  •  Windows  •  PS4Upload-14.0.21-win-x64-setup.exe (ARM PCs: PS4Upload-14.0.21-win-arm64-setup.exe ; to run without installing: PS4Upload-14.0.21-win-x64.zip )  •  Mac  •  PS4Upload-14.0.21-mac-arm64.dmg (Apple silicon) or PS4Upload-14.0.21-mac-x64.dmg (Intel)  •  Linux  •  PS4Upload-14.0.21-linux-x64.AppImage , .deb (Debian, Ubuntu) or .rpm (Fedora, Bazzite); to run without installing: PS4Upload-14.0.21-linux-x64.zip ; ARM: the linux-arm64 files  •  Android  •  PS4Upload-14.0.21-android.apk (older 32-bit phones: PS4Upload-14.0.21-android-armv7.apk )  •  iPhone  •  PS4Upload-14.0.21-ios-unsigned.ipa , sideloaded with AltStore or SideStore (see the README)  •  The PS4 helper on its own  •  ps4upload-helper.bin for a jailbreak page or any payload sender, ps4upload-14.0.21.elf for an ELF loader on port 9021 (the app sends it for you)  •  Engine only (advanced)  •  ps4upload-engine-14.0.21- : not the app, it has no window  •  RAR helper for the engine only  •  ps4upload-unrar-14.0.21- : keep it next to the engine, renamed ps4upload-unrar ( .exe on Windows)  •  The Mac app is signed with the project's own certificate (not a paid Apple one, and not notarized), and the Windows files …"
+  "release": "v14.0.23",
+  "text": "For  •  Windows  •  PS4Upload-14.0.23-win-x64-setup.exe (ARM PCs: PS4Upload-14.0.23-win-arm64-setup.exe ; to run without installing: PS4Upload-14.0.23-win-x64.zip )  •  Mac  •  PS4Upload-14.0.23-mac-arm64.dmg (Apple silicon) or PS4Upload-14.0.23-mac-x64.dmg (Intel)  •  Linux  •  PS4Upload-14.0.23-linux-x64.AppImage , .deb (Debian, Ubuntu) or .rpm (Fedora, Bazzite); to run without installing: PS4Upload-14.0.23-linux-x64.zip ; ARM: the linux-arm64 files  •  Android  •  PS4Upload-14.0.23-android.apk (older 32-bit phones: PS4Upload-14.0.23-android-armv7.apk )  •  iPhone  •  PS4Upload-14.0.23-ios-unsigned.ipa , sideloaded with AltStore or SideStore (see the README)  •  The PS4 helper on its own  •  ps4upload-helper.bin for a jailbreak page or any payload sender, ps4upload-14.0.23.elf for an ELF loader on port 9021 (the app sends it for you)  •  Engine only (advanced)  •  ps4upload-engine-14.0.23- : not the app, it has no window  •  RAR helper for the engine only  •  ps4upload-unrar-14.0.23- : keep it next to the engine, renamed ps4upload-unrar ( .exe on Windows)  •  The Mac app is signed with the project's own certificate (not a paid Apple one, and not notarized), and the Windows files …"
  },
  "FAKE99264": {
-  "release": "v14.0.21",
-  "text": "For  •  Windows  •  PS4Upload-14.0.21-win-x64-setup.exe (ARM PCs: PS4Upload-14.0.21-win-arm64-setup.exe ; to run without installing: PS4Upload-14.0.21-win-x64.zip )  •  Mac  •  PS4Upload-14.0.21-mac-arm64.dmg (Apple silicon) or PS4Upload-14.0.21-mac-x64.dmg (Intel)  •  Linux  •  PS4Upload-14.0.21-linux-x64.AppImage , .deb (Debian, Ubuntu) or .rpm (Fedora, Bazzite); to run without installing: PS4Upload-14.0.21-linux-x64.zip ; ARM: the linux-arm64 files  •  Android  •  PS4Upload-14.0.21-android.apk (older 32-bit phones: PS4Upload-14.0.21-android-armv7.apk )  •  iPhone  •  PS4Upload-14.0.21-ios-unsigned.ipa , sideloaded with AltStore or SideStore (see the README)  •  The PS4 helper on its own  •  ps4upload-helper.bin for a jailbreak page or any payload sender, ps4upload-14.0.21.elf for an ELF loader on port 9021 (the app sends it for you)  •  Engine only (advanced)  •  ps4upload-engine-14.0.21- : not the app, it has no window  •  RAR helper for the engine only  •  ps4upload-unrar-14.0.21- : keep it next to the engine, renamed ps4upload-unrar ( .exe on Windows)  •  The Mac app is signed with the project's own certificate (not a paid Apple one, and not notarized), and the Windows files …"
+  "release": "v14.0.23",
+  "text": "For  •  Windows  •  PS4Upload-14.0.23-win-x64-setup.exe (ARM PCs: PS4Upload-14.0.23-win-arm64-setup.exe ; to run without installing: PS4Upload-14.0.23-win-x64.zip )  •  Mac  •  PS4Upload-14.0.23-mac-arm64.dmg (Apple silicon) or PS4Upload-14.0.23-mac-x64.dmg (Intel)  •  Linux  •  PS4Upload-14.0.23-linux-x64.AppImage , .deb (Debian, Ubuntu) or .rpm (Fedora, Bazzite); to run without installing: PS4Upload-14.0.23-linux-x64.zip ; ARM: the linux-arm64 files  •  Android  •  PS4Upload-14.0.23-android.apk (older 32-bit phones: PS4Upload-14.0.23-android-armv7.apk )  •  iPhone  •  PS4Upload-14.0.23-ios-unsigned.ipa , sideloaded with AltStore or SideStore (see the README)  •  The PS4 helper on its own  •  ps4upload-helper.bin for a jailbreak page or any payload sender, ps4upload-14.0.23.elf for an ELF loader on port 9021 (the app sends it for you)  •  Engine only (advanced)  •  ps4upload-engine-14.0.23- : not the app, it has no window  •  RAR helper for the engine only  •  ps4upload-unrar-14.0.23- : keep it next to the engine, renamed ps4upload-unrar ( .exe on Windows)  •  The Mac app is signed with the project's own certificate (not a paid Apple one, and not notarized), and the Windows files …"
  },
  "BLUR00001": {
   "release": "v1.01",
   "text": "JkFlow 1.01: play your own PC copy of Blur on a PS4 with GoldHEN.  •  What's new in 1.01  •  Performance improvements in split screen  •  Lower input delay  •  New setting: stick dead zone  •  Fixed: online crash with profile pictures  •  New setting: PS3 button icons  •  Various fixes  •  Install  •  Copy your Blur folder to /data/JkFlow/Blur (over FTP, or from USB with a file manager app) ( Blur.exe directly in it).  •  Install JkFlow-1.01.pkg with GoldHEN and open JkFlow.  •  In JkFlow open Patch : Patch for offline play , or Patch for online play (AMAX) .  •  Press Play .  •  Already on 1.00? Install 1.01 over it: your Blur folder, saves, settings and account in /data/JkFlow stay. If JkFlow then says its files need to be installed, choose Patch now .  •  Full guide and FAQ: README · Player guide  •  Known limits : the game must be in /data/JkFlow/Blur (copy it there over FTP, or from USB with a file manager app); a Blur.exe other than the verified Blur 1.2 runs at 30 FPS, menus included.  •  Help : read the FAQ, then make a support bundle (Settings > Save support bundle) and open an issue with its files. Never share your AMAX password.  •  Source: tag v1.01 of this repository …"
  },
- "GLDS10043": {
-  "release": "v0.0.8",
-  "text": "Orbis-Win v0.0.8  •  Runtime and graphics  •  Adds the PS4-side pieces needed for 64-bit Windows titles to create Vulkan  •  resources and display frames when the driver cannot export shared memory as  •  a file descriptor. Hollow Knight and Risk of Rain 2 now render, though both  •  still stall during startup.  •  Preserves the hosted-driver thread providers in both 32-bit and 64-bit Wine  •  payloads.  •  Fixes a stale direct-memory glue copy that prevented some 32-bit title  •  executable pages from becoming executable. GTA IV reaches its episode menu  •  and accepts controller navigation.  •  Carries the profile runtime-version and environment, audio, and Steam path  •  handling needed by Playden's PS4 runtime profiles.  •  Validation and known issues  •  Candidate package 02.98 passed the PS4 package parity hard gates and all  •  pkgvalidate checks. The 13-title PE32 startup suite was run on-console.  •  Bloodlines, Fallout 3, Fallout: New Vegas, GTA IV, Half-Life, Half-Life 2,  •  Oblivion, Space Cadet Pinball, and Titan Quest reached their menus or rendered  •  their expected startup screen. MDK reached its menu but showed visual  •  corruption.  •  Known startup issues …"
- },
  "IPTV00002": {
   "release": "v1.2.0",
   "text": "A new look for Stremio and IPTV on your PS4  •  V7 Player 1.2.0 has a completely new interface with themes, opens films from your Stremio add-ons with fewer waits, and downloads from direct links. Your sources, accounts, settings, favorites and history stay as they are.  •  New interface  •  Every page is redrawn: Home, Discover, Movies, Series, Live TV, search, downloads, settings and the player.  •  A clearer source list: every stream of every add-on, in your account's order.  •  Stremio  •  Films open sooner: V7 reads add-on films itself, asks only for the parts it needs, and waits less on slow lines.  •  Download films and episodes from direct links (debrid add-ons, media servers, plain files), not only from torrents. Adaptive streams (HLS, DASH) cannot be saved.  •  Every favorite is shown, also those that are not on a loaded catalog page.  •  A cover whose server cannot be reached is replaced by Stremio's own poster.  •  IPTV  •  Live TV, the channel list and the programme guide are redrawn, and open over the running channel.  •  Episode pictures keep their shape instead of being cut and enlarged.  •  Covers, details and the guide wait while a channel or film opens, so …"
+ },
+ "GLDS10043": {
+  "release": "v0.0.8",
+  "text": "Orbis-Win v0.0.8  •  Runtime and graphics  •  Adds the PS4-side pieces needed for 64-bit Windows titles to create Vulkan  •  resources and display frames when the driver cannot export shared memory as  •  a file descriptor. Hollow Knight and Risk of Rain 2 now render, though both  •  still stall during startup.  •  Preserves the hosted-driver thread providers in both 32-bit and 64-bit Wine  •  payloads.  •  Fixes a stale direct-memory glue copy that prevented some 32-bit title  •  executable pages from becoming executable. GTA IV reaches its episode menu  •  and accepts controller navigation.  •  Carries the profile runtime-version and environment, audio, and Steam path  •  handling needed by Playden's PS4 runtime profiles.  •  Validation and known issues  •  Candidate package 02.98 passed the PS4 package parity hard gates and all  •  pkgvalidate checks. The 13-title PE32 startup suite was run on-console.  •  Bloodlines, Fallout 3, Fallout: New Vegas, GTA IV, Half-Life, Half-Life 2,  •  Oblivion, Space Cadet Pinball, and Titan Quest reached their menus or rendered  •  their expected startup screen. MDK reached its menu but showed visual  •  corruption.  •  Known startup issues …"
  },
  "PLUG00001": {
   "release": "v2.02",
   "text": "PS4 Plugins Manager v2.02  •  Small update focused on pictures , search and a download fix .  •  The plugin list now shows each plugin's picture in front of its file name.  •  The picture must have the same name as the plugin ( afr.prx → afr.png ).  •  It is looked up next to the plugin, in /data/GoldHEN/plugins/ , then in /data/GoldHEN/plugins/images/ .  •  Plugins without a matching picture keep the green dot.  •  Pictures from GET > Internet are saved with the plugin's name, so they show up automatically.  •  Every [TITLEID] line of an installed game now shows the game's picture on the right,  •  with the game name beside it. Long names are shortened with ... .  •  After selecting a plugin, you can now search the list of games.  •  Press SQUARE to open the PS4 on-screen keyboard.  •  Search by game name or Title ID.  •  Press CIRCLE to clear the search (press again to go back).  •  GET > Internet: downloaded files (plugin .prx / .sprx and its .png ) are now saved with permission 0777 .  •  Pictures load gradually, so the screen does not freeze while scrolling long lists.  •  Games that are not installed show no picture in plugins.ini."
  },
- "KBMP00001": {
-  "release": "v00.10",
-  "text": "The first release: a USB keyboard and mouse plugged into a jailbroken PS4 become a DualShock 4 for the whole console, PS button included.  •  Important  •  The mouse is not a PC mouse in most games. It drives the right stick, and a stick only sets how fast a game turns its camera, up to the game's own top speed (usually 200 to 450 degrees a second). Small corrections and tracking come out close to 1:1 once a game's turn test is done, but fast flicks are cut short or arrive late: a 90° flick that takes 120 ms on a PC turns about 30° on a game capped at 240°/s. No keyboard-and-mouse converter can get past a game's cap. Games that read a USB mouse themselves (Terraria) get the real mouse instead. See the README .  •  Files  •  KBM-PS4-v00.10.pkg : the app, with the converter inside. Install it with GoldHEN's Package Installer, open it and press Start converter .  •  kbm-v00.10.bin : the converter on its own, to send to GoldHEN's BIN loader (port 9090) from a PC.  •  What's in it  •  Every key of a USB keyboard and up to eight mouse buttons and the wheel can be any controller button, the D-pad, the left stick, the touch pad or the PS button (up to four each).  •  WASD is the left …"
- },
  "ZERU00001": {
   "release": "v0.7.0",
   "text": "Caliza 0.7.0 for PS4 brings the new PS2 CPU recompiler, automatic library checks and release news to the main release. We tested this package on a physical PS4 with nine European games. Results vary by disc and scene.  •  Install  •  PS4 package for normal play.  •  Complete ZIP for the same package, computer controls, instructions and game settings.  •  Back up your saves first. This replaces Caliza under the same title ID ( ZERU00001 ). The package version is 00.07 , shared with the 0.7 previews. If your installer refuses an equal or newer version, keep your current installation. Bring your own BIOS and game dumps.  •  On the PS4  •  Open Diagnostics and press Triangle for News. The offline page was written before these tests. For this post and future releases, scan the QR code and enable News → Check GitHub on open in your browser.  •  To test a library, unzip the complete download, open Diagnostics → Test my library in the companion panel and copy the instructions. Confirm the six digits on the TV. Reports stay on your computer until you decide to share them. Use a trusted private network. Full instructions .  •  Nine PAL profiles  •  Match the disc ID first. In the companion …"
+ },
+ "KBMP00001": {
+  "release": "v00.10",
+  "text": "The first release: a USB keyboard and mouse plugged into a jailbroken PS4 become a DualShock 4 for the whole console, PS button included.  •  Important  •  The mouse is not a PC mouse in most games. It drives the right stick, and a stick only sets how fast a game turns its camera, up to the game's own top speed (usually 200 to 450 degrees a second). Small corrections and tracking come out close to 1:1 once a game's turn test is done, but fast flicks are cut short or arrive late: a 90° flick that takes 120 ms on a PC turns about 30° on a game capped at 240°/s. No keyboard-and-mouse converter can get past a game's cap. Games that read a USB mouse themselves (Terraria) get the real mouse instead. See the README .  •  Files  •  KBM-PS4-v00.10.pkg : the app, with the converter inside. Install it with GoldHEN's Package Installer, open it and press Start converter .  •  kbm-v00.10.bin : the converter on its own, to send to GoldHEN's BIN loader (port 9090) from a PC.  •  What's in it  •  Every key of a USB keyboard and up to eight mouse buttons and the wheel can be any controller button, the D-pad, the left stick, the touch pad or the PS button (up to four each).  •  WASD is the left …"
  },
  "PSMT00001": {
   "release": "v0.7.4-fix",
@@ -247,6 +247,10 @@
   "release": "v1.1.0-rc.44",
   "text": "NovaCore 1.1.0-rc.44 is the cumulative public test release since rc.35: PlayStation-style game cases with real covers and reflections, an L3 flip case with a real back cover, smooth theme-coloured Quick Menu controls, 26 new badges including Prestige I to X, nexHEN support next to GoldHEN, the dash helper coming back after rest mode, and a long list of fixes. Made by WetOttersPocket.  •  Seen on PS4  •  Real PS4 Share captures from the rc.44 / 03.79 console session on 9 Dec 2026, no mockups.  •  Library · Cover Flow Orbit  •  Library · L3 flip case  •  Library · Fan Wall  •  Library · Wave  •  Quick Menu · Home  •  Quick Menu · Music  •  Quick Menu · Stations  •  Profile · Badges  •  Media · YouTube  •  Media · YouTube Music  •  Settings · Health check  •  Settings · Feature switches  •  Nova Play  •  Highlights  •  NovaCore 1.1.0-rc.44 (package 03.79) public test RC: everything since 1.1.0-rc.35, with in-app updates from GitHub switched on. Build and host checks passed; PS4 testing is still under way, and every new feature has its own off switch.  •  nexHEN support.  •  Case reflections.  •  L3 Flip case.  •  Game cases.  •  Real game covers.  •  Prestige I to X badges, original …"
  },
+ "JOST00001": {
+  "release": "v2.0.1",
+  "text": "On 2.0.0? Get this one. 2.0.0 could close as soon as a film started, because the PS4's own video decoder was on by default. In 2.0.1 it's off, so films play the way they did in 1.2.0. You don't need to change anything.  •  If you want to try the decoder anyway, it's in Settings > Hardware decoding . It's experimental, and on some PS4s it closes JoPlay.  •  Everything new in 2.0  •  New title page, new player, profiles, and a lot more.  •  New  •  Title page. Play, Streams and Library sit in one row, with every episode in a strip underneath. The streams open in a panel on the side.  •  You pick the stream, or JoPlay does. Play opens the list by default. Prefer one press? Set Settings > When you press Play to Pick for me . If the one it picks doesn't start, it tries the next best.  •  Player. Press Down for subtitles, sound, speed (0.75x to 1.5x), picture shape, chapters, episodes and streams. You can switch streams without leaving the film.  •  Clear voices. Mixes 5.1 and 7.1 sound for two speakers with the dialogue kept up front. It's on by default and mixes louder than before, so check your volume. Settings turns it off.  •  Skip intro and recap. Works from the file's chapters. …"
+ },
  "SMBC00001": {
   "release": "1.10",
   "text": "Fix install of patch package via remote package installation  •  Add Arabic language support"
@@ -254,10 +258,6 @@
  "PKGM40924": {
   "release": "v1.0.2",
   "text": "This version changes option to change chunk size to megabytes, you can specify it by passing -c option: ./splitter -c 30000 ./mypackage.pkg (splits by 30 gb chunks)  •  Known problems  •  Sometimes chunks can't be transferred from usb to hdd (not really this app's problem), because this app doesn't read directly from usb (an actual problem that should be fixed)  •  App is frozen entire time when merging is done, I couldn't figure out how threading works in c++ and it crashed my ps4 so I've decided to go with what already worked"
- },
- "JOST00001": {
-  "release": "v2.0.1",
-  "text": "On 2.0.0? Get this one. 2.0.0 could close as soon as a film started, because the PS4's own video decoder was on by default. In 2.0.1 it's off, so films play the way they did in 1.2.0. You don't need to change anything.  •  If you want to try the decoder anyway, it's in Settings > Hardware decoding . It's experimental, and on some PS4s it closes JoPlay.  •  Everything new in 2.0  •  New title page, new player, profiles, and a lot more.  •  New  •  Title page. Play, Streams and Library sit in one row, with every episode in a strip underneath. The streams open in a panel on the side.  •  You pick the stream, or JoPlay does. Play opens the list by default. Prefer one press? Set Settings > When you press Play to Pick for me . If the one it picks doesn't start, it tries the next best.  •  Player. Press Down for subtitles, sound, speed (0.75x to 1.5x), picture shape, chapters, episodes and streams. You can switch streams without leaving the film.  •  Clear voices. Mixes 5.1 and 7.1 sound for two speakers with the dialogue kept up front. It's on by default and mixes louder than before, so check your volume. Settings turns it off.  •  Skip intro and recap. Works from the file's chapters. …"
  },
  "UNLR00001": {
   "release": "1.0.4",
@@ -443,6 +443,10 @@
   "release": "1.3",
   "text": "Added several features and improvements  •  Fixed an issue with sceAudioOutOpen  •  Added the ability to adjust volume using the trackpad  •  Added the ability to scrub through the video progress bar using the trackpad  •  Added the ability to hide the video progress bar using the trackpad  •  Added a feature to delete videos via Options -> Delete"
  },
+ "EIDP00005": {
+  "release": "v0.3.1",
+  "text": "What's new in 0.3.1  •  Adds native support for Pokémon Black 2 and White 2, dynamic outdoor shadows and sprite lighting, screen reader accessibility, display-refresh movement, dedicated Harmonia and Plasma pages, and a redesigned launcher with a save editor.  •  Pokémon Black 2 & White 2  •  Native Support : Added native support for Pokémon Black 2 and White 2 in English, French, German, Italian, and Spanish within the same app as Black and White.  •  Game Switcher : Reworked the title menu's VERSION button to switch between all four games in a window listing the other titles and prompting for a ROM if a game is not set up yet.  •  Shared Features : Extended the one-screen widescreen interface, Remaster battles, outdoor shadows, the frame rate setting, fast-forward, the screen reader, save slots with import and export, mods, and the save editor to Black 2 and White 2.  •  Interface Styles : Added three interface styles exclusive to Black 2 and White 2: Achroma (default), Horos, and Helix.  •  Widescreen Cutscenes : Extended all 26 3D story cutscenes to fill wide windows and merged dual-screen DS cutscenes into a single image.  •  Pokémon World Tournament : Added a full-page …"
+ },
  "IFPS00001": {
   "release": "v2.31",
   "text": "What’s new in v2.31  •  •ICONS (16 icon variants)  •  You can now completely change the shape of game and app icons—not just within ORBITA, but throughout the entire PS4 system (though this does not yet apply to system applications).  •  ——To change the icons, go to Settings > App Settings > Icons  •  • The HEN button has also been fixed; it now opens GoldHEN or nexHEN. (To have the GoldHEN icon appear, download the goldhen.png file and place it in the data/orbita folder.)"
@@ -455,13 +459,13 @@
   "release": "v1.01",
   "text": "JKIV 1.01: Official Build by XxXJoker13XxX  •  GTA IV and Vice City Nextgen on PS4: one launcher, 60 FPS where possible (otherwise an even 30), own Wine runtime and native DXVK renderer. Bring your own games. Setup: see the README and README-player.md.  •  Package  •  JKIV-1.01.pkg , 888,995,840 bytes  •  3d99dc5a8c3ae811ba6af3e725b04cf25a5f3fe6dfd7e861d38ed82a8cd93265  •  Signature  •  Ed25519, key ID AC6DB37B ; the launcher shows \"Official Build by XxXJoker13XxX\"  •  Release record: docs/release/jkiv-1.01.md .  •  New in 1.01  •  GTA IV, freeze while saving fixed: the game could freeze at the autosave after the mission Concrete Jungle, or at any save after one of the extra radio stations that some copies include had been playing. It is an old bug in the PC game: its list of listening times has no room for those stations. Your saves are not affected; just update and play on.  •  Vice City Nextgen plays exactly as in 1.00.  •  JKIV now shows 1.01, so you can see that you have the fix. Install it over 1.00: your games, saves and settings stay.  •  Earlier: 1.00, newest update first  •  r21  •  Vice City Nextgen, after a fight: wrecks and debris come to rest as in the original GTA …"
  },
- "PHFX00001": {
-  "release": "v2.85",
-  "text": "PHStore V31 (02.85) + PHStore-FIX  •  Doğrulanmış PS4 kimliği Kurulum Hatası Kalıcı Olarak Düzeltildi: Özel katalog ID'li oyunlarda ve yamalarda (ör. PHRDR22018 , PHPESvePatch , PH- ) artık phstoreExpectedTitleId katalogda olmasa bile gerçek CUSAxxxxx kimliği indirilen .pkg dosyasının başlığından otomatik okunup doğrulanır ve doğrudan kurulur.  •  Katalog Güncellemesi: PHRDR22018 ana oyun ve Türkçe Dublaj yamasına CUSA08519 kimliği eklendi.  •  Buzzheavier, Dahili Torrent, Global BGFT Otomatik Güncelleme, 5 Dil Desteği ve BootErrorBoundary eksiksiz korundu.  •  PHStore-FIX.pkg (6.3 MB): Eski sürümden kalan bozuk önbelleği tek tıkla ( DUZELT / FIX ) temizler.  •  PHStore.pkg : 94d6ec24b0c634729e9756a009cd48aa0d54edd2025792c18e2ab16923c54b96  •  PHStore-FIX.pkg : 583b296adabd59e8c3d4f480dfee242bce5d8ba05b870efe726b6f4416179fb9"
- },
  "PSLR00001": {
   "release": "v1.04",
   "text": "PS5Launcher 1.04  •  Download (permanent link, always the newest)  •  VirusTotal scan (0/58, clean)  •  SHA-256: 9c8cc475ed6260638630ae369396bf71c76ee12240625e32b830a21d4b3016d0  •  Installs over 1.02 directly. Settings, folders and favourites are kept.  •  New in 1.03 and 1.04  •  Languages  •  Arabic, French, Spanish, Portuguese and Polish, besides English and Russian.  •  Follows the console's language, or choose one in Settings > Language.  •  Arabic letters are joined and read right to left; numbers and Latin words stay left to right.  •  Home screen and Library  •  The PS4's own Capture Gallery and Internet Browser appear on the Media row (they cannot be deleted from PS5Launcher).  •  Each folder is on one row only: Games when it holds a game, Media when it holds only apps. Imported PS4 folders follow the same rule.  •  The Library has a plain background (the theme's picture).  •  Notifications  •  PS5Launcher's own messages (folders imported, deleted, added to favourites, update available, errors) go to the notifications list with the bell's count, no longer under the game logo.  •  Settings  •  New order: System settings, Sounds, Order, Limit home screen, Language, Open …"
+ },
+ "PHFX00001": {
+  "release": "v2.85",
+  "text": "PHStore V31 (02.85) + PHStore-FIX  •  Doğrulanmış PS4 kimliği Kurulum Hatası Kalıcı Olarak Düzeltildi: Özel katalog ID'li oyunlarda ve yamalarda (ör. PHRDR22018 , PHPESvePatch , PH- ) artık phstoreExpectedTitleId katalogda olmasa bile gerçek CUSAxxxxx kimliği indirilen .pkg dosyasının başlığından otomatik okunup doğrulanır ve doğrudan kurulur.  •  Katalog Güncellemesi: PHRDR22018 ana oyun ve Türkçe Dublaj yamasına CUSA08519 kimliği eklendi.  •  Buzzheavier, Dahili Torrent, Global BGFT Otomatik Güncelleme, 5 Dil Desteği ve BootErrorBoundary eksiksiz korundu.  •  PHStore-FIX.pkg (6.3 MB): Eski sürümden kalan bozuk önbelleği tek tıkla ( DUZELT / FIX ) temizler.  •  PHStore.pkg : 94d6ec24b0c634729e9756a009cd48aa0d54edd2025792c18e2ab16923c54b96  •  PHStore-FIX.pkg : 583b296adabd59e8c3d4f480dfee242bce5d8ba05b870efe726b6f4416179fb9"
  },
  "ORBC00001": {
   "release": "v01.06",
@@ -475,6 +479,10 @@
   "release": "v01.01",
   "text": "Librarian 01.01 adds Arabic and finishes the translations.  •  New  •  Right-to-left reading : Arabic books and articles show joined letters, vowel signs, lists and tables from the right, and the pages turn the right way. This works whatever the interface language is.  •  Fixed  •  Long messages wrap instead of running off the screen.  •  Help text in Settings is no longer cut short on the server pages.  •  Please help check it  •  No native speaker has checked the translations yet, and the new parts have been tested with the PC build, not on a PS4. If something reads wrong or looks wrong in your language, please open an issue ; a photo of the screen helps a lot. For Arabic, use #1 .  •  Install or update  •  By hand : download IV0000-LIBR0000100-LIBRARIANPS40000.pkg below and install it with GoldHEN's Package Installer.  •  Files  •  File  •  IV0000-LIBR0000100-LIBRARIANPS40000.pkg  •  The PS4 package  •  librarian-01.01-source.tar.gz  •  Librarian's source  •  mupdf-1.24.11-source.tar.gz  •  The unmodified MuPDF release the package includes  •  openorbis-modules-source.tar.gz  •  Sources of the OpenOrbis modules in the package  •  SHA256SUMS  •  Checksums of the files above  •  …"
  },
+ "DCPS00001": {
+  "release": "v1.2",
+  "text": "Share your PS4's screen on Discord, with sound. No PC, no capture card.  •  Download Dcord-PS4-v1.2.pkg below , then follow Install . You do not need the \"Source code\" files. If you have an older version, delete the app first; your sign-in and settings stay.  •  Note  •  2 is 1.1 with Share logs added. 1.1 was tried on a console; this exact package has only passed its tests on a computer so far.  •  New since 1.0  •  Go Live : shares everything on your TV, with sound, using the PS4's own video encoder. 720p at 30 or 60 fps; resolution, frame rate and bitrate are in Settings → Go Live. You need GoldHEN's PayLoader Server on before you open Dcord  •  Share logs (Settings → Privacy, off unless you turn it on ): once a day it sends Dcord's own technical logs, so it can be tuned for more consoles than mine. No messages, no names, nothing about your account. What it sends  •  Fixed since 1.0  •  A crash at login for accounts with many servers when PayLoader Server was off  •  The background program using a whole processor core after switching between games  •  Long channel names covering the buttons, and a \"?\" that turned into \"/\" on the keyboard  •  Tried on a console (one PS4, …"
+ },
  "GYRO00001": {
   "release": "v2.2",
   "text": ""
@@ -484,8 +492,8 @@
   "text": "If a game feels slow, press D-pad right once in the Robdux launcher to select Fast , then press Cross to play. The choice applies to games until you close Robdux. Roblox Home keeps its usual controls and frame timing.  •  Standard is the default every time you launch Robdux.  •  Fast starts work on the next frame sooner. Try this first if you need more FPS.  •  Fast+ can queue one extra frame. It can improve throughput in some scenes and may make controls feel slower. Try Fast if it feels less responsive.  •  Use D-pad left or right to change the selection before Play. If graphics look wrong, close Robdux and launch it again with Standard .  •  Upgrading from 1.10 or later  •  Install Robdux-PS4-Runtime-1.17.pkg over the existing RBDX00002 title. Keep your working client and v6 ABI bridge. The notice in 1.15 can take up to six hours to refresh. Downloads and installation remain manual.  •  For a first installation, follow the PS4 installation guide with your own signed Roblox Android x86-64 APK. This runtime PKG contains no Roblox client or account data.  •  Testing and limits  •  Both optional modes ran on a physical PS4 with 1.17. Leaving a game restored Home timing, and joining …"
  },
  "PSCD00001": {
-  "release": "v1.6.3",
-  "text": "PSCordia v1.6.3 — GoldHEN FTP v2.2 Hotfix (Daemon Installer + Red Error Notices)"
+  "release": "v1.6.4",
+  "text": "fix: v1.6.4 in-game audio routing, safe PRX init & IPC deadlock (closes 4014 drop) by @sedsujim in #19  •  Full Changelog : v1.6.3...v1.6.4"
  },
  "FLYH00001": {
   "release": "v0.2-7adbf3ca",
@@ -502,10 +510,6 @@
  "PSAI00003": {
   "release": "v1.17",
   "text": "[v1.17] — 2026-11-27  •  Reworked LoRA Manager, Download Queue & Compatibility Guard  •  PS4 TV LoRA Manager Rework: Split into clean Installed and Download Catalog sub-views ( L2/R2 ) with pagination ( Left/Right , 8 two-line cards per page), clear compatibility badges ( COMPATIBLE , ACTIVE IN STUDIO , INCOMPATIBLE ), and Square to Download All Compatible LoRAs in one press.  •  Sequential LoRA Download Queue: Clicking additional LoRAs while one is downloading now queues them seamlessly instead of failing; Cancel stops the active transfer and clears the queue.  •  Expanded Compatible LoRA Catalog (22 LoRAs): Synced all 18 built-in LoRAs + added 4 verified SDXL LoRAs ( Anime Detailer XL , Studio Ghibli Style Slider , Watercolor Anime Slider , Cinematic Lighting Slider ) into both catalog/loras.json and the built-in catalog ( 19 SDXL/Illustrious + 3 SD 1.5 ).  •  Strict Cross-Architecture LoRA Protection: Added safetensors header architecture inspection in src/sdxl.c before layer fusion so SD 1.5 LoRAs can never partially fuse into SDXL CLIP-L/ResNet weights (and vice versa), plus UI/HTTP blocking and auto-clearing on model switch.  •  Unicode JSON Unescaping: Fixed \\u00b7 ( · ) …"
- },
- "DCPS00001": {
-  "release": "v1.2",
-  "text": "Share your PS4's screen on Discord, with sound. No PC, no capture card.  •  Download Dcord-PS4-v1.2.pkg below , then follow Install . You do not need the \"Source code\" files. If you have an older version, delete the app first; your sign-in and settings stay.  •  Note  •  2 is 1.1 with Share logs added. 1.1 was tried on a console; this exact package has only passed its tests on a computer so far.  •  New since 1.0  •  Go Live : shares everything on your TV, with sound, using the PS4's own video encoder. 720p at 30 or 60 fps; resolution, frame rate and bitrate are in Settings → Go Live. You need GoldHEN's PayLoader Server on before you open Dcord  •  Share logs (Settings → Privacy, off unless you turn it on ): once a day it sends Dcord's own technical logs, so it can be tuned for more consoles than mine. No messages, no names, nothing about your account. What it sends  •  Fixed since 1.0  •  A crash at login for accounts with many servers when PayLoader Server was off  •  The background program using a whole processor core after switching between games  •  Long channel names covering the buttons, and a \"?\" that turned into \"/\" on the keyboard  •  Tried on a console (one PS4, …"
  },
  "ATLS00001": {
   "release": "v1.0.4",
@@ -543,6 +547,10 @@
   "release": "v1.0.0",
   "text": "The first public release of VITA4.  •  Play your PS Vita on the TV through a jailbroken PS4, over one USB cable  •  picture, sound and DualShock 4 controls (including the touchpad).  •  File  •  What it is  •  VITA4-1.0.0.pkg  •  the PS4 app (install with GoldHEN's Package Installer)  •  inputreceiver.skprx  •  the Vita controller plugin, v2.0.3 (goes in ur0:tai/ )  •  VITA4-1.0.0-source.zip  •  full source code  •  SHA256SUMS.txt  •  Setup and the full menu reference are in the README .  •  Highlights  •  Picture, sound and controls over one USB cable : no Bluetooth pairing,  •  no capture card.  •  Touchpad that works in games : taps are held long enough for games to see  •  them, and every tap arrives as a new touch (fixes menus that only  •  highlighted, e.g. Killzone Mercenary's pause menu). Three modes: Steady /  •  Slow games / Raw.  •  Stick dead zone : worn DualShock 4 sticks no longer creep or make one  •  direction turn faster than the other; a full push still reaches the full  •  range.  •  Smooth upscaling at full frame rate, plus TV scaler, Sharp and FSR modes  •  and a sharpness setting.  •  Picture resolution: Fast 480x272 for lower delay and a smoother feed, or  • …"
  },
+ "CLKW00001": {
+  "release": "v4.5",
+  "text": "Desktop pets for Windows, Mac, Linux, Android, Haiku and the web.  •  Clockwise is by Cici. This is a mod by Trey6383, with more by PrinceSingus.  •  Download (press yours)  •  Windows : Clockwise-windows-x64.zip . Unzip it and run Clockwise.exe  •  Android and DeX : Clockwise-android.apk  •  Mac : Clockwise-macos-universal-intel-arm.dmg  •  Linux : Clockwise-linux-x64-debian-arch.AppImage  •  Others: Windows on ARM , Windows installer x64 or ARM , Haiku , web , Windows Phone (needs sideloading)  •  New in this version  •  See what they remember : on the Edit personality page (also the See button next to Memory files), on Android too  •  A friend who stiffened up in your hand can be grabbed and flopped again while still falling  •  Pet AI : they know all the other friends, including the ones who are away  •  Bring all friends now warns you about lag and offers to bring just half, and sending everyone away stops it  •  Character files carry their personality : Export puts what you wrote under Edit personality into the .clockchar  •  From 4.4: platforms for mods. From 4.3: PS4, pets on top of windows on Android and DeX, Cen's helmet cracks  •  First run  •  Android: allow installing …"
+ },
  "PSHR00004": {
   "release": "v1.0",
   "text": "PShare for PS4 1.0 — send your PS4 screenshots and clips to Discord, Telegram, Catbox, Litterbox, your own server or a USB drive, straight from the console. A port of PShare 1.0 for PS5 by StonedModder, for jailbroken PS4 consoles with GoldHEN.  •  Install  •  Copy PShare-PS4-1.0.pkg to an exFAT/FAT32 USB drive.  •  Install it with GoldHEN's Package Installer and launch PShare .  •  Open Settings , scan the QR code with your phone and add a destination.  •  Notes  •  Automatic uploads run while PShare is open.  •  Clips play on your phone or PC, not on the TV.  •  SMB shares are not available yet.  •  HTTP uploads are limited to 256 MB per file; use a USB folder for bigger clips.  •  See the README for controls and details. SHA-256 of the PKG  •  90a957c5ad2014f967301a9c95cc3b53dc514700ff9522293e0c2751a42942b0"
@@ -560,8 +568,8 @@
   "text": "NP2kai PS4 v1.1  •  Second release of the NP2kai port for PlayStation 4: a new interface, clearer  •  settings and a lot more performance.  •  What's new  •  New interface inspired by the current console: a vertical game list with  •  details, the pause menu as a control center, and smooth transitions.  •  Settings with real controls : sliders for volumes and the stick dead zone,  •  switches and selectors. Each option draws what it does (scaling, scanlines, the  •  mixer, the sound board, memory, CPU speed in MHz...). Square puts an option  •  back to its default.  •  More emulator options : sound board, FM generator, per-channel volume,  •  model, processor, memory, CPU multiplier, picture filters and more.  •  Quick save : L3 + R1 saves and L3 + L1 loads without opening the pause menu  •  (F11 and Shift + F11 on a keyboard).  •  Continue : the first row of the library goes back to your last game where  •  you left it.  •  Interactive help : first-time setup, controls, troubleshooting and the  •  session log.  •  The interface is available in English and Spanish.  •  Performance  •  Converting and presenting the picture now runs on a separate CPU core. In  •  Touhou 4, stage 1 …"
  },
  "SPPI01313": {
-  "release": "2.1.4",
-  "text": "Deutsch  •  Wichtigste Änderungen und Verbesserungen  •  Umstellung der nativen PlayStation-4-Oberfläche (1080p 60 FPS) auf das freigegebene Design STORM HYPER VELVET 2.0.0: aktualisierte MIDNIGHT-Palette, feine 1px-Facettenrahmen für Panels, Tabs, Zeilen und modale Fenster (DrawFacetedBox) sowie harmonische Status- und Aktionsfelder mit weißem Text #ffffff (Kontrast >= 4.5:1).  •  Verbesserte TV-Lesbarkeit: halbfette Synthese für Überschriften und Spalten, Vergrößerung der kleinen Schrift von 16px auf 18px sowie sicheres Kürzen langer Telemetriezeilen in der Kopfzeile.  •  Erhöhte Zuverlässigkeit des C++- und Grafik-Stacks sowie Härtung der HTTP-API und des JSON-Parsers nach dem vollständigen Audit des STORM-TEAM-v7.0-Gremiums.  •  Vollständige Liste der Änderungen  •  Der Aufruf von sceAppInstUtilAppInstallPkg in InstallLocalPkg wurde durch den Mutex sappInstUtilMutex gegen Race Conditions zwischen USB- und HTTP-Installation geschützt.  •  Prüfungen für ftell und fread in Font::Font(path, ...) sowie eine Ergebnisprüfung für sceVideoOutRegisterBuffers ergänzt; vollständige Freigabe von Videospeicher und Event-Queue (sceKernelDeleteEqueue, sceVideoOutClose, sceKernelMunmap, …"
+  "release": "2.3.0",
+  "text": ""
  },
  "PSTR00004": {
   "release": "v1.1.0",
@@ -643,6 +651,10 @@
   "release": "v00.07",
   "text": "The first public release: Happy Wheels on the PS4, the HTML5 game as totaljerkface.com runs it, on a small runtime of its own, with a controller.  •  Install HappyWheels-v00.07.pkg with GoldHEN's Package Installer. The first start needs the internet: it downloads the game from totaljerkface.com (the title screen, the featured levels and a first level take about 16 MB) and keeps it in /data/HappyWheels/web/ . Later starts take new versions of the game by themselves and play offline from the kept copy.  •  What's in it  •  The whole game: featured levels, the user level browser, replays, the level editor, every character.  •  Driving on the pad, laid out like the Steam version's controller: R2 go, L2 back, D-pad / left stick lean, Cross, L1 and R1 the actions, Circle eject, touch pad tap the camera, OPTIONS the game's menu.  •  Menus with a D-pad selection frame that picks an option for you on each screen and scrolls long lists; a pointer on the touch pad and left stick for the editor; the right stick scrolls.  •  A quick menu on the touch pad (hold): frame counter, pointer size and speed, selector on/off, the controls, restart, quit.  •  Known issues  •  The login box opens the PS4 …"
  },
+ "AJHY00001": {
+  "release": "v04.00-AJ-REVISION-54",
+  "text": "Motores limpios: \\OpenGL ES 720p, \\Vulkan 720p\\ y \\Vulkan 1080p (HD nativo sin zoom).  •  Correcciones en Vulkan: overlay aislado (ya no aparece en el menú principal ni en OpenGL), \\Volver al menú\\ sin falso aviso de fallo, tamaños distintos (\\Pequeño/\\Medio/\\Grande), letra \\ñ en \\TAMAÑO\\ y \\PEQUEÑO, y respuesta más rápida en el Menú Rápido.  •  Title ID: \\AJHY00001  •  Instalación: Desde el actualizador integrado de AJBlox o copiando el .pkg\\ a /data/pkg/\\ e instalando con GoldHEN.  •  Proyecto de compatibilidad homebrew — sin código fuente, sin binarios de Roblox ni cheats."
+ },
  "SRCE00005": {
   "release": "v1.27",
   "text": "Portal 2 for PlayStation 4, version 1.27.  •  What's new since 1.22  •  If the game files are missing or incomplete, the app shows a check screen with a QR code for this page. Cross checks again.  •  That screen also tells you when a newer release is on GitHub.  •  Exit returns to the app instead of an error screen.  •  The PKG contains the port only. Install it, then run the installer (or copy your own Steam files) so the console has the game data under /data/portal2 .  •  The Windows and macOS installers are attached automatically after publication."
@@ -704,8 +716,8 @@
   "text": "Full Changelog : v0.1.2...v1.0.2"
  },
  "FJNS00001": {
-  "release": "0.7.1",
-  "text": "Frankie Jones 3D 0.7.1 fixes what players ran into first: levers you couldn't see, a yellow card you couldn't get, and bots that got in the way of lifts.  •  Play it in your browser , get it from itch.io , or pick your system below.  •  Network games: the protocol changed, so everyone in a game needs 0.7.1.  •  Fixes  •  Switches you can see: many levers and buttons sat on ledges too low to show them. They are raised or moved, on 18 maps.  •  Level 4: the yellow card can be had again (the lever on the way to it was invisible).  •  Co-op bots follow you through doors and lifts, and no longer hold a lift up by standing in it.  •  Frankie's lines are now heard by guests in network games, not only by the host.  •  System  •  File  •  Windows  •  windows.zip  •  Linux (x86-64 / ARM64)  •  linux.AppImage / linux-arm64.AppImage  •  macOS (Apple Silicon)  •  macos-arm64.tar.gz ( how to open it )  •  FreeBSD  •  freebsd.tar.gz  •  MS-DOS (486, Pentium, 386)  •  dos-486dx.zip , dos-pentium.zip , dos-386.zip  •  Android  •  android.apk (sideload)  •  Nintendo Switch  •  switch.zip  •  Nintendo Wii / GameCube  •  wii.zip / gamecube.zip  •  Nintendo 3DS  •  3ds.zip (Homebrew Launcher), …"
+  "release": "0.8.0",
+  "text": "Frankie Jones 3D 0.8.0 comes to the PlayStation 2 and Windows XP, has been played through from level 1 to level 32 to get rid of the places where you could get stuck, and is brighter, with a meaner final boss.  •  Play it in your browser , get it from itch.io , or pick your system below.  •  Network games: the protocol changed, and host and guests must now have the same version of the game, so everyone needs 0.8.0.  •  Windows XP, updated after the release: windows-xp.zip was rebuilt to fix hardware rendering staying on the loading screen on newer Windows. Its source is commit cacb3e1 , not the 0.8.0 tag.  •  Highlights  •  New systems: Sony PlayStation 2, and Windows XP with an OpenGL 1.1 renderer for old machines and graphics cards (not tried on Windows XP itself yet).  •  All 32 levels played through: no more exits you can reach without their cards, pits with no way out or doors that shut you in.  •  Map hints: the map shows switches, keycards, teleporters and hurting floors you have seen, and the game says when a door is opened from somewhere else (Options > Game turns it off).  •  Brighter maps: light falls off with distance as in Doom.  •  The final boss fires more often, …"
  },
  "CLDE00001": {
   "release": "01.26",
@@ -743,6 +755,10 @@
   "release": "v1",
   "text": "No content."
  },
+ "BREW00001": {
+  "release": "pkg",
+  "text": "wow is really good download"
+ },
  "PLGM00001": {
   "release": "v1.03",
   "text": "Fix App Blank"
@@ -751,17 +767,9 @@
   "release": "v00.23",
   "text": "The first public release of Skylanders: Spyro's Adventure for jailbroken PS4: the Wii game's code  •  translated ahead of time for the PS4's CPU, with a runtime for the Wii's hardware (GX on Vulkan, DSP  •  audio, the disc, saves, Bluetooth Wii Remote and Nunchuk, and an emulated Portal of Power).  •  This package is the app only. No game files are in it or in this repository. To play you need your  •  own disc (Wii, North America, SSPE52, revision 1), extracted to /data/SSA/disc , and the translated code  •  made from it on a PC at /data/SSA/ssa16.aot : the README's Getting started and Building have the steps  •  ( scripts/setup-crema.sh , then scripts/build-aot.sh ).  •  In this version  •  The game's translated code does about 15% less work per frame than v00.21's on a PC: the compiler's  •  register save and restore helpers are expanded in place, and the code is built with a profile of  •  the game running.  •  PS4 Pro: the app measures the CPU clock. Boost Mode (Settings → System) runs it at 2.13 GHz instead  •  of 1.6, the detailed frame counter shows the clock, and the app says when Boost Mode is off.  •  ps4/build.sh can build a one-file package with your disc and …"
  },
- "BREW00001": {
-  "release": "pkg",
-  "text": "wow is really good download"
- },
  "SCPB00001": {
   "release": "v1.00",
   "text": "The first release of Space Cadet Pinball for PS4: the Windows pinball table, compiled natively for the PS4 from k4zmu2a's decompilation.  •  Highlights  •  DualShock 4 controls: L1/L2 and R1/R2 flippers, Cross plunger, d-pad nudges, Triangle new game  •  A console pause menu on Options or the touch pad : How to Play, Options, High Scores, About  •  1080p or 720p, 30 or 60 fps, an FPS counter, smooth or sharp scaling  •  The table's sounds and its MIDI music (free instruments included)  •  The package contains none of Microsoft's files. See the README for controls, options and the FAQ.  •  Known limits: no on-screen keyboard for high-score names yet (the default name is kept)."
- },
- "AJHY00001": {
-  "release": "v04.00-AJ-REVISION-54",
-  "text": "Motores limpios: \\OpenGL ES 720p, \\Vulkan 720p\\ y \\Vulkan 1080p (HD nativo sin zoom).  •  Correcciones en Vulkan: overlay aislado (ya no aparece en el menú principal ni en OpenGL), \\Volver al menú\\ sin falso aviso de fallo, tamaños distintos (\\Pequeño/\\Medio/\\Grande), letra \\ñ en \\TAMAÑO\\ y \\PEQUEÑO, y respuesta más rápida en el Menú Rápido.  •  Title ID: \\AJHY00001  •  Instalación: Desde el actualizador integrado de AJBlox o copiando el .pkg\\ a /data/pkg/\\ e instalando con GoldHEN.  •  Proyecto de compatibilidad homebrew — sin código fuente, sin binarios de Roblox ni cheats."
  },
  "BREW00010": {
   "release": "v1.07-build57",
@@ -827,6 +835,10 @@
   "release": "v0.4.3",
   "text": "PS4-Logitech-Wheel 0.4.3 provides a Driving Force GT plugin installer and USB test screen for PS4 / GoldHEN.  •  PS4-Logitech-Wheel-0.4.3.pkg — the installable PS4 application, including the current plugin and the input-only fallback.  •  PS4-Logitech-Wheel-0.4.3-sources.zip — clean public sources matching this tag, with dependency versions and build instructions.  •  PS4-Logitech-Wheel-0.4.3-licenses.zip — project and third-party license notices; retain them with redistributed binaries.  •  SHA256SUMS.txt — SHA-256 checksums for the three downloads above.  •  Install / update  •  Close SnowRunner and any older instance of the installer.  •  Install the PKG with GoldHEN Package Installer .  •  Open PS4-Logitech-Wheel , choose 0.4.3 / SnowRunner , then Install / update with Cross.  •  Close the app and start the game with the wheel connected.  •  The existing application ID is retained: this package can update the earlier DFGT Probe app. Uninstalling its plugin first is not necessary. GoldHEN plugin support must be enabled.  •  Changes  •  Renamed application, interface and icon to PS4-Logitech-Wheel .  •  Quiet normal startup: removed verbose button/hook/USB/FFB logs, periodic …"
  },
+ "MCPS00189": {
+  "release": "v01.03",
+  "text": "Minecraft Java Edition running entirely on a jailbroken PS4: launcher, mod loaders, Modrinth, split screen and controller. No computer needed to play.  •  Which PKG?  •  atelier-ps4.pkg (about 530 MB): everything is included. Take this one if you hesitate, or if the console is not always online.  •  atelier-ps4-leger.pkg (about 520 MB): the same game and launcher. The fixes some mods need are downloaded once, only when a mod asks for them.  •  Install  •  Download one of the two PKG below (you can ignore the other files: the launcher uses them to update itself).  •  Copy it to a USB stick or to /data/pkg on the console.  •  Install it with the GoldHEN Package Installer, then open \"Atelier Minecraft PS4\".  •  Updates are automatic. The launcher looks for a new version each time it opens, checks its signature, installs it and restarts. If a version does not start, the previous one comes back. This can be turned off in the settings. If your screen stays black with 01.02 or earlier, install the 01.03 PKG.  •  New in 01.03  •  Two-player split screen on many more versions, from 1.7.10 to 1.21.1. The exact versions and loaders are in the README.  •  Mods that contain Linux libraries now …"
+ },
  "JOAN00001": {
   "release": "v1.29",
   "text": "English · Español  •  English  •  Native homebrew GeForce NOW client for PlayStation 4 (Fat, Slim, and Pro with GoldHEN), written in C/C++20 on top of OpenOrbis .  •  It is not a browser or a web wrapper: it natively implements QR code login, localized GraphQL catalog browsing, CloudMatch queue management, WebRTC signaling, hardware H.264 video decoding ( libSceVideodec2 ), direct screen output ( libSceVideoOut 1080p60 with 4 VSYNC buffers and 3-stripe SSE2 conversion), native microphone ( libSceAudioIn ), DualShock 4 gyro aiming, and low-latency input over PR-SCTP.  •  Key Features (v1.29)  •  Hardware 1080p60 streaming with RTCP TWCC & automatic PLI recovery: H.264 decoding via libSceVideodec2 with dynamic SPS parser ( streamsps.c ) and automatic FFmpeg fallback; direct libSceVideoOut presentation with 4 linear VSYNC-synchronized buffers ( equeuevsync ) and 3-stripe SIMD SSE2 NV12 → BGRA conversion. Includes native RTCP TWCC ( transport-cc , PT=205/FMT=15 ) feedback every 50 ms with a=bwe.useOwdCongestionControl:1 , automatic PLI keyframe recovery on RTP packet drops ( rtpdamage ), and 15–45 Mbps proportional bitrate scaling ( 15/20/25/30/35/40/45 Mbps ).  •  Native PS4 …"
@@ -851,6 +863,14 @@
   "release": "v0.3.0",
   "text": ""
  },
+ "BNKR00001": {
+  "release": "Gioco_7.01",
+  "text": "Una nuova versione del gioco: la 7.01  •  Adesso esiste il suono  •  Quando si scappa c'è una piccola animazione  •  MAIN MENU AGGIORNATO CON MOLTISSIME NUOVE FUNZIONI  •  Menù di pausa aggiornato  •  AVVISO IMPORTANTE  •  Se hai già installato una versione precedente, clicca su \"si\" quanto ti chiede se vuoi scaricare il file contente l'aggiornamento/gioco, in modo che l'aggiormento verrà applicato. Oppure disinstalla la vecchia versione e scarica il nuovo gioco. Ora si che sei pronto per giocare!  •  IMPORTANT NOTICE  •  If you have already installed a previous version, click \"yes\" when prompted to download the file containing the update/game, so that the update can be applied. Alternatively, uninstall the old version and download the new game. Now you're all set to play!"
+ },
+ "BREW00437": {
+  "release": "v01.07",
+  "text": "DS4Health v01.07  •  A new, textured 3D controller model, with the lightbar light also coming out of the lightbar window.  •  Changes  •  New 3D controller model : replaces the previous one with an adapted version of larf's DualShock 4 (CC BY 4.0, credits in About). It is split into parts, has smoother surfaces (about 70,000 triangles) and uses the base color textures (2048 px) instead of colors and symbols drawn by the code. The controller is dark and glossy, with the PS logo, D-pad arrows, face button symbols, speaker dots and the L2/R2 and SONY markings.  •  Lightbar : the light also shows through the lightbar window on the back shell, and the bar is shown at the top edge so it is visible from the front. It still takes the color last sent with L1 + R1.  •  Look : the random dark or white shell is gone; the model always uses its own textures.  •  Faster 3D view : the model is drawn by several threads.  •  Fixed : the model froze for about two seconds the first time L1 + R1 was pressed (the controller speaker was opened on the main thread).  •  Controls  •  Combo  •  Action  •  Options + L1 / R1  •  Previous or next tab  •  L1 + R1 (hold)  •  Lightbar color, vibration and melody …"
+ },
  "FLPR00001": {
   "release": "v01.50",
   "text": "Fliperama v01.50 : la Game Boy arrive !  •  Nouveautés  •  Corrections  •  Un titre de jeu très long sous la jaquette pouvait faire planter l'interface. C'est corrigé (ce bug existait dans la v01.00).  •  À savoir  •  Les sauvegardes de partie (piles des cartouches) ne sont pas encore gardées quand on quitte un jeu. C'est prévu dans une prochaine version.  •  Aucun jeu n'est fourni : utilisez vos propres cartouches.  •  Installation : remplacez l'ancienne version en installant Fliperama-v01.50.pkg avec le Package Installer de GoldHEN. Empreinte : voir Fliperama-v01.50.pkg.sha256 .  •  Fliperama v01.50: Game Boy support! New Game Boy / Game Boy Color core (Gambatte): put your games in roms/gb and roms/gbc . Covers and game info for Game Boy titles. Recognised games are remembered. Fixed a crash with very long game titles under the cover (present in v01.00). Battery saves are not kept yet. No games included."
@@ -863,13 +883,9 @@
   "release": "V1.01",
   "text": "No content."
  },
- "BNKR00001": {
-  "release": "Gioco_7.01",
-  "text": "Una nuova versione del gioco: la 7.01  •  Adesso esiste il suono  •  Quando si scappa c'è una piccola animazione  •  MAIN MENU AGGIORNATO CON MOLTISSIME NUOVE FUNZIONI  •  Menù di pausa aggiornato  •  AVVISO IMPORTANTE  •  Se hai già installato una versione precedente, clicca su \"si\" quanto ti chiede se vuoi scaricare il file contente l'aggiornamento/gioco, in modo che l'aggiormento verrà applicato. Oppure disinstalla la vecchia versione e scarica il nuovo gioco. Ora si che sei pronto per giocare!  •  IMPORTANT NOTICE  •  If you have already installed a previous version, click \"yes\" when prompted to download the file containing the update/game, so that the update can be applied. Alternatively, uninstall the old version and download the new game. Now you're all set to play!"
- },
- "BREW00437": {
-  "release": "v01.07",
-  "text": "DS4Health v01.07  •  A new, textured 3D controller model, with the lightbar light also coming out of the lightbar window.  •  Changes  •  New 3D controller model : replaces the previous one with an adapted version of larf's DualShock 4 (CC BY 4.0, credits in About). It is split into parts, has smoother surfaces (about 70,000 triangles) and uses the base color textures (2048 px) instead of colors and symbols drawn by the code. The controller is dark and glossy, with the PS logo, D-pad arrows, face button symbols, speaker dots and the L2/R2 and SONY markings.  •  Lightbar : the light also shows through the lightbar window on the back shell, and the bar is shown at the top edge so it is visible from the front. It still takes the color last sent with L1 + R1.  •  Look : the random dark or white shell is gone; the model always uses its own textures.  •  Faster 3D view : the model is drawn by several threads.  •  Fixed : the model froze for about two seconds the first time L1 + R1 was pressed (the controller speaker was opened on the main thread).  •  Controls  •  Combo  •  Action  •  Options + L1 / R1  •  Previous or next tab  •  L1 + R1 (hold)  •  Lightbar color, vibration and melody …"
+ "KZMU00001": {
+  "release": "v2.00",
+  "text": "JuiceBox 2.0 is here for the PS4. The look and features of the PS5 version, plus background playback.  •  New in 2.0  •  New look with six color themes, an animated background and a new home screen  •  Discover: news, timeline, eras, top lists, snippets, cover gallery, comments and your own listening stats  •  999 GRID: a block puzzle with your music  •  Radio: up to five upcoming songs, listener votes with time left, songs until the DJ, and a hint when one of your favorites is up next  •  Crossfade between songs, up to 8 seconds  •  Backup and restore for profiles, favorites, playlists, stats and level  •  Five languages: English, German, French, Spanish and Russian  •  Updates: JuiceBox looks for a new version at every start and downloads it to /data/pkg . You install it with the Package Installer  •  Songs are no longer muted on the radio just because \"Remix\" is in the title  •  Installation  •  Install JuiceBox-2.00.pkg with the Package Installer, right over 1.04. Your profiles, favorites and downloads stay. Version 1.04 can no longer use the live chat.  •  Background playback  •  Turn it on in Settings → Playback → Background playback , then restart JuiceBox. Requires …"
  },
  "BREW05001": {
   "release": "v0.6.4",
@@ -878,10 +894,6 @@
  "ONDE00001": {
   "release": "v1.53",
   "text": "English  •  Search as you type. Favorites and catalog matches appear immediately. Sign in for Twitch results after three characters. Press R1 to select a result and Cross to watch.  •  Favorites shows live channels first and refreshes every minute. Press L3 to refresh now.  •  To stay signed in, press L1 on the Account screen before scanning the QR code. Square signs out and removes the saved token.  •  Français  •  Les résultats apparaissent pendant la saisie. Avec un compte connecté, trois caractères lancent aussi la recherche Twitch. R1 sélectionne les résultats et Croix lance le direct.  •  Les favoris en direct passent en tête. Leur statut est actualisé chaque minute ou avec L3.  •  Pour rester connecté, appuie sur L1 dans Compte avant de scanner le QR code. Carré déconnecte le compte et efface le jeton enregistré.  •  Update / Mise à jour — R3 → Update / Mise à jour. Once downloaded, install the PKG from /data/pkg in GoldHEN. Après le téléchargement, installe le PKG depuis /data/pkg dans GoldHEN.  •  Windows tests and 28 package checks passed. Session restoration on PS4 hardware still needs confirmation. La restauration de session sur console reste à confirmer."
- },
- "KZMU00001": {
-  "release": "v2.00",
-  "text": "JuiceBox 2.0 is here for the PS4. The look and features of the PS5 version, plus background playback.  •  New in 2.0  •  New look with six color themes, an animated background and a new home screen  •  Discover: news, timeline, eras, top lists, snippets, cover gallery, comments and your own listening stats  •  999 GRID: a block puzzle with your music  •  Radio: up to five upcoming songs, listener votes with time left, songs until the DJ, and a hint when one of your favorites is up next  •  Crossfade between songs, up to 8 seconds  •  Backup and restore for profiles, favorites, playlists, stats and level  •  Five languages: English, German, French, Spanish and Russian  •  Updates: JuiceBox looks for a new version at every start and downloads it to /data/pkg . You install it with the Package Installer  •  Songs are no longer muted on the radio just because \"Remix\" is in the title  •  Installation  •  Install JuiceBox-2.00.pkg with the Package Installer, right over 1.04. Your profiles, favorites and downloads stay. Version 1.04 can no longer use the live chat.  •  Background playback  •  Turn it on in Settings → Playback → Background playback , then restart JuiceBox. Requires …"
  },
  "GHEL00000": {
   "release": "v0.1.0",
@@ -903,13 +915,13 @@
   "release": "avplayer-0.02",
   "text": "A test homebrew for playing H.264 encoded MP4 video files with stereo 48 KHz audio tracks. Works on  •  real hardware, but it's stuttery for some reason;  •  shadPS4, but has a green line on the bottom due to an issue in video decoding;  •  psOff, but the color channels are wrong;  •  RPCSX for a few seconds, it plays a bit of audio and crashes before showing anything;  •  fpPS4, but the video is just random noise and there's no audio."
  },
- "TONI88888": {
-  "release": "v1.5.4",
-  "text": "Novedades v1.5.4 (01.54)  •  Conexión Instantánea en Arranque en Frío ( vpadprewarmsubsystem ): Pre-inicialización de libSceMbus , libScePad y libSceUserService al cargar el payload en GoldHEN antes de encender cualquier mando, eliminando el retraso de minutos en mostrar ¿Quién está usando este mando? tras días sin encender la consola.  •  Supresión del Botón PS de Encendido ( suppresspoweronps ) y Reintento Automático: Garantiza un pulso corto limpio de 160 ms a los 150 ms de conectar aunque se mantenga pulsado el botón PS físico al encender el DualSense, con respaldo automático a los +1.5 s y +3.3 s si SceShellUI estaba ocupado.  •  Estabilidad Bluetooth DualSense 1 + 2 y DualShock 4: Sondeo rápido de 4 ms tras el evento 0x18 , parche de 78 bytes sincronizado tras el primer reporte HID y preservación de sesión en micro-cortes sin pulsar PS accidentalmente."
- },
  "BREW95438": {
   "release": "v0.3",
   "text": "No content."
+ },
+ "TONI88888": {
+  "release": "v1.5.4",
+  "text": "Novedades v1.5.4 (01.54)  •  Conexión Instantánea en Arranque en Frío ( vpadprewarmsubsystem ): Pre-inicialización de libSceMbus , libScePad y libSceUserService al cargar el payload en GoldHEN antes de encender cualquier mando, eliminando el retraso de minutos en mostrar ¿Quién está usando este mando? tras días sin encender la consola.  •  Supresión del Botón PS de Encendido ( suppresspoweronps ) y Reintento Automático: Garantiza un pulso corto limpio de 160 ms a los 150 ms de conectar aunque se mantenga pulsado el botón PS físico al encender el DualSense, con respaldo automático a los +1.5 s y +3.3 s si SceShellUI estaba ocupado.  •  Estabilidad Bluetooth DualSense 1 + 2 y DualShock 4: Sondeo rápido de 4 ms tras el evento 0x18 , parche de 78 bytes sincronizado tras el primer reporte HID y preservación de sesión en micro-cortes sin pulsar PS accidentalmente."
  },
  "BOMB00001": {
   "release": "v1.20",
@@ -918,6 +930,14 @@
  "XEMO00420": {
   "release": "release",
   "text": "enjoy"
+ },
+ "CUSA99902": {
+  "release": "v1.0.0",
+  "text": "Two PCValley themes for the PS4, in the game's pixel art.  •  PCValley Day : the valley by day, with the shop, the pond and Mars the cat.  •  PCValley Night : the same valley under the stars and the moon.  •  Each puts its picture behind both the home screen and the function screen. The top-row icons (Settings, Trophies, Friends and the rest) and the system tiles (Library, TV & Video, Browser and the rest) keep the PS4's shapes, redrawn in the game's style, with a yellow highlight.  •  Install  •  You need a PS4 that can install homebrew packages, for example one running GoldHEN.  •  Download PCValley-Day.pkg and/or PCValley-Night.pkg below.  •  Install them with GoldHEN's Package Installer. They install side by side.  •  Choose one in Settings > Themes > Select Theme .  •  Tested on a PS4 Pro. The PS Store, What's New and GoldHEN entries keep their usual icons, because themes can't change those."
+ },
+ "CUSA99903": {
+  "release": "v1.0.0",
+  "text": "Two PCValley themes for the PS4, in the game's pixel art.  •  PCValley Day : the valley by day, with the shop, the pond and Mars the cat.  •  PCValley Night : the same valley under the stars and the moon.  •  Each puts its picture behind both the home screen and the function screen. The top-row icons (Settings, Trophies, Friends and the rest) and the system tiles (Library, TV & Video, Browser and the rest) keep the PS4's shapes, redrawn in the game's style, with a yellow highlight.  •  Install  •  You need a PS4 that can install homebrew packages, for example one running GoldHEN.  •  Download PCValley-Day.pkg and/or PCValley-Night.pkg below.  •  Install them with GoldHEN's Package Installer. They install side by side.  •  Choose one in Settings > Themes > Select Theme .  •  Tested on a PS4 Pro. The PS Store, What's New and GoldHEN entries keep their usual icons, because themes can't change those."
  },
  "PSNE99999": {
   "release": "v1.0",
@@ -931,10 +951,6 @@
   "release": "v06.17",
   "text": "Play a PS5 from a PS4 with Remote Play.  •  LAN and internet (PSN holepunch)  •  Link from the phone with the QR code on the TV  •  720p / 1080p, 30 / 60 fps (default 1080p60)  •  DualShock 4: sticks, touchpad, gyro, vibration  •  Install ChiakiPS4.pkg with GoldHEN Package Installer. See the README for linking and controls.  •  Early release. Not endorsed by Sony. AGPL-3.0."
  },
- "BREW01100": {
-  "release": "v0.64",
-  "text": "Afterglow PS4 v0.64  •  A clean, free personal media player for your own sources.  •  Cinemeta is built in; add your own addons/sources.  •  Tested with GoldHEN on firmware 11.  •  Debrid and direct links play; plain torrent playback is not supported yet.  •  1080p is the sweet spot.  •  Install Afterglow-PS4-v0.64.pkg from the assets below.  •  Third-party software  •  This release includes FFmpeg, licensed under the LGPL. FFmpeg source is available from ffmpeg.org . See THIRD-PARTY-NOTICES.md in the repository for details."
- },
  "PKDL00001": {
   "release": "v1.0.0",
   "text": "TurboDL 1.0.0 — a multi-connection, resumable download manager and installer for jailbroken PS4 (GoldHEN).  •  TurboDL-1.0.0.pkg — install it with GoldHEN's package installer (USB, /data/pkg , or any remote pkg installer). Requires GoldHEN; tested on firmware 12.02.  •  Highlights  •  Fast, parallel, resumable — up to 32 connections per file (16 MB segments via HTTP Range), up to 8 files at once (default 4), and per-segment progress saved every few seconds so pause / close / crash / reboot all resume.  •  Background service — the engine runs as a daemon ( PKDL00002 ) that keeps downloading while you play, with the web panel always up.  •  Auto-install — finished .pkg files are installed through the system installer (BGFT); optionally deleted afterwards.  •  Web panel at http://  •  8080 — add links in bulk, pause/resume/retry/remove, per-site cookies, settings, catalog with search that loads as you scroll, and a proper mobile layout.  •  TV UI — progress, speed and ETA per file, spinner + status during startup/updates, and a catalog tab with on-screen-keyboard search.  •  Notifications — a popup at 50% and on completion (step configurable).  •  Thousands of connections? No. 12 per …"
@@ -942,6 +958,10 @@
  "SKID02048": {
   "release": "v1.0",
   "text": "PS4 2048 - v1.0 Release Notes  •  Release Version: 1.0  •  Release Date: NOV-26-2025  •  Available at: PKG-Zone  •  Overview  •  PS4 2048 is a simple but addictive puzzle game where you combine matching tiles to reach the ultimate tile, 2048! This release marks the first stable version (v1.0) of the game, which is now available for your PlayStation 4.  •  Features  •  Functional Gameplay : The core mechanics of the game are fully operational. Players can swipe to combine tiles and play the game just as you would on other platforms.  •  High Score : The game tracks your score during a session, but please note that high scores are not saved and will reset when you restart the game.  •  No Audio : As of this release, there is no sound or music included in the game, but future updates may include this feature.  •  Known Issues  •  High Score Reset : High scores are not saved between sessions. This is something we plan to address in future updates.  •  No Audio : There is no audio in this release. This feature will be added in a future version.  •  How to Install  •  Download the game from PKG-Zone .  •  Install the PKG file on your PS4 using the appropriate method for your system.  •  …"
+ },
+ "BREW01100": {
+  "release": "v0.64",
+  "text": "Afterglow PS4 v0.64  •  A clean, free personal media player for your own sources.  •  Cinemeta is built in; add your own addons/sources.  •  Tested with GoldHEN on firmware 11.  •  Debrid and direct links play; plain torrent playback is not supported yet.  •  1080p is the sweet spot.  •  Install Afterglow-PS4-v0.64.pkg from the assets below.  •  Third-party software  •  This release includes FFmpeg, licensed under the LGPL. FFmpeg source is available from ffmpeg.org . See THIRD-PARTY-NOTICES.md in the repository for details."
  },
  "STLQ00001": {
   "release": "v1.0.36",
@@ -955,13 +975,13 @@
   "release": "V24.3",
   "text": "Full Spanish language support."
  },
- "OTPS40024": {
-  "release": "v1.3",
-  "text": "This is the PS4 version of OpenTS-A  •  What's new  •  Interface language  •  You can now use Russian menus with English game files, or choose any other supported combination. No extra language pack is needed for the menus.  •  Open Options → Game Controls → Interface language .  •  Select Follow game data to return to the default.  •  Your preference is saved on this device. Campaign text, voices and videos still use your installed files. Switching menus leaves your saves and game data untouched. Some labels may still appear in English.  •  Thanks to BaikalMine for the Russian translation contribution .  •  Installation  •  Back up your saves and game data, then install OpenTS-PS4-v1.3.pkg on a compatible homebrew PS4. For a fresh install, follow the game file setup prompts.  •  Cross-platform multiplayer  •  Use matching game data. Android v1.4.8, ARM64 v1.2, RISC-V v1.3 and PS4 v1.3 use multiplayer protocol 13. Each player can choose their own menu language.  •  Public lobbies are experimental  •  I'm using a free hosting service right now, if anyone would like to support my work and help improve that would be appreciated.  •  My donation links are Ko-fi or GitHub Sponsors  •  …"
- },
  "LAPY20009": {
   "release": "v1.0-homebrew",
   "text": "Direct PKG downloads for Apollo Save Tool and PS4-Xplorer 2.05"
+ },
+ "OTPS40024": {
+  "release": "v1.3",
+  "text": "This is the PS4 version of OpenTS-A  •  What's new  •  Interface language  •  You can now use Russian menus with English game files, or choose any other supported combination. No extra language pack is needed for the menus.  •  Open Options → Game Controls → Interface language .  •  Select Follow game data to return to the default.  •  Your preference is saved on this device. Campaign text, voices and videos still use your installed files. Switching menus leaves your saves and game data untouched. Some labels may still appear in English.  •  Thanks to BaikalMine for the Russian translation contribution .  •  Installation  •  Back up your saves and game data, then install OpenTS-PS4-v1.3.pkg on a compatible homebrew PS4. For a fresh install, follow the game file setup prompts.  •  Cross-platform multiplayer  •  Use matching game data. Android v1.4.8, ARM64 v1.2, RISC-V v1.3 and PS4 v1.3 use multiplayer protocol 13. Each player can choose their own menu language.  •  Public lobbies are experimental  •  I'm using a free hosting service right now, if anyone would like to support my work and help improve that would be appreciated.  •  My donation links are Ko-fi or GitHub Sponsors  •  …"
  },
  "RPVW00001": {
   "release": "latest",
@@ -982,10 +1002,6 @@
  "MOZI00001": {
   "release": "v1.0.0",
   "text": "Orbis Mozi is a video player for the PlayStation 4 that plays the files the  •  built-in Media Player refuses: MKV and other containers, decoded with FFmpeg.  •  It needs a console that can run fake-signed packages, for example with  •  GoldHEN.  •  The film in the screenshots is Sintel , © Blender Foundation  •  durian.blender.org, CC BY 3.0.  •  New since 0.1.0  •  Pause menu: Circle pauses and opens a menu over the picture: continue,  •  subtitles, audio, picture, rewind, help, exit.  •  Overlay: any button shows the position, the subtitle and the audio  •  track in use.  •  Subtitle files: an .srt file beside the video with the same name is  •  loaded and switched on (UTF-8, UTF-16, Windows-1250).  •  Picture subtitles: Blu-ray (PGS), DVD and DVB subtitles inside the file  •  are listed and shown.  •  Continue: the video played last continues where it was left.  •  Picture modes: fit, fill (no borders, edges cut off) and stretch.  •  Reported working on a base PS4: a 1080p H.264 film from a Samba share with  •  no dropped frames.  •  The full list of tested formats is in  •  What plays .  •  Install  •  Download OrbisMozi-1.0.0.pkg below and copy it to the console (USB drive  …"
- },
- "MCPS00189": {
-  "release": "v01.03",
-  "text": "Minecraft Java Edition running entirely on a jailbroken PS4: launcher, mod loaders, Modrinth, split screen and controller. No computer needed to play.  •  Which PKG?  •  atelier-ps4.pkg (about 530 MB): everything is included. Take this one if you hesitate, or if the console is not always online.  •  atelier-ps4-leger.pkg (about 520 MB): the same game and launcher. The fixes some mods need are downloaded once, only when a mod asks for them.  •  Install  •  Download one of the two PKG below (you can ignore the other files: the launcher uses them to update itself).  •  Copy it to a USB stick or to /data/pkg on the console.  •  Install it with the GoldHEN Package Installer, then open \"Atelier Minecraft PS4\".  •  Updates are automatic. The launcher looks for a new version each time it opens, checks its signature, installs it and restarts. If a version does not start, the previous one comes back. This can be turned off in the settings. If your screen stays black with 01.02 or earlier, install the 01.03 PKG.  •  New in 01.03  •  Two-player split screen on many more versions, from 1.7.10 to 1.21.1. The exact versions and loaders are in the README.  •  Mods that contain Linux libraries now …"
  },
  "LAKK00001": {
   "release": "v1.00",
@@ -1044,8 +1060,12 @@
   "text": "Custom Themes for PlayStation 4.  •  Reference  •  UP0001-PSTC4229100-PSTCTHEME0100000-A0000-V0200 -> 001 interactMediation  •  UP0001-PSTC4229200-PSTCTHEME0100000-A0000-V0200 -> 002 interactSpeed  •  UP0001-PSTC4229300-PSTCTHEME0100000-A0000-V0200 -> 003 interactAnalysis  •  UP0001-PSTC4229400-PSTCTHEME0100000-A0000-V0200 -> 004 interactSubstance  •  UP0001-PSTC4229500-PSTCTHEME0100000-A0000-V0200 -> 005 interactClarity  •  UP0001-PSTC4229600-PSTCTHEME0100000-A0000-V0200 -> 006 interactStyle  •  UP0001-PSTC4229700-PSTCTHEME0100000-A0000-V0200 -> 007 interactConstruct  •  UP0001-PSTC4229800-PSTCTHEME0100000-A0000-V0200 -> 008 interactForm"
  },
  "SRPL00001": {
-  "release": "v0.2.7",
-  "text": "Use the first DualShock 4 touchpad to move the mouse. Physically press to click and hold while moving to drag.  •  Hold two fingers on the touchpad to open stream controls. Resume, disconnect, or reconnect in Desktop or Big Picture mode.  •  Avoids an unnecessary video redraw when refreshing the FPS overlay while frames are arriving.  •  OpenOrbis validated the PKG. Touchpad input, mode switching, and in-app installation still need verification on a physical PS4."
+  "release": "v0.2.8",
+  "text": "Performance  •  Fixes the 15 FPS limit in hardware decoding mode. In a console log, decoding a 1080p frame took 5 to 10 ms, and Steam no longer lowered the frame rate.  •  Hardware decoding now continues when Steam changes resolution, for example when a game starts.  •  Four modes, all requesting 60 FPS: 1080p and 720p on every PS4, plus 4K and 2K on PS4 Pro. If a Pro cannot keep up in 4K or 2K, the app reconnects one mode lower.  •  Controls and menus  •  If a game closes and Steam leaves you on the Windows desktop, the app presses the Steam button to return to Big Picture. You can also hold L1 + R1 + OPTIONS, or use the session menu (hold two fingers on the touchpad).  •  New smooth font, icons and app picture.  •  Removed the update check and download from Settings. New versions are on GitHub Releases.  •  Logs  •  Each launch writes its own log to /data/steam-remote-ps4-logs/ , readable over FTP. The newest 30 are kept.  •  OpenOrbis validated the PKG. Hardware decoding at 1080p and the resolution change were confirmed in logs from a PS4 Pro. 4K, 2K, the automatic return to Big Picture and this exact build still need a console check. A 4K or 2K picture also needs the PC or …"
+ },
+ "FLST20264": {
+  "release": "v2026.2.3-r18",
+  "text": ""
  },
  "CUSA99555": {
   "release": "new",
@@ -1083,29 +1103,29 @@
   "release": "1.0",
   "text": "Change your PS4 profile picture on the console itself, with any picture you like. For firmware 14.02 with GoldHEN.  •  Install  •  Download avatar-studio-1.0.pkg below.  •  Copy it to the top folder of a USB drive (exFAT or FAT32) and plug the drive into the PS4.  •  Load GoldHEN.  •  Open Settings, Debug Settings, Game, Package Installer, and choose the file.  •  What it does  •  Takes pictures from a USB drive, the console, your screenshots or a Wallhaven search  •  Moves, zooms, turns, mirrors, recolours and shapes them  •  Removes the background and puts one of 24 built-in ones behind the picture  •  Draws, adds stickers and sorts layers, under Advanced options  •  Keeps your original avatar, so you can go back at any time  •  This app was made with AI. Use it at your own risk.  •  This software is based in part on the work of the Independent JPEG Group. The licences of everything inside are in the licenses folder."
  },
- "GPUS00001": {
-  "release": "v1.0",
-  "text": "PS4 GPU Screen (SNES) v1.0 : a Super Nintendo emulator (Snes9x) for homebrew PS4 whose picture is scaled and filtered by the GPU (Vulkan, Mesa RADV).  •  4 filters: sharp pixels, sharp + smooth, TV lines, CRT (default); R3 switches.  •  Steady 60 fps, about 4 ms of work per frame on a PS4 \"Fat\" (firmware 11.00, GoldHEN).  •  Cartridge saves every 10 s; log in /data/gpuscreen/log.txt .  •  Install GPUScreen-SNES-v1.0.pkg with GoldHEN's Package Installer, copy your own games to /data/gpuscreen/roms/snes/ . Check the file with the .sha256 .  •  Free and non-commercial : the package contains Snes9x, licensed for non-commercial use only ( Snes9x-LICENSE.txt ). Our code is MIT. No game, BIOS or Sony software is included. Not affiliated with Sony or Nintendo."
- },
  "LICH00001": {
   "release": "v01.10",
   "text": "First public version.  •  Install Lichess-01.10.pkg with GoldHEN's Package Installer. Puzzles and Puzzle Run need no login. To play games, follow Log in to play games .  •  Run on one PS4 so far, on firmware 11.00. Unofficial: not made by or connected to Lichess or Sony.  •  SHA-256: 1d614606659e6f5f84f22346bece6cb1b45ce8a48fa2e3eac02fe39c3404b22e"
  },
- "GPUT00001": {
-  "release": "v01.02",
-  "text": "PS4 GPU Test v01.02 , banc d'essai Vulkan pour PS4 jailbreakée (GoldHEN) · Vulkan test bench for jailbroken PS4 (GoldHEN) .  •  Vulkan 1.3 sur la puce AMD Liverpool via Mesa RADV (couche GNM de Crema ), affichage VideoOut 1080p 60 Hz repris de PS4SX2 .  •  Trois modes d'agrandissement en boucle (pixels nets, net + lissé, lignes de télé), mesures dans /data/gputest/log.txt .  •  Testé sur PS4 « Fat », firmware 11.00, GoldHEN : 59,7 images/s, sans erreur.  •  Licence GPL-3.0. Crédits complets dans NOTICE.md . Aucun logiciel Sony fourni ; projet non affilié à Sony.  •  Tested on a PS4 \"Fat\", firmware 11.00, GoldHEN: Vulkan 1.3, 59.7 frames/s, no errors. GPL-3.0, full credits in NOTICE.md. No Sony software included.  •  Plus de projets : papageeklab.com"
+ "GPUS00001": {
+  "release": "v1.0",
+  "text": "PS4 GPU Screen (SNES) v1.0 : a Super Nintendo emulator (Snes9x) for homebrew PS4 whose picture is scaled and filtered by the GPU (Vulkan, Mesa RADV).  •  4 filters: sharp pixels, sharp + smooth, TV lines, CRT (default); R3 switches.  •  Steady 60 fps, about 4 ms of work per frame on a PS4 \"Fat\" (firmware 11.00, GoldHEN).  •  Cartridge saves every 10 s; log in /data/gpuscreen/log.txt .  •  Install GPUScreen-SNES-v1.0.pkg with GoldHEN's Package Installer, copy your own games to /data/gpuscreen/roms/snes/ . Check the file with the .sha256 .  •  Free and non-commercial : the package contains Snes9x, licensed for non-commercial use only ( Snes9x-LICENSE.txt ). Our code is MIT. No game, BIOS or Sony software is included. Not affiliated with Sony or Nintendo."
  },
  "CMND00001": {
   "release": "v01.03",
   "text": "Comando PS4 v01.03 — network remote for your own PS4 homebrews (GoldHEN).  •  Install a package from the PC (copied over GoldHEN's FTP), follow its progress, launch an installed app.  •  Updates itself.  •  Tested on a PS4 Fat.  •  Install Comando-v01.03.pkg with GoldHEN's Package Installer, then use comando.ps1 from the repository. Check the file with Comando-v01.03.pkg.sha256 .  •  Use only on your own console with your own software. Not affiliated with Sony. No game, firmware or key is provided."
+ },
+ "GPUT00001": {
+  "release": "v01.02",
+  "text": "PS4 GPU Test v01.02 , banc d'essai Vulkan pour PS4 jailbreakée (GoldHEN) · Vulkan test bench for jailbroken PS4 (GoldHEN) .  •  Vulkan 1.3 sur la puce AMD Liverpool via Mesa RADV (couche GNM de Crema ), affichage VideoOut 1080p 60 Hz repris de PS4SX2 .  •  Trois modes d'agrandissement en boucle (pixels nets, net + lissé, lignes de télé), mesures dans /data/gputest/log.txt .  •  Testé sur PS4 « Fat », firmware 11.00, GoldHEN : 59,7 images/s, sans erreur.  •  Licence GPL-3.0. Crédits complets dans NOTICE.md . Aucun logiciel Sony fourni ; projet non affilié à Sony.  •  Tested on a PS4 \"Fat\", firmware 11.00, GoldHEN: Vulkan 1.3, 59.7 frames/s, no errors. GPL-3.0, full credits in NOTICE.md. No Sony software included.  •  Plus de projets : papageeklab.com"
  },
  "ORBE00001": {
   "release": "v01.00",
   "text": "Première version du thème Orbe pour PS4 en homebrew.  •  Installation : copiez Orbe-v01.00.pkg dans /data/pkg de la console, installez-le avec le Package Installer de GoldHEN, puis choisissez le thème dans Paramètres → Thèmes.  •  Empreinte SHA-256 : voir Orbe-v01.00.pkg.sha256 .  •  Les en-têtes du paquet ont été vérifiés ( pkgvalidate OK). Ce paquet précis n'a pas encore été essayé sur une console : si vous rencontrez un problème, ouvrez une « issue ».  •  First release of the Orbe theme for homebrew-enabled PS4. Copy the .pkg to /data/pkg , install it with GoldHEN's Package Installer, then pick it in Settings → Themes. Header validated with pkgvalidate ; this exact package has not been tested on hardware yet, so please open an issue if something goes wrong.  •  Licence : CC BY-NC-SA 4.0 — © 2026 PapaGeekLab."
  },
  "ZYNX00001": {
-  "release": "v01.08",
-  "text": "Records up to 1080p on PS4 Pro and 720p on PS4. New MP4, MOV and H.264 output options, quality and bitrate settings, and PlayStation button hints."
+  "release": "v01.10",
+  "text": "Fixes skipped frames while recording. Higher bitrate levels (15, 8 and 4.5 Mbps) and a live video rate on the Home screen."
  },
  "PSXD00001": {
   "release": "v01.05",
@@ -1119,6 +1139,10 @@
   "release": "v1.0.0",
   "text": "Ao Oni — Port 1:1 para PS4 / PS4 Pro (GoldHEN)  •  Primera versión funcional del port nativo en C++17 / SDL2 de Ao Oni (RPG Maker XP) para PlayStation 4 y PS4 Pro con GoldHEN.  •  Title ID: AONI00001  •  Content ID: IV0000-AONI0000100-AOONIPS4PORT0000  •  Commit base: a14fef4  •  SHA-256 ( IV0000-AONI0000100-AOONIPS4PORT0000.pkg ): 9A085345C5B4D75E980C11376E722A4626AFB77085443620537372CE6781F124  •  Novedades y características incluidas  •  Motor RGSS1 nativo a 60 FPS fijos con sincronización VSync por hardware ( sceVideoOut ) y caché de mapas/superficies.  •  Salida de vídeo hasta 4K Nativo ( 3840x2160 ) en PS4 Pro (alternable con R2 entre 720p , 1080p y 4K ) y relación de aspecto configurable con L2 ( 4:3 , 16:9 , Pixel-Perfect ).  •  Paridad gráfica y de eventos 1:1 : autotiles exteriores e interiores corregidos bajo tonos nocturnos, rejas transparentes, enmascarado de áreas auxiliares fuera del mapa, orden Z alwaystop , sprites de epílogo ( 148-Storekeeper02 ), puzles completos (incluido mapa 60, cajas fuertes con teclado numérico compacto y entrada de nombre con respuesta inmediata en direcciones).  •  Detección visual de objetos (QoL) : los 42 iconos completos, brillo en …"
  },
+ "OBOR00001": {
+  "release": "v01.00",
+  "text": "OpenBOR-Orbis v01.00 : OpenBOR , le moteur libre de beat'em up, sur PS4 en homebrew. À notre connaissance, c'est le premier portage d'OpenBOR sur PS4.  •  Plein écran 1920×1080, son, manette DualShock 4.  •  Menu d'OpenBOR pour choisir son module .pak dans /data/OpenBOR/Paks/ .  •  Aucun jeu n'est fourni : utilisez vos propres modules.  •  Sur la console, l'appli s'appelle « OpenBOR PS4 ».  •  Limites : musiques .bor muettes, vidéos WebM non jouées (voir le README).  •  Tout le travail sur le moteur revient aux auteurs d'OpenBOR (Senile Team, OpenBOR Team, DCurrent et les contributeurs). BSD 3-Clause, voir NOTICE.md .  •  OpenBOR-Orbis v01.00 : OpenBOR , the free beat'em up engine, on homebrew PS4. To our knowledge, the first port of OpenBOR to the PS4. Fullscreen 1080p, sound, DualShock 4, OpenBOR's module menu. No game included , bring your own .pak modules. All engine credit goes to the OpenBOR authors. BSD 3-Clause.  •  SHA-256 ( OpenBOR-PS4-v01.00.pkg ): df55889fce8d9437c8d7de91fb9e7c080cad65b44bdd4734162240d0cd7a5ae7"
+ },
  "ASTO00001": {
   "release": "v1.1.3",
   "text": "A note about our original collection  •  Sadly, the A–Z FPKG collection we used as our main source was taken down on Archive.org. All 26 listings stopped returning files. If you saw “metadata has no file list,” it wasn’t a problem with your login. Signing in again won’t bring those listings back.  •  A’s Store v1.1.3 now includes a replacement catalog. You can browse it offline, without waiting for Archive.org to load. It’s a snapshot, not a complete restoration of the original collection.  •  What’s new  •  Switch between Games, Updates, DLC, Themes, Other and Review with L1/R1. The catalog has 3,088 entries, not 3,088 games.  •  Press Triangle in Updates or DLC to show matches for installed title IDs. Press R2 to search by title or ID.  •  The intro now lasts one second . The app loads the catalog during the animation. Total launch time can vary on PS4.  •  Other and Review are browse-only. Downloads still require internet access and permission to use the files. Restricted listings may not be accessible even with an account. No game binaries are bundled.  •  PS4 build: r75 · APPVER 00.75 · ASTO00001. Package validation and desktop startup tests passed; not tested on console.  •  …"
@@ -1126,10 +1150,6 @@
  "MLSH00001": {
   "release": "v2.01",
   "text": "The first public release of Moonlight Shelf . It streams games from a PC running Sunshine or Apollo to a jailbroken PS4, with a menu built around box art.  •  What's in it  •  A shelf of box art. Covers come from your PC's app list. The focused game is shown large, with its play count and whether it's running. Apps without art get a drawn cover.  •  Favorites, Recent and sorting. L1/R1 switch tabs, and L3 sorts by PC order, A-Z or most played. It's all remembered per PC.  •  Errors in plain words. When the PC refuses, Shelf shows what the PC said and what to change: Apollo permissions, a PC with no screen to capture, or a lost pairing.  •  A new look : an 80s moonset built from the Moonlight logo, a redrawn PC picker, a full-screen boot splash and Fira Sans.  •  Everything from Moonlight MP: up to 4 controllers, rumble and light bar, motion and touchpad, mouse and keyboard, HEVC and 4K on PS4 Pro, and automatic PC discovery.  •  Install  •  Download moonlight-shelf-ps42.01.pkg below.  •  Put it on a FAT32 or exFAT USB drive, or send it by FTP to /data/pkg/ on the console.  •  Install it with the GoldHEN Package Installer .  •  Shelf installs alongside Moonlight MP (title ID …"
- },
- "OBOR00001": {
-  "release": "v01.00",
-  "text": "OpenBOR-Orbis v01.00 : OpenBOR , le moteur libre de beat'em up, sur PS4 en homebrew. À notre connaissance, c'est le premier portage d'OpenBOR sur PS4.  •  Plein écran 1920×1080, son, manette DualShock 4.  •  Menu d'OpenBOR pour choisir son module .pak dans /data/OpenBOR/Paks/ .  •  Aucun jeu n'est fourni : utilisez vos propres modules.  •  Sur la console, l'appli s'appelle « OpenBOR PS4 ».  •  Limites : musiques .bor muettes, vidéos WebM non jouées (voir le README).  •  Tout le travail sur le moteur revient aux auteurs d'OpenBOR (Senile Team, OpenBOR Team, DCurrent et les contributeurs). BSD 3-Clause, voir NOTICE.md .  •  OpenBOR-Orbis v01.00 : OpenBOR , the free beat'em up engine, on homebrew PS4. To our knowledge, the first port of OpenBOR to the PS4. Fullscreen 1080p, sound, DualShock 4, OpenBOR's module menu. No game included , bring your own .pak modules. All engine credit goes to the OpenBOR authors. BSD 3-Clause.  •  SHA-256 ( OpenBOR-PS4-v01.00.pkg ): df55889fce8d9437c8d7de91fb9e7c080cad65b44bdd4734162240d0cd7a5ae7"
  },
  "ZNFL00001": {
   "release": "v1.0.1",
@@ -1159,6 +1179,10 @@
   "release": "v8.70-r1",
   "text": "No content."
  },
+ "LUNA00001": {
+  "release": "latest",
+  "text": "Automated PS4 package built from commit 55b308f ."
+ },
  "STBP00001": {
   "release": "v2.10.3",
   "text": "SmartTubePS4 v2.10.3  •  Fix the App Updates Settings status so PREPARING DOWNLOAD and DOWNLOADING progress remain visible instead of being overwritten with CHECKING... .  •  Add a regression assertion for updater phase/progress display.  •  Bump the native app and PKG version to 2.10.3.  •  The GitHub Actions OpenOrbis build and validation suite passed. The PKG was extracted from the successful workflow artifact and its PS4 package magic was verified. Physical PS4 firmware 14.02 download/install behavior still requires on-console testing.  •  This release is built from the feature/youtube-native-playback branch; PR #87 remains open and unmerged."
@@ -1166,10 +1190,6 @@
  "LANT00001": {
   "release": "Release",
   "text": "Contains zipped source code and .pkg  •  Simply download the source code and build the .pkg, or just download the premade .pkg"
- },
- "LUNA00001": {
-  "release": "latest",
-  "text": "Automated PS4 package built from commit 55b308f ."
  },
  "ACTA00001": {
   "release": "v1.00",
@@ -1183,10 +1203,6 @@
   "release": "v0.0.5",
   "text": "sync Pages package through a PR, not a direct push ( #7 ) (release)  •  collapse build, tester and release into one build-test-release workflow ( #11 )  •  bump actions/upload-artifact from 4 to 7 ( #3 ) (deps)  •  bump actions/deploy-pages from 4 to 5 ( #2 ) (deps)  •  bump actions/configure-pages from 5 to 6 ( #1 ) (deps)  •  give Dependabot conventional-commit PR titles ( #8 ) (deps)  •  bump actions/cache from 4 to 6 ( #4 ) (deps)  •  53459ef2e99bf443b04d740f593e59a49674dd8434a023fc7ada4ca8e3764eea RAWUI0001-v0.0.5.pkg"
  },
- "BREW00101": {
-  "release": "v0.1.21",
-  "text": "Automated build of df70ae4"
- },
  "DCMP00001": {
   "release": "v0.12",
   "text": "added native UI + no more needed phone/pc"
@@ -1194,14 +1210,6 @@
  "CRCD00005": {
   "release": "v1.04",
   "text": "The first release of Couch Studio: a four-track recorder and guitar amp for a jailbroken PS4.  •  Install: copy CouchStudio-1.04.pkg to /data/pkg over FTP (or to an exFAT USB stick), then install it from Settings > Debug Settings > Package Installer with GoldHEN running. Turn the volume down before opening it.  •  You need a Rocksmith Real Tone cable for guitar, or a Logitech Rock Band USB microphone (046d:0a03) for vocals, and headphones.  •  Tested on one PS4 Pro, firmware 9.03, GoldHEN 2.4. Reports from other setups are welcome.  •  Known limits: exporting to a USB stick is untested (exporting to /data/couch-recorder/exports works), vocals record at 16 kHz, and there is no undo yet. See the roadmap .  •  Licensed under GPL-3.0. The source for this build is attached below and tagged v1.04 .  •  SHA-256: 9bf1c55b995e3345b3eb7fda8543b2f29df04a1c9a90a159613995183b80b099"
- },
- "CUSA99902": {
-  "release": "v1.0.0",
-  "text": "Two PCValley themes for the PS4, in the game's pixel art.  •  PCValley Day : the valley by day, with the shop, the pond and Mars the cat.  •  PCValley Night : the same valley under the stars and the moon.  •  Each puts its picture behind both the home screen and the function screen. The top-row icons (Settings, Trophies, Friends and the rest) and the system tiles (Library, TV & Video, Browser and the rest) keep the PS4's shapes, redrawn in the game's style, with a yellow highlight.  •  Install  •  You need a PS4 that can install homebrew packages, for example one running GoldHEN.  •  Download PCValley-Day.pkg and/or PCValley-Night.pkg below.  •  Install them with GoldHEN's Package Installer. They install side by side.  •  Choose one in Settings > Themes > Select Theme .  •  Tested on a PS4 Pro. The PS Store, What's New and GoldHEN entries keep their usual icons, because themes can't change those."
- },
- "CUSA99903": {
-  "release": "v1.0.0",
-  "text": "Two PCValley themes for the PS4, in the game's pixel art.  •  PCValley Day : the valley by day, with the shop, the pond and Mars the cat.  •  PCValley Night : the same valley under the stars and the moon.  •  Each puts its picture behind both the home screen and the function screen. The top-row icons (Settings, Trophies, Friends and the rest) and the system tiles (Library, TV & Video, Browser and the rest) keep the PS4's shapes, redrawn in the game's style, with a yellow highlight.  •  Install  •  You need a PS4 that can install homebrew packages, for example one running GoldHEN.  •  Download PCValley-Day.pkg and/or PCValley-Night.pkg below.  •  Install them with GoldHEN's Package Installer. They install side by side.  •  Choose one in Settings > Themes > Select Theme .  •  Tested on a PS4 Pro. The PS Store, What's New and GoldHEN entries keep their usual icons, because themes can't change those."
  },
  "PTOF00001": {
   "release": "v1.07",
@@ -1211,13 +1219,17 @@
   "release": "PS4Homebrew",
   "text": "No content."
  },
+ "PSPS00001": {
+  "release": "1.X",
+  "text": "No content."
+ },
  "PSSH00001": {
   "release": "v2.0.3",
   "text": "PS-Share – Mirror your phone screen to your PS4  •  Made by tec-ali  •  File  •  For  •  PS-Share-PS4-….pkg  •  PS4 with GoldHEN – install via the Package Installer  •  PS-Share-Android-….apk  •  Android 8+ – install directly  •  PS-Share-iPhone-….ipa  •  iPhone with iOS 15+ – install with AltStore, SideStore, Sideloadly or TrollStore  •  New in 2.0.3  •  Credits: Made by tec-ali in the PS4 app (home screen and menu), the iPhone app and the Android app.  •  README and release notes are now in English (the apps stay in German).  •  New in 2.0.2  •  PS4: Much smoother menu and animations. Drawing now happens in normal RAM instead of directly in video memory (which is very slow for the CPU to read), the background is computed far more efficiently, and a still image sits behind the menu.  •  PS4: The menu highlight now always moves at the same speed, and no button press gets lost.  •  New in 2.0.1  •  PS4: Fixed “The data for the following application is corrupted” on launch. The package was missing the system modules libc.prx and libSceFios2.prx . Please delete the old PS-Share first, then install the new .pkg.  •  New in 2.0.0  •  PS4: new animated design, menu on the OPTIONS button …"
  },
- "PSPS00001": {
-  "release": "1.X",
-  "text": "No content."
+ "NPXX51362": {
+  "release": "v1.0.0",
+  "text": "Baldi's Basics PS4 - Version 1.0.0  •  Initial release of the unofficial Baldi's Basics Classic 1.4.3 port for PlayStation 4, including the Birthday Bash content.  •  Features  •  Complete Baldi's Basics Classic 1.4.3 experience.  •  Birthday Bash Game included.  •  DualShock 4 support, obviously.  •  Adapted for PlayStation 4 using Unity.  •  Requirements  •  Minimum firmware: 7.50.  •  GoldHEN or compatible homebrew environment.  •  Developed by KSOFCC.  •  Original game by Basically Games / Basically, Games!"
  },
  "LUME00003": {
   "release": "ps4-v2.7.1",
@@ -1231,9 +1243,9 @@
   "release": "v03.21",
   "text": "Includes unmodified official OrbisWeb v1.10 executables within Ruina. Download URL is prepared as the active browser tab. OPTIONS > Restart OrbisWeb returns to Ruina; Leave OrbisWeb twice closes the app. Tab restoration is enabled; previous tabs are preserved."
  },
- "PSBR00001": {
-  "release": "v2",
-  "text": "PS4 BRIDGE 0.5.0: explorador, transferencias, PKG, galería y diagnóst…  •  …ico de red  •  Co-Authored-By: Claude Sonnet 5.6  •  Claude-Session"
+ "NEBO00001": {
+  "release": "v1.01",
+  "text": "Arregla el fallo de la 1.00 en PS4: la imagen de carga se quedaba encima y tapaba la tienda.  •  Si tienes la 1.00, instala esta encima con el Package Installer de GoldHEN.  •  Se abre y se ve bien en una PS4 real. Las descargas están sin probar.  •  Basada en PSXPloits Store 1.34 de DavidGLZ, GPL-2.0. No es un proyecto oficial de PSXPloits.  •  SHA-256: 9c5fdbaa6a0166c33e27821134ec50f5829492ef8ff24262452578781a4fc0c0"
  },
  "JAZZ01994": {
   "release": "v0.06",
@@ -1242,6 +1254,10 @@
  "JZEP01994": {
   "release": "v0.06",
   "text": "Choose one package. Both editions can coexist on the same console and use game data from your own DOS copy of Jazz Jackrabbit.  •  OpenJazz-PS4-0.06-EutherPort.pkg — Launch OpenJazz EutherPort, scan the QR code or open the displayed address on your local network, then select your game folder or ZIP. The game starts after the transfer. Later launches use the installed files.  •  OpenJazz-PS4-0.05.pkg — The original FTP edition. Copy the contents of your game directory to /data/OpenJazz/Jazz/ before launching Jazz Jackrabbit.  •  The EutherPort edition supports stored and Deflate ZIPs with a single game folder at any depth. During play, press L3 + R3 to open the cheat menu and level select.  •  Firefox and shadPS4 verified both imports against all 316 resources from the test installation. Physical PS4 testing of the EutherPort edition is pending.  •  OpenJazz is GPL-2.0-or-later. See the accompanying source ZIP and bundled notices. SHA-256 checksums cover both packages and the EutherPort source archive. The FTP edition's corresponding source is available in v0.05 ."
+ },
+ "PSBR00001": {
+  "release": "v2",
+  "text": "PS4 BRIDGE 0.5.0: explorador, transferencias, PKG, galería y diagnóst…  •  …ico de red  •  Co-Authored-By: Claude Sonnet 5.6  •  Claude-Session"
  },
  "DMDO00001": {
   "release": "v1",
@@ -1255,13 +1271,13 @@
   "release": "V2.27",
   "text": "R3D K1T V2.27 - VSH PS4 menu  •  NEW  •  Mod Manager: new VSH PS4 MENU category, next to R3D K1T MODS and GTA V 1.57.  •  Bundles the VSH PS4 V2.5B4 payload (a PS3-style menu for the PS4 home screen).  •  Install + start: copies VSHPS4.bin to /data/payloads and sends it to  •  GoldHEN's payload loader (port 9090), so the menu loads right away.  •  Install only: copies VSHPS4.bin to /data/payloads; start it later from  •  GoldHEN -> Payloads.  •  The result shows on screen: menu started, or the reason it could not start  •  (for example, GoldHEN's BinLoader server is off).  •  Open / close the menu on the home screen with L3+R3.  •  Version History: V2.27 entry.  •  NOTES  •  Needs GoldHEN with the BinLoader server enabled for Install + start.  •  If VSH PS4 is already running, restart the console before using  •  Install + start, so two copies are not loaded at once.  •  The bundled VSH PS4 version is fixed at V2.5B4; a newer one needs an  •  R3D K1T rebuild.  •  Package: R3DK1TV2.27.pkg  •  SHA-256 4ce39710d71e438ecb5d4fcc856aa6f21639487f96267a507d2503147cbf9c9f  •  Source: R3DK1TV2.27Source.zip (git be0cb7f), 60/60 host tests pass.  •  Full Changelog : v2.24...V2.27"
  },
- "SONC00004": {
-  "release": "0.54",
-  "text": "This update just fixed a lag issue"
- },
  "BREW00420": {
   "release": "v2.00",
   "text": "PS4 Manager v2.00 (BREW00420): cheats GoldHEN (RDR1 1.04 mc4, RDR2 1.29/1.32 json), gerenciador de arquivos (copiar/mover/renomear/apagar/nova pasta), instalador de PKG, FTP do GoldHEN + servidor web de upload na porta 8080, extras (info, relogio, teste de controle, DVD, cores, notificacao, cara ou coroa). Cheats somente offline/story mode."
+ },
+ "SONC00004": {
+  "release": "0.54",
+  "text": "This update just fixed a lag issue"
  },
  "SMKD00002": {
   "release": "v01.10-themes",
@@ -1287,10 +1303,6 @@
   "release": "v1.5",
   "text": "OrbisPlaytime 1.5 is usable for daily playtime tracking.  •  WHAT WORKS: accurate session time, 1-minute journal checkpoint, 30-second rotating backups, crash/suspend recovery, 1-minute default, delete records (CROSS twice), JSON export (TRIANGLE), plugin install (SQUARE), PRX status badge, start/resume notifications.  •  KNOWN LIMITATION: some games still show the Title ID (CUSA...) instead of a name. Tracking is unaffected. Workaround: /data/GoldHEN/playtime/names.ini with lines like CUSA00557=The Last of Us Remastered.  •  ROOT FIX IN 1.5: libjbc made the viewer run as root; PRX/plugins.ini/stats became root-owned 0600 and the game could not read the PRX. 1.5 chmods the PRX/ini/stats on viewer start, recovery and install, repairing existing 1.1-1.4 installs."
  },
- "MSTU00001": {
-  "release": "v0.4.0",
-  "text": "Fases 4 y 5: motor de audio y Beat Maker.  •  8 sonidos de batería y 808 (afinado a la tonalidad del proyecto), 4 kits sintetizados dentro de la app.  •  Secuenciador de 16, 32 o 64 pasos, 4 patrones, acentos, swing, volumen, paneo y silencio por pista.  •  Modo pads con el DS4, teclado o ratón, con grabación en directo ajustada al paso.  •  Las plantillas traen un ritmo inicial. Los proyectos de la versión anterior se abren igual.  •  Todavía no hay Piano Roll, Playlist, Mixer ni estudio vocal, ni exportación a WAV.  •  Instalar: si la versión anterior no se deja actualizar, bórrala e instala esta.  •  Probado en PC con pruebas automáticas; falta probar esta versión en una PS4."
- },
  "MDPL00001": {
   "release": "v01.03",
   "text": "First public download.  •  Install MidnightParlour-01.03.pkg with GoldHEN's Package Installer. It needs a PS4 that can already run homebrew packages.  •  Run on one PS4 so far, on firmware 11.00. Unofficial homebrew: not made by or connected to Sony. No real money is involved.  •  SHA-256: f7b856b92ba015f6a2653b068864a6e393e1f8ee4c21d2fed75d10b10f702c84"
@@ -1307,37 +1319,25 @@
   "release": "2.1",
   "text": "The SOUND SHAPER start screen is the same on every console, and the game shows it itself: after its own first screens and just before the menu, for 3 seconds or until X is pressed. It now shows on the Vita and the PS3 too; on the PS4 and the PS5 it was before the Sony screen. Install your mods again to get it  •  On the PS4 and the PS5, use it with the SoundShaper plugin 1.2.0 or the payload 1.2: older ones count the start screen as one more mod in their message"
  },
- "SSTH00001": {
-  "release": "v00.13",
-  "text": "Archival mirror of the discontinued Secret Stash 00.13 PKG. All rights to ThaMrX/original authors; remove on request."
- },
  "BREW00152": {
   "release": "Ai_Chat",
   "text": "Ps4 Ai Chatbot v1.00."
  },
- "CAOS00001": {
-  "release": "build-28",
-  "text": "Instalar en una PS4 con GoldHEN: copia el .pkg a un pendrive (exFAT) y abre el Package Installer de GoldHEN."
+ "SSTH00001": {
+  "release": "v00.13",
+  "text": "Archival mirror of the discontinued Secret Stash 00.13 PKG. All rights to ThaMrX/original authors; remove on request."
  },
  "ZPKG00001": {
   "release": "v01.02",
   "text": "Install: copy ZPKG-01.02.pkg to your jailbroken PS4 (GoldHEN) and install it with the Package Installer. It installs over earlier versions. Then enter your PC server's address in Settings > Game server . Setup is in the README .  •  New since 01.00  •  Background downloads: the PS4 can download and install packages by itself, even with ZPKG closed. Set it in Settings > Download with .  •  New look: new icon, launch picture and loading screen, a wider grid of whole covers, and game pages tinted by their cover.  •  Five themes: Ember, Lagoon, Orchid, Daylight and Retro arcade.  •  Known issue: with the normal \"Download and install\", the screen can freeze for a while (about 37 seconds for a 7 GB game) as the console starts the install. Wait for it to finish.  •  Based on FPKGi+ by jw-notes - . GPLv3; the source is this tag. No games are included.  •  SHA-256: c227477ff103d20aa5a08b8f1cba1eec8842a79abf0731307f41d9674ef5ef74"
  },
+ "CAOS00001": {
+  "release": "build-29",
+  "text": "Instalar en una PS4 con GoldHEN: copia el .pkg a un pendrive (exFAT) y abre el Package Installer de GoldHEN."
+ },
  "WEBA00001": {
   "release": "v0.2.0",
   "text": "A web browser with its own engine for a homebrew-enabled PS4 (GoldHEN).  •  New engine. WPE WebKit 2.54 with a JavaScript JIT, drawing on the PS4's GPU, instead of Sony's old web view.  •  Tab screen like the PS4 browser's. The open tabs are there at the start: L2 / R2 flip through them, Cross opens one, Square opens it full screen, Triangle types an address, holding Circle closes it.  •  Install  •  Copy PS4-WebApp-0.2.0.pkg to a USB drive and install it with GoldHEN's Package Installer. It takes the place of 0.1.0.  •  It has been tried on one console so far. If something goes wrong, open an issue with the files in /data/Wisp/logs , your PS4's model and firmware, and what you did before it happened.  •  Credits and source  •  The engine is OrbisWeb 1.10 by iHaiDeeZ (GPL-2.0-or-later); its web and network processes are in this package unchanged ( source ). The browser's own screens are built from the same sources with the patches in engine/ . CREDITS.txt names the other parts.  •  SHA-256 of the PKG: 62685460fa75bb190aece643092fbd75d9e390c03f99e1984ad4d3505146e5a7"
- },
- "BTSK00001": {
-  "release": "v2.0.1",
-  "text": "Add exported project files  •  Co-authored-by: copilot-swe-agent[bot]  •  Agent-Logs-Url"
- },
- "OPWB00001": {
-  "release": "v1.6.1",
-  "text": "OpenWorld PKG Browser & File Manager for jailbroken PS4 (GoldHEN). Created by tec-ali.  •  Install: copy OpenWorld-Browser-v1.6.1.pkg to a USB drive (exFAT/FAT32) and install it with the GoldHEN Package Installer.  •  UI languages: English and German (automatic, or Settings > Language)."
- },
- "NGLN00001": {
-  "release": "v2.2.7",
-  "text": "AS5 is a home screen homebrew for jailbroken PS4 consoles.  •  Before you start  •  GoldHEN is required. Start GoldHEN first, then open AS5. Without GoldHEN the games list stays empty.  •  What's new in 2.2.7  •  Your installed games and apps appear by themselves. AS5 finds them through GoldHEN, with the names and pictures from your console.  •  Updated games are listed. Games such as GTA V no longer disappear from the list after an update.  •  Games, Media and Homebrew tabs. L1 and R1 switch tabs. Square moves the selected title to another tab, and AS5 remembers your choice.  •  New PS5-style home screen with new original move, click, back and tab sounds.  •  Simpler settings. The FTP, RAWG, Torbinal and app.db import options are gone.  •  Install  •  Download the .pkg file below.  •  Install it with your usual homebrew package installer. It installs over older AS5 versions.  •  Start GoldHEN, then open AS5.  •  If a title is missing, /data/AS5/detect.log on the console gives the reason.  •  Credits  •  Access to the console's folders uses the call of the GoldHEN Plugin SDK , MIT License, Copyright (c) 2022 GoldHEN.  •  The home screen layout follows Orbita by kiabi-design. AS5 …"
  },
  "PCMF00100": {
   "release": "v01.16",
@@ -1358,6 +1358,14 @@
  "DSPD00001": {
   "release": "bluetooth",
   "text": "Use PS3 controllers on a PS4 running GoldHEN.  •  ds3-ps4.elf: the program. Copy it to /data/payloads/  •  ds3-ps4-app.pkg: optional Controllers app. Copy it to /data/pkg/ and install it  •  Bluetooth only works on firmware 12.02. USB has only been tried on 12.02.  •  See \"Install\" in the README for the full steps."
+ },
+ "OPWB00001": {
+  "release": "v1.6.1",
+  "text": "OpenWorld PKG Browser & File Manager for jailbroken PS4 (GoldHEN). Created by tec-ali.  •  Install: copy OpenWorld-Browser-v1.6.1.pkg to a USB drive (exFAT/FAT32) and install it with the GoldHEN Package Installer.  •  UI languages: English and German (automatic, or Settings > Language)."
+ },
+ "BTSK00001": {
+  "release": "v2.0.1",
+  "text": "Add exported project files  •  Co-authored-by: copilot-swe-agent[bot]  •  Agent-Logs-Url"
  },
  "HMBT00003": {
   "release": "v1.17.0",
@@ -1391,6 +1399,10 @@
   "release": "ps4-latest",
   "text": "No content."
  },
+ "ISLA00001": {
+  "release": "build-2",
+  "text": "Instalar en una PS4 con GoldHEN: copia el .pkg a un pendrive (exFAT) y abre el Package Installer de GoldHEN."
+ },
  "EPRT02332": {
   "release": "worms-installer-0.01",
   "text": "Build Worms Armageddon 0.13 on your PS4 from your own European PS1 disc image (SLES-02332).  •  Download EutherPort-Worms-Installer-0.01.pkg below and install it using your PS4's homebrew Package Installer.  •  Launch EutherPort · Worms Installer . On a computer on the same network, open the address on the TV (normally ).  •  Drop your single MODE2/2352 BIN (552,863,472 bytes) into the browser. You can drop its matching CUE alongside it. Allow about 1.1 GiB free for the build, plus space to install the game.  •  When the console displays Worms Armageddon is ready , install /data/pkg/EutherPort-Worms-SLES02332.pkg .  •  Installer size: 13,107,200 bytes (12.5 MiB). SHA-256: 15f7ade559394e55ce84d544a19ce8b04a6bab68814de8d6e9e83fa0b2da8826 ."
@@ -1414,6 +1426,18 @@
  "ESPI00001": {
   "release": "v03.17",
   "text": "No content."
+ },
+ "BREW00101": {
+  "release": "kbm-v1.0",
+  "text": "Keyboard & mouse untuk semua game PS4. Author: Gar113.  •  Isi release  •  Asset  •  Fungsi  •  kbm-bundle.zip  •  paket lengkap — plugin + config + keymap + app + petunjuk. Ekstrak, ikuti BACA-INI.txt  •  IV0000-KBMCFG00100-KBMCONFIG0000000.pkg  •  app KBM Config (ubah tombol langsung di PS4)  •  kbm.cfg  •  file setelan (sens/smooth/dll)  •  Cara pasang (singkat)  •  Copy kbm.prx ke /data/GOLDHEN/plugins/kbm.prx  •  Copy kbm.cfg ke /data/GOLDHEN/kbm.cfg  •  Tambah /data/GOLDHEN/plugins/kbm.prx ke /data/GOLDHEN/plugins.ini  •  Jalankan game  •  Fitur  •  Keyboard & mouse di semua game (libSceKeyboard / libSceMouse)  •  USB hub + hot-plug  •  Input hanya untuk player yang memakainya  •  Mouse = kamera, bisa diatur  •  Semua tombol bisa di-remap (app atau file cfg)  •  Diketahui belum jalan  •  Beberapa game RE Engine (RE2/RE4 Remake) — sedang diselidiki  •  Full docs"
+ },
+ "JPBN00001": {
+  "release": "v0.1.2",
+  "text": "Jailpanion v0.1.2  •  Patch release: attempts to fix PS4 bootstrap CE-30008-1 (boot/eboot packaging) and keeps FTP-visible installer logging.  •  Included  •  Bootstrap PS4 installer PKG ( Jailpanion-bootstrap-v0.1.2.pkg ) - real fake-signed PS4 package built with OpenOrbis/LibOrbisPkg ( PkgTool.Core ). Contains the payloads inside the PKG and installs them after explicit on-console confirmation (SHA-256 manifest verification, atomic plugins.ini backup/update, daemon handoff).  •  iOS app IPA ( Jailpanion-unsigned-v0.1.2.ipa ) - unsigned SwiftUI iOS 26+ client (install/sign with your own tooling).  •  Notes  •  Matches OpenOrbis sample link order for the PS4 eboot ( crt1.o placement) to address CE-30008-1 on launch.  •  Adds bootstrap install log for FTP debugging: /data/jailpanion/bootstrap.log (fallbacks: /user/data/jailpanion-bootstrap.log , USB). If the app fails before main() (e.g. CE-30008-1 ), no log may be created.  •  Safety / compatibility  •  PS4 compatibility is broad by design (no firmware hardcode). Only PS4 firmware 13.52 has been tested (one matte fat PS4). Other versions are untested/not guaranteed.  •  UPnP is OFF by default. No fake success on …"
+ },
+ "NGLN00001": {
+  "release": "v2.2.7",
+  "text": "AS5 is a home screen homebrew for jailbroken PS4 consoles.  •  Before you start  •  GoldHEN is required. Start GoldHEN first, then open AS5. Without GoldHEN the games list stays empty.  •  What's new in 2.2.7  •  Your installed games and apps appear by themselves. AS5 finds them through GoldHEN, with the names and pictures from your console.  •  Updated games are listed. Games such as GTA V no longer disappear from the list after an update.  •  Games, Media and Homebrew tabs. L1 and R1 switch tabs. Square moves the selected title to another tab, and AS5 remembers your choice.  •  New PS5-style home screen with new original move, click, back and tab sounds.  •  Simpler settings. The FTP, RAWG, Torbinal and app.db import options are gone.  •  Install  •  Download the .pkg file below.  •  Install it with your usual homebrew package installer. It installs over older AS5 versions.  •  Start GoldHEN, then open AS5.  •  If a title is missing, /data/AS5/detect.log on the console gives the reason.  •  Credits  •  Access to the console's folders uses the call of the GoldHEN Plugin SDK , MIT License, Copyright (c) 2022 GoldHEN.  •  The home screen layout follows Orbita by kiabi-design. AS5 …"
  },
  "ORBD00001": {
   "release": "v1.0.39",

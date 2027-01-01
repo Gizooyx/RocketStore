@@ -1,1 +1,1 @@
-PSCordia v1.6.3 — GoldHEN FTP v2.2 Hotfix (Daemon Installer + Red Error Notices)
+fix: v1.6.4 in-game audio routing, safe PRX init & IPC deadlock (closes 4014 drop) by @sedsujim in #19  •  Full Changelog : v1.6.3...v1.6.4

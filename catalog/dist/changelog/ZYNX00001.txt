@@ -1,1 +1,1 @@
-Records up to 1080p on PS4 Pro and 720p on PS4. New MP4, MOV and H.264 output options, quality and bitrate settings, and PlayStation button hints.
+Fixes skipped frames while recording. Higher bitrate levels (15, 8 and 4.5 Mbps) and a live video rate on the Home screen.

@@ -353,5 +353,13 @@
 "MrWallio/Core-PS": "This repository does NOT include Fortnite, a backend or a gameserver. Those are separate projects: Core V2, Core-Backend and Core-Launcher, which runs both on your PC.",
 "blgtsc1/zonafilme-ps4": "Aplicație homebrew nativă PlayStation 4 (C++17, OpenOrbis PS4 Toolchain, SDL2 / OpenGL ES 2.0, FFmpeg, mbedTLS) sincronizată live cu platforma zonafilme.com.",
 "Y4ll/Music-Studio-Ps4": "Estudio musical homebrew para PS4 (OpenOrbis). En desarrollo por fases; estamos en la Fase 6 (Beat Maker, Piano Roll e instrumentos).",
-"nyirsh/soundshaper": "Mods for Sound Shapes on the PS Vita, the PS3, the PS4 and the PS5, installed with rePatch on the Vita, r3patch on the PS3, and the SoundShaper plugin on the PS4 or payload on the PS5."
+"nyirsh/soundshaper": "Mods for Sound Shapes on the PS Vita, the PS3, the PS4 and the PS5, installed with rePatch on the Vita, r3patch on the PS3, and the SoundShaper plugin on the PS4 or payload on the PS5.",
+"Project-Holon/eidos": "A native port of Pokémon Black, White, Black 2, and White 2. Black and White are built on the aletheia decompilation, while Black 2 and White 2 use epigonoi, which builds on aletheia and pokebw2. Rather than emulating the Nintendo DS, eidos compiles the decompiled C source directly to native code and loads assets from a user-supplied ROM.",
+"gigachadtrey/clockwise-modded": "Desktop pets for Windows, macOS, Linux, Android and the web. Download the latest version:",
+"Tsifrokayf/fl-studio-ports": "Нативный рантайм для запуска официальной macOS-версии FL Studio 2026 (Universal Mach-O: ARM64 + x8664) напрямую на Android, Linux (ARM64 / x8664), Nintendo Switch и PlayStation 4, плюс отдельный нативный C++17 DAW FL Studio Console Edition для PS Vita, PSP и PlayStation 3.",
+"KSOFCCS/BALDI-PS4": "An unofficial PlayStation 4 port of Baldi's Basics Classic 1.4.3, originally developed by Basically Games.",
+"kikerayo/NebolousStore": "Tienda de homebrew para PS4 con GoldHEN, en español, inglés y portugués.",
+"Miller1313/isla-rota": "Battle royale para uno o dos jugadores en la misma consola.",
+"Gar113/GoldHEN_Plugins-kbm": "A GoldHEN PS4 plugins repository with an added keyboard & mouse plugin (KBM) that lets you control PS4 games with a USB keyboard and mouse.",
+"novabot-dev/Jailpanion": "Jailpanion is a clean, open-source companion stack for a jailbroken PS4 running GoldHEN (status PRX + bootstrap installer + signed local daemon + iOS client)."
 }
