@@ -1,1 +1,1 @@
-fix: v1.6.4 in-game audio routing, safe PRX init & IPC deadlock (closes 4014 drop) by @sedsujim in #19  •  Full Changelog : v1.6.3...v1.6.4
+Full Changelog : v1.6.6...v1.6.7

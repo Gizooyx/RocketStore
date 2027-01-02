@@ -361,5 +361,12 @@
 "kikerayo/NebolousStore": "Tienda de homebrew para PS4 con GoldHEN, en español, inglés y portugués.",
 "Miller1313/isla-rota": "Battle royale para uno o dos jugadores en la misma consola.",
 "Gar113/GoldHEN_Plugins-kbm": "A GoldHEN PS4 plugins repository with an added keyboard & mouse plugin (KBM) that lets you control PS4 games with a USB keyboard and mouse.",
-"novabot-dev/Jailpanion": "Jailpanion is a clean, open-source companion stack for a jailbroken PS4 running GoldHEN (status PRX + bootstrap installer + signed local daemon + iOS client)."
+"novabot-dev/Jailpanion": "Jailpanion is a clean, open-source companion stack for a jailbroken PS4 running GoldHEN (status PRX + bootstrap installer + signed local daemon + iOS client).",
+"xenosagaport/xenosaga-trilogy-port": "A huge thanks to OpokXeno: without their decompilations this would not be possible.",
+"GKTL35/WWE-2K14-PS4": "Version v00.27, for a PS4 Pro (firmware 14.02, GoldHEN). This is a work in progress.",
+"Salru13/JKCleaner": "A small PS4 app that removes what the JK launchers leave behind: the launcher's folder, the games you copied and, only if you ask for it, your saved games. Needs GoldHEN.",
+"theendwiki/tew-ps4": "TeW is where players keep their gaming history: what they played, finished and loved, and what their friends are up to. This app brings your jailbroken PS4 into it. The hours and trophies you earn there go to your free profile by themselves, next to the ones from PSN.",
+"Tgg1141/ps4-win-explorer": "A Windows 11-style File Explorer homebrew .pkg for jailbroken PS4 consoles (GoldHEN).",
+"Amin2414/The-Guardian-PS4": "Per-app internet access control for PlayStation 4, styled as an ancient parchment-and-ink guardian tome.",
+"TheRomanianAlien/TheRomanianAliens-RetroVault": "A self-hosted ZimaOS app that turns a folder of games into a Steam-style store: box art, screenshots, search, play in the browser, download, or send to a console. A pill in the top bar shows which consoles are online right now."
 }
